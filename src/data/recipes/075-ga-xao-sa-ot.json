@@ -1,0 +1,218 @@
+{
+  "id": "ga-xao-sa-ot",
+  "name": {
+    "vi": "Gà xào sả ớt",
+    "zh": "越式香茅辣椒炒鸡"
+  },
+  "intlName": "Vietnamese lemongrass chili chicken",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Gà chặt miếng ướp nghệ, ngũ vị hương, nước mắm, đường, tương ớt rồi xào với sả, ớt đến khi thịt săn và khô nước.",
+    "zh": "鸡肉剁块，用姜黄粉、五香粉、鱼露、糖和辣椒酱腌好，再和香茅、辣椒一起炒到肉香汁干。"
+  },
+  "prepMin": 10,
+  "cookMin": 30,
+  "restMin": 20,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "whole_chicken",
+      "amount": 1200,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng nửa con gà ta, chặt miếng vừa ăn",
+        "zh": "约半只土鸡，剁成小块"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát mỏng",
+        "zh": "切薄片"
+      }
+    },
+    {
+      "id": "spur_chili",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt xéo",
+        "zh": "斜切段"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "turmeric",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "five_spice",
+      "amount": 0.33,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chili_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "một ít",
+        "zh": "少许"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa gà, để ráo, chặt miếng vừa ăn. Ướp với bột nghệ, ngũ vị hương, hạt nêm, nước mắm, đường và tương ớt trong 20 phút.",
+        "zh": "鸡肉洗净沥干，剁成小块，加姜黄粉、五香粉、鸡精、鱼露、糖和辣椒酱拌匀，腌20分钟。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Trong lúc chờ, thái mỏng sả và cắt xéo ớt sừng.",
+        "zh": "腌的时候把香茅切薄片，长红椒斜切成段。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu, phi thơm hành tím và tỏi, cho sả, ớt vào đảo đến khi dậy mùi.",
+        "zh": "锅里烧热油，下红葱头末和蒜末炒香，再放香茅和辣椒炒出香味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho gà vào đảo đều, thêm chút nước, để lửa nhỏ đến khi gà chín và gần khô nước. Nêm lại cho vừa rồi tắt bếp.",
+        "zh": "下鸡块翻炒均匀，加一点水，转小火焖到鸡肉熟透、汤汁快收干，尝一下再调味，然后关火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Bày ra đĩa, ăn với cơm nóng.",
+        "zh": "装盘，配热米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Phi sả thật thơm trước khi cho gà vào, món sẽ dậy mùi hơn.",
+      "zh": "香茅先炒出香味再下鸡肉，整道菜会更香。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Bỏ đi khi đang để lửa nhỏ: nước cạn nhanh, đường trong nước ướp dễ cháy.",
+      "zh": "小火焖的时候走开，汤汁很快收干，腌料里的糖容易烧糊。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2–3 ngày, hâm lại bằng chảo.",
+    "zh": "密封冷藏可放2到3天，用锅回热。"
+  },
+  "substitutions": [
+    {
+      "id": "whole_chicken",
+      "with": {
+        "vi": "Đùi gà góc tư chặt miếng",
+        "zh": "鸡全腿剁块"
+      }
+    },
+    {
+      "id": "chili_sauce",
+      "with": {
+        "vi": "Bỏ bớt nếu không ăn cay",
+        "zh": "不吃辣可以少放或不放"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "treat": 2,
+    "happy": 2,
+    "stressed": 1
+  },
+  "weather": [
+    "rainy",
+    "cold",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Gà xào sả ớt",
+    "publisher": "Cookpad Vietnam (Kim Dung)",
+    "url": "https://cookpad.com/vn/cong-thuc/16054385",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "red"
+  ]
+}

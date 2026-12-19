@@ -1,0 +1,5 @@
+Đặt ảnh món ăn vào thư mục này (ví dụ: pho-ga.jpg), rồi trong tệp công thức thêm:
+  "photo": { "file": "pho-ga.jpg", "author": "Tên tác giả", "license": "Giấy phép", "url": "Link trang ảnh" }
+Ảnh tự chụp: chỉ cần { "file": "pho-ga.jpg" }.
+Nên dùng ảnh ngang tỉ lệ 4:3, khoảng 800×600 px, dung lượng dưới 200 KB.
+Xem hướng dẫn chi tiết trong HUONG-DAN-CHINH-SUA.md, mục 9.

@@ -1,0 +1,210 @@
+{
+  "id": "ca-kho-to",
+  "name": {
+    "vi": "Cá kho tộ",
+    "zh": "越式砂锅焖鱼"
+  },
+  "intlName": "Vietnamese clay pot braised fish",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Cá chim ướp nước mắm, nước màu và hành tỏi rồi kho liu riu trong tộ đất đến khi thịt săn, nước kho sánh mặn ngọt, rất đưa cơm.",
+    "zh": "鲳鱼用鱼露、焦糖色酱和葱蒜腌好，放进砂锅小火慢焖，鱼肉紧实，汤汁咸中带甜，特别下饭。"
+  },
+  "prepMin": 10,
+  "cookMin": 30,
+  "restMin": 30,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pomfret",
+      "amount": 600,
+      "unit": "g",
+      "note": {
+        "vi": "làm sạch, để ráo",
+        "zh": "收拾干净，沥干"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 30,
+      "unit": "g",
+      "note": {
+        "vi": "băm; bài gốc ghi chung 60 g hành tỏi băm",
+        "zh": "切末；原食谱写的是葱蒜末共60克"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 30,
+      "unit": "g",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát mỏng",
+        "zh": "切薄片"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 50,
+      "unit": "ml",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "caramel_sauce",
+      "amount": 0.5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "msg",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    },
+    {
+      "id": "chili",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "giã nhỏ, cho ai thích cay",
+        "zh": "捣碎，喜欢吃辣再放"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Pha nước ướp: khuấy tan nước mắm, đường, nước lọc, bột ngọt (nếu dùng), nước màu và tiêu.",
+        "zh": "调腌汁：把鱼露、白糖、清水、味精（可不放）、焦糖色酱和胡椒粉搅匀到化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rửa cá, để ráo rồi cho vào nước ướp cùng hành tỏi băm. Trộn nhẹ cho thấm và ướp khoảng 30 phút.",
+        "zh": "鱼洗净沥干，放进腌汁里，加入葱蒜末，轻轻拌匀，腌约30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Lót hành tây thái mỏng dưới đáy tộ (hoặc nồi nhỏ), xếp cá lên trên, đổ phần nước ướp vào. Kho ở lửa vừa.",
+        "zh": "砂锅（或小锅）底部铺上洋葱片，把鱼摆在上面，倒入腌汁，中火开始焖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi nước kho sủi bọt thì hạ nhỏ lửa, kho liu riu đến khi cá thấm vị và thịt săn chắc. Rắc hành lá, tiêu rồi tắt bếp.",
+        "zh": "汤汁冒泡后转小火慢慢焖，直到鱼入味、肉质紧实。撒上葱花和胡椒粉，关火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Bày ra đĩa hoặc để nguyên tộ ăn nóng với cơm. Ai thích cay thì thêm ớt giã.",
+        "zh": "盛到盘里，或者直接连砂锅上桌，配热米饭吃。喜欢辣的可以加点捣碎的辣椒。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Muốn có nhiều nước kho để chan cơm, pha thêm đường, nước mắm và nước theo tỉ lệ 1:1:1.",
+      "zh": "想多留些汤汁拌饭，可以按1:1:1的比例再多调一些白糖、鱼露和清水。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đảo cá trong lúc kho làm cá vỡ nát; chỉ nên nghiêng nồi hoặc rưới nước kho lên.",
+      "zh": "焖的时候翻动鱼块，鱼肉容易碎；只需晃一晃锅或把汤汁浇在鱼上。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội, cho vào hộp kín giữ tủ lạnh 2–3 ngày, hâm lại bằng nồi nhỏ.",
+    "zh": "放凉后装密封盒冷藏可放2到3天，用小锅回热。"
+  },
+  "substitutions": [
+    {
+      "id": "pomfret",
+      "with": {
+        "vi": "Cá basa, cá lóc hoặc cá thu cắt khúc",
+        "zh": "巴沙鱼、黑鱼或鲅鱼切段"
+      }
+    },
+    {
+      "id": "caramel_sauce",
+      "with": {
+        "vi": "Thắng 1 thìa đường đến màu cánh gián",
+        "zh": "1汤匙白糖熬成深琥珀色的糖色"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "sad": 2,
+    "lonely": 1,
+    "treat": 1
+  },
+  "weather": [
+    "rainy",
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Cá kho tộ",
+    "publisher": "Cookpad Vietnam (Nguyen Thanh Mai)",
+    "url": "https://cookpad.com/vn/cong-thuc/15509166",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown"
+  ]
+}

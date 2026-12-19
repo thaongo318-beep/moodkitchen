@@ -1,0 +1,184 @@
+{
+  "id": "apple-crumble",
+  "name": {
+    "vi": "Táo nướng phủ vụn bơ (apple crumble)",
+    "zh": "苹果酥粒甜点"
+  },
+  "intlName": "Apple crumble",
+  "cuisine": "other",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Món tráng miệng quen thuộc của Anh: táo thái lát trộn đường, phủ lớp vụn bột bơ đường rồi nướng vàng giòn, ăn nóng với kem tươi hoặc sốt trứng.",
+    "zh": "英国家常甜点：苹果片拌糖铺在烤盘里，盖一层黄油面粉碎，烤到金黄酥脆，趁热配淡奶油或卡仕达酱吃。"
+  },
+  "prepMin": 15,
+  "cookMin": 40,
+  "restMin": 10,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "apple",
+      "amount": 575,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 3 quả vừa, loại chua để nấu (Bramley); gọt, bỏ lõi, thái lát dày 1 cm",
+        "zh": "约3个中等大小，最好用偏酸的烹饪苹果；去皮去核，切1厘米厚的片"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 135,
+      "unit": "g",
+      "note": {
+        "vi": "2 thìa canh trộn táo, 110 g cho phần vụn",
+        "zh": "2汤匙拌苹果，110克做酥粒"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 175,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "amount": 110,
+      "unit": "g",
+      "note": {
+        "vi": "để lạnh, cắt hạt lựu",
+        "zh": "冷藏的，切小块"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "id": "oats",
+      "amount": 1,
+      "unit": "tbsp",
+      "optional": true
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "optional": true,
+      "note": {
+        "vi": "loại hạt to (demerara) để rắc mặt",
+        "zh": "粗粒黄糖，撒在表面"
+      }
+    },
+    {
+      "id": "cream",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "ăn kèm, hoặc sốt trứng custard",
+        "zh": "配着吃，也可以换成卡仕达酱"
+      }
+    }
+  ],
+  "tools": [
+    "knife",
+    "board",
+    "bowl",
+    "mold",
+    "oven"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 190°C (lò quạt 170°C). Trộn táo với 2 thìa canh đường, trải vào đĩa nướng tròn 23 cm sâu ít nhất 5 cm (hoặc đĩa vuông 20 cm), dùng tay ấn phẳng.",
+        "zh": "烤箱预热190°C（热风170°C）。苹果片拌上2汤匙白糖，铺进直径23厘米、至少5厘米深的圆烤盘（或20厘米方盘），用手压平。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn bột mì, 110 g đường và một nhúm muối. Cho bơ lạnh vào, dùng đầu ngón tay bóp vụn đến khi giống vụn bánh mì ẩm, bóp tan cả những cục to.",
+        "zh": "面粉、110克白糖和一小撮盐混合。加入冷黄油，用指尖搓到像湿润的面包屑，大块的也要搓开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rải phần vụn lên táo, dùng nĩa gạt phẳng, ấn nhẹ rồi kéo nĩa trên mặt cho đẹp. Rắc yến mạch và đường demerara nếu dùng.",
+        "zh": "把酥粒堆在苹果上，用叉子拨平，轻轻压一下，再用叉子在表面划出纹路。喜欢可以撒上燕麦和粗粒黄糖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đặt đĩa lên khay, nướng 35–40 phút đến khi mặt vàng và xiên dao nhỏ vào táo thấy mềm.",
+        "zh": "烤盘放在烤架托盘上，烤35到40分钟，表面金黄、小刀能轻松插进苹果就好了。"
+      },
+      "timerSec": 2400
+    },
+    {
+      "text": {
+        "vi": "Để nguội 10 phút rồi múc ra ăn với kem tươi hoặc sốt trứng.",
+        "zh": "放凉10分钟再盛出来，配淡奶油或卡仕达酱吃。"
+      },
+      "timerSec": 600
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng táo ăn thường thay cho táo Bramley thì thái mỏng hơn và kiểm tra bằng dao sớm hơn vì táo chín nhanh hơn. Có thể thêm 1/2 thìa cà phê quế vào táo.",
+      "zh": "用普通苹果代替英国烹饪苹果时要切薄一点，并早点用刀试熟度，熟得更快。苹果里也可以加半茶匙肉桂粉。"
+    },
+    {
+      "vi": "Món không có trứng nên dễ chia đôi nguyên liệu để nướng trong đĩa nhỏ, vẫn kiểm tra táo bằng dao như trên.",
+      "zh": "这道甜点不用鸡蛋，材料减半用小烤盘做也方便，同样用小刀试苹果熟没熟。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dùng bơ mềm hoặc xay bột quá lâu trong máy: vụn bị dính bết thay vì tơi như cát.",
+      "zh": "黄油太软，或用料理机搅太久，酥粒会结成一团，而不是松散的沙粒状。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ấm ngay sau khi nướng; trang gốc không ghi cách bảo quản.",
+    "zh": "刚烤好温热时最好吃；原文没写保存方法。"
+  },
+  "substitutions": [
+    {
+      "id": "cream",
+      "with": {
+        "vi": "Sốt trứng custard hoặc clotted cream",
+        "zh": "卡仕达酱或英式凝脂奶油"
+      }
+    }
+  ],
+  "moods": {
+    "sad": 3,
+    "lonely": 2,
+    "treat": 2,
+    "homesick": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner"
+  ],
+  "colors": [
+    "brown",
+    "yellow"
+  ],
+  "source": {
+    "title": "The best apple crumble",
+    "publisher": "Good Food Middle East",
+    "url": "https://bbcgoodfoodme.com/recipes/best-apple-crumble",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

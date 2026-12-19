@@ -1,0 +1,291 @@
+{
+  "cuisines": {
+    "vn": {
+      "vi": "Việt Nam",
+      "zh": "越南菜"
+    },
+    "th": {
+      "vi": "Thái Lan",
+      "zh": "泰国菜"
+    },
+    "cn": {
+      "vi": "Trung Quốc",
+      "zh": "中国菜"
+    },
+    "jp": {
+      "vi": "Nhật Bản",
+      "zh": "日本料理"
+    },
+    "kr": {
+      "vi": "Hàn Quốc",
+      "zh": "韩国料理"
+    },
+    "fr": {
+      "vi": "Pháp",
+      "zh": "法国菜"
+    },
+    "us": {
+      "vi": "Mỹ",
+      "zh": "美国菜"
+    },
+    "it": {
+      "vi": "Ý",
+      "zh": "意大利菜"
+    },
+    "in": {
+      "vi": "Ấn Độ",
+      "zh": "印度菜"
+    },
+    "mx": {
+      "vi": "Mexico",
+      "zh": "墨西哥菜"
+    },
+    "other": {
+      "vi": "Nước khác",
+      "zh": "其他"
+    }
+  },
+  "dishTypes": {
+    "soup": {
+      "vi": "Canh, súp",
+      "zh": "汤"
+    },
+    "noodle": {
+      "vi": "Món mì, bún",
+      "zh": "面食"
+    },
+    "rice": {
+      "vi": "Món cơm",
+      "zh": "米饭类"
+    },
+    "stirfry": {
+      "vi": "Món xào",
+      "zh": "炒菜"
+    },
+    "salad": {
+      "vi": "Gỏi, salad",
+      "zh": "沙拉凉拌"
+    },
+    "egg": {
+      "vi": "Món trứng",
+      "zh": "蛋类菜"
+    },
+    "snack": {
+      "vi": "Món ăn nhẹ",
+      "zh": "小吃"
+    },
+    "dessert": {
+      "vi": "Tráng miệng",
+      "zh": "甜品"
+    },
+    "drink": {
+      "vi": "Đồ uống",
+      "zh": "饮品"
+    },
+    "bread": {
+      "vi": "Bánh mì, bánh",
+      "zh": "面包饼类"
+    },
+    "curry": {
+      "vi": "Cà ri",
+      "zh": "咖喱"
+    },
+    "pasta": {
+      "vi": "Mì Ý",
+      "zh": "意面"
+    },
+    "porridge": {
+      "vi": "Cháo",
+      "zh": "粥"
+    },
+    "roll": {
+      "vi": "Món cuốn",
+      "zh": "卷类"
+    }
+  },
+  "difficulty": {
+    "easy": {
+      "vi": "Dễ",
+      "zh": "简单"
+    },
+    "medium": {
+      "vi": "Trung bình",
+      "zh": "中等"
+    },
+    "hard": {
+      "vi": "Khó",
+      "zh": "较难"
+    }
+  },
+  "cost": {
+    "1": {
+      "vi": "Tiết kiệm",
+      "zh": "实惠"
+    },
+    "2": {
+      "vi": "Vừa phải",
+      "zh": "适中"
+    },
+    "3": {
+      "vi": "Hơi cao",
+      "zh": "偏高"
+    }
+  },
+  "tools": {
+    "pot": {
+      "vi": "Nồi",
+      "zh": "汤锅"
+    },
+    "pan": {
+      "vi": "Chảo",
+      "zh": "平底锅"
+    },
+    "wok": {
+      "vi": "Chảo sâu lòng",
+      "zh": "炒锅"
+    },
+    "knife": {
+      "vi": "Dao",
+      "zh": "菜刀"
+    },
+    "board": {
+      "vi": "Thớt",
+      "zh": "砧板"
+    },
+    "bowl": {
+      "vi": "Bát tô",
+      "zh": "大碗"
+    },
+    "rice_cooker": {
+      "vi": "Nồi cơm điện",
+      "zh": "电饭锅"
+    },
+    "oven": {
+      "vi": "Lò nướng",
+      "zh": "烤箱"
+    },
+    "microwave": {
+      "vi": "Lò vi sóng",
+      "zh": "微波炉"
+    },
+    "kettle": {
+      "vi": "Ấm đun nước",
+      "zh": "烧水壶"
+    },
+    "grater": {
+      "vi": "Dụng cụ bào",
+      "zh": "擦丝器"
+    },
+    "strainer": {
+      "vi": "Rổ lọc",
+      "zh": "滤网"
+    },
+    "mortar": {
+      "vi": "Cối giã",
+      "zh": "研钵"
+    },
+    "jar": {
+      "vi": "Hũ có nắp",
+      "zh": "带盖玻璃罐"
+    },
+    "phin": {
+      "vi": "Phin pha cà phê",
+      "zh": "越南滴滤咖啡壶"
+    },
+    "mixer": {
+      "vi": "Máy đánh trứng",
+      "zh": "电动打蛋器"
+    },
+    "steamer": {
+      "vi": "Xửng hấp",
+      "zh": "蒸笼"
+    },
+    "mold": {
+      "vi": "Khuôn bánh",
+      "zh": "模具"
+    }
+  },
+  "traits": {
+    "one_pot": {
+      "vi": "Nấu một nồi",
+      "zh": "一锅出"
+    },
+    "no_cook": {
+      "vi": "Không cần nấu",
+      "zh": "免开火"
+    },
+    "beginner": {
+      "vi": "Người mới vào bếp",
+      "zh": "新手友好"
+    },
+    "solo": {
+      "vi": "Nấu cho một người",
+      "zh": "一人食"
+    },
+    "student": {
+      "vi": "Hợp túi tiền sinh viên",
+      "zh": "学生党友好"
+    },
+    "leftovers": {
+      "vi": "Để dành bữa sau được",
+      "zh": "可留到下一顿"
+    },
+    "fridge_only": {
+      "vi": "Chỉ cần tủ lạnh, không cần lò",
+      "zh": "只用冰箱，不用烤箱"
+    },
+    "air_fryer": {
+      "vi": "Làm được bằng nồi chiên không dầu",
+      "zh": "可用空气炸锅"
+    }
+  },
+  "allergens": {
+    "gluten": {
+      "vi": "Gluten (lúa mì)",
+      "zh": "麸质（小麦）"
+    },
+    "crustacean": {
+      "vi": "Tôm, cua",
+      "zh": "虾蟹类"
+    },
+    "egg": {
+      "vi": "Trứng",
+      "zh": "蛋类"
+    },
+    "fish": {
+      "vi": "Cá",
+      "zh": "鱼类"
+    },
+    "peanut": {
+      "vi": "Đậu phộng",
+      "zh": "花生"
+    },
+    "soy": {
+      "vi": "Đậu nành",
+      "zh": "大豆"
+    },
+    "milk": {
+      "vi": "Sữa",
+      "zh": "乳制品"
+    },
+    "tree_nut": {
+      "vi": "Các loại hạt",
+      "zh": "坚果"
+    },
+    "sesame": {
+      "vi": "Mè (vừng)",
+      "zh": "芝麻"
+    },
+    "mollusc": {
+      "vi": "Nghêu, sò, mực",
+      "zh": "贝类、鱿鱼等"
+    }
+  },
+  "timeOptions": [
+    5,
+    10,
+    15,
+    30,
+    60
+  ]
+}

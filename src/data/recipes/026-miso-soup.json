@@ -1,0 +1,178 @@
+{
+  "id": "miso-soup",
+  "name": {
+    "vi": "Súp miso đậu phụ",
+    "zh": "豆腐味噌汤"
+  },
+  "intlName": "Tofu miso soup",
+  "cuisine": "jp",
+  "dishType": "soup",
+  "description": {
+    "vi": "Nước dùng dashi nấu từ tảo kombu và cá bào, hòa miso, thêm đậu phụ non và rong biển.",
+    "zh": "用昆布和木鱼花熬出日式高汤，化入味噌，加嫩豆腐和裙带菜。"
+  },
+  "prepMin": 7,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "water",
+      "amount": 960,
+      "unit": "ml"
+    },
+    {
+      "id": "kombu",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "katsuobushi",
+      "unit": "to_taste",
+      "note": {
+        "vi": "khoảng 1 cốc (cup) nén chặt",
+        "zh": "约压实的1杯"
+      }
+    },
+    {
+      "id": "tofu",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "cắt khối nhỏ",
+        "zh": "切小块"
+      }
+    },
+    {
+      "id": "miso",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "wakame",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "strainer",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho nước và kombu vào nồi. Có thời gian thì ngâm kombu vài giờ cho nước ngọt hơn.",
+        "zh": "锅里放清水和昆布。有时间的话，先泡几个小时，汤会更鲜。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun lửa vừa nhỏ đến khi nước gần sôi thì vớt kombu ra, không để nước sôi mạnh khi còn kombu.",
+        "zh": "中小火加热，快煮开时把昆布捞出，有昆布时不要大滚。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho cá bào vào, đun liu riu khoảng 30 giây rồi tắt bếp, để yên khoảng 10 phút. Lọc bỏ cá bào, giữ lại nước dashi.",
+        "zh": "放入木鱼花，小火煮约30秒后关火，静置约10分钟。滤掉木鱼花，留下高汤。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Ngâm rong wakame khô trong nước vài phút cho nở rồi vắt ráo. Đun dashi đến khi nóng lại, cho đậu phụ vào.",
+        "zh": "干裙带菜用水泡几分钟至泡发，挤干。把高汤重新加热，放入豆腐。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Hạ lửa nhỏ. Cho miso vào vợt nhỏ hoặc muôi, nhúng vào nồi và dùng đũa khuấy cho tan hết.",
+        "zh": "转小火。把味噌放进小滤网或汤勺里，浸入汤中，用筷子搅到完全化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thêm wakame và hành lá, tắt bếp ngay. Không để súp sôi sau khi đã cho miso.",
+        "zh": "加入裙带菜和葱花，马上关火。味噌下锅后就不要再煮开了。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Miso mỗi loại mặn khác nhau: cho 3 thìa trước, nếm rồi thêm.",
+      "zh": "不同味噌咸度不同，先放3汤匙，尝过再加。"
+    },
+    {
+      "vi": "Không có kombu và cá bào thì dùng hạt nêm dashi pha sẵn theo hướng dẫn trên gói.",
+      "zh": "没有昆布和木鱼花，可以按包装说明用日式高汤粉代替。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đun sôi súp sau khi cho miso làm mất mùi thơm của miso.",
+      "zh": "放了味噌后再煮开，会失去味噌的香味。"
+    }
+  ],
+  "storage": {
+    "vi": "Dashi để tủ lạnh được 3 ngày. Súp đã có miso nên ăn trong ngày, hâm nóng nhưng đừng để sôi.",
+    "zh": "高汤可冷藏3天。加了味噌的汤最好当天喝完，回热时不要煮开。"
+  },
+  "substitutions": [
+    {
+      "id": "katsuobushi",
+      "with": {
+        "vi": "Nấm đông cô khô, nếu muốn món chay",
+        "zh": "干香菇（想做素汤时）"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "lonely": 2,
+    "sad": 2,
+    "stressed": 1,
+    "try_new": 2
+  },
+  "weather": [
+    "cold",
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot"
+  ],
+  "source": {
+    "title": "Homemade Miso Soup with Tofu",
+    "publisher": "Just One Cookbook (Namiko Chen)",
+    "url": "https://www.justonecookbook.com/basic-tofu-miso-soup/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown",
+    "white",
+    "green"
+  ]
+}

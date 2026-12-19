@@ -1,0 +1,199 @@
+{
+  "id": "ga-nuong-sa",
+  "name": {
+    "vi": "Gà nướng sả",
+    "zh": "越式香茅烤鸡腿"
+  },
+  "intlName": "Vietnamese lemongrass roast chicken",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Đùi gà ướp sả, tỏi, dầu hào, mật ong và chút ngũ vị hương, nướng lò rồi đẩy lửa mặt trên cho da xém giòn, ăn với cơm trắng.",
+    "zh": "鸡腿用香茅、大蒜、蚝油、蜂蜜和少许五香粉腌好，进烤箱烤熟后再开上火把皮烤得焦香酥脆，配白米饭。"
+  },
+  "prepMin": 65,
+  "cookMin": 35,
+  "difficulty": "easy",
+  "servings": 9,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_thigh",
+      "amount": 1800,
+      "unit": "g",
+      "note": {
+        "vi": "đùi gà, có xương hoặc rút xương",
+        "zh": "鸡腿，带骨或去骨都行"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "honey",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 1,
+      "unit": "tbsp",
+      "optional": true
+    },
+    {
+      "id": "five_spice",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "amount": 8,
+      "unit": "tbsp",
+      "note": {
+        "vi": "chỉ dùng 2/3 phần gốc, thái khoanh mỏng rồi băm",
+        "zh": "只用靠根部的三分之二，先切薄圈再剁碎"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trộn dầu hào, xì dầu, nước mắm, mật ong, đường, rượu Thiệu Hưng, ngũ vị hương, tiêu, tỏi và sả. Nếm thử, thấy ngọt quá thì giảm đường.",
+        "zh": "把蚝油、生抽、鱼露、蜂蜜、白糖、绍兴酒、五香粉、黑胡椒、蒜末和香茅末拌匀。尝一下，太甜就少放点糖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Với đùi có xương, dùng kéo hoặc dao rạch dọc quanh xương cho miếng thịt mở phẳng ra, gà sẽ chín nhanh và đều hơn. Áo đều sốt ướp lên gà, để tủ lạnh ít nhất 1 tiếng, qua đêm càng ngon.",
+        "zh": "带骨鸡腿用剪刀或刀沿骨头划开，让肉摊平，这样熟得更快更均匀。把腌料均匀裹在鸡肉上，冷藏至少1小时，腌一夜最好。"
+      },
+      "timerSec": 3600
+    },
+    {
+      "text": {
+        "vi": "Lót giấy bạc vào khay, đặt vỉ lên trên nếu có, xếp gà với mặt da úp xuống.",
+        "zh": "烤盘铺上锡纸，有烤网就架上烤网，把鸡腿皮朝下摆好。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng ở 200°C: gà rút xương 15 phút rồi lật, nướng thêm 15 phút; gà có xương nướng 20 phút mỗi mặt.",
+        "zh": "200°C烤：去骨鸡腿烤15分钟后翻面，再烤15分钟；带骨鸡腿每面烤20分钟。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Chuyển khay lên tầng cao nhất, phết nước gà tiết ra lên hai mặt, bật chế độ nướng mặt trên ở mức cao nhất, nướng 1–2 phút mỗi mặt đến khi da giòn và xém như ý.",
+        "zh": "把烤盘移到最上层，两面刷上烤出来的汤汁，开到最高温上火，每面烤1到2分钟，烤到皮脆、焦色合你心意。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bài gốc cũng hướng dẫn nồi chiên không dầu: xếp một lớp, da úp xuống, 175°C khoảng 10 phút mỗi mặt (gà có xương 12 phút), làm từng mẻ.",
+      "zh": "原文也给了空气炸锅做法：单层摆放、皮朝下，175°C每面约10分钟（带骨的12分钟），分批做。"
+    },
+    {
+      "vi": "Không có sả thì vẫn làm được, gà vẫn ngon.",
+      "zh": "没有香茅也能做，鸡肉照样好吃。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đặt gà nằm thẳng trong nước tiết ra: da không se lại và khó xém đẹp. Kê vỉ để gà cao ráo.",
+      "zh": "鸡腿直接泡在烤出的汤汁里，皮不容易收干上色。最好架在烤网上。"
+    }
+  ],
+  "storage": {
+    "vi": "Gà nướng thừa giữ trong hộp kín ở tủ lạnh, hâm lại bằng lò hoặc nồi chiên không dầu cho da đỡ mềm.",
+    "zh": "剩下的烤鸡密封冷藏，用烤箱或空气炸锅回热，鸡皮不容易变软。"
+  },
+  "substitutions": [
+    {
+      "id": "shaoxing_wine",
+      "with": {
+        "vi": "Rượu sherry khô, hoặc bỏ qua",
+        "zh": "干雪莉酒，或者不放"
+      }
+    },
+    {
+      "id": "five_spice",
+      "with": {
+        "vi": "Bỏ qua",
+        "zh": "不放"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "homesick": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Vietnamese Lemongrass Roast Chicken (Gà Nướng)",
+    "publisher": "Vicky Pham",
+    "url": "https://vickypham.com/blog/vietnamese-roasted-chicken",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "yellow"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "hot-sour-potato",
+  "name": {
+    "vi": "Khoai tây sợi xào chua cay",
+    "zh": "酸辣土豆丝"
+  },
+  "intlName": "Hot and sour shredded potato",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Khoai tây thái sợi xào nhanh với ớt khô, hoa tiêu và giấm đen, giòn và chua cay.",
+    "zh": "土豆切丝，和干辣椒、花椒、陈醋一起快炒，脆爽酸辣。"
+  },
+  "prepMin": 17,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "potato",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "củ to",
+        "zh": "大个"
+      }
+    },
+    {
+      "id": "dried_chili",
+      "amount": 4,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "cắt đoạn",
+        "zh": "剪段"
+      }
+    },
+    {
+      "id": "sichuan_pepper",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "để nguyên hạt",
+        "zh": "整粒"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát",
+        "zh": "切片"
+      }
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Gọt vỏ khoai, thái lát mỏng rồi thái sợi thật đều. Ngâm sợi khoai trong nước lạnh, xả vài lần đến khi nước trong rồi để thật ráo.",
+        "zh": "土豆去皮，先切薄片再切成均匀的细丝。土豆丝泡在冷水里，换几次水洗到水变清，然后彻底沥干。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu, cho hoa tiêu vào phi ở lửa nhỏ đến khi thơm rồi vớt bỏ hạt (thích tê thì để lại).",
+        "zh": "锅里热油，小火放入花椒炸香，然后捞出（喜欢麻可以不捞）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho tỏi và ớt khô vào phi nhanh cho thơm, không để ớt cháy.",
+        "zh": "下蒜片和干辣椒快速炒香，不要炒糊。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Tăng lửa lớn, cho khoai vào đảo nhanh khoảng 2 phút đến khi khoai trong nhưng vẫn giòn.",
+        "zh": "转大火，放入土豆丝快速翻炒约2分钟，炒到土豆丝变透明但依然脆爽。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Nêm muối và xì dầu, rưới giấm đen dọc thành chảo, đảo đều. Rắc hành lá, ngò rồi tắt bếp.",
+        "zh": "加盐和生抽，沿锅边淋入陈醋，翻炒均匀。撒上葱花和香菜，关火出锅。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Rửa khoai cho trôi bớt tinh bột thì sợi khoai mới giòn, không dính.",
+      "zh": "把土豆丝的淀粉洗掉，炒出来才脆，不会粘在一起。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào lửa nhỏ quá lâu khiến khoai mềm nhũn.",
+      "zh": "火太小炒太久，土豆丝会变软变面。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay; để lâu khoai mất độ giòn.",
+    "zh": "建议现炒现吃，放久了就不脆了。"
+  },
+  "substitutions": [
+    {
+      "id": "black_vinegar",
+      "with": {
+        "vi": "Giấm gạo",
+        "zh": "米醋"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 3,
+    "irritated": 1,
+    "stressed": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "student",
+    "beginner"
+  ],
+  "source": {
+    "title": "Spicy and Sour Potato (酸辣土豆丝)",
+    "publisher": "China Sichuan Food (Elaine)",
+    "url": "https://www.chinasichuanfood.com/?p=342",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "yellow",
+    "red"
+  ]
+}

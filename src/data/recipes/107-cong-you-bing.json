@@ -1,0 +1,214 @@
+{
+  "id": "cong-you-bing",
+  "name": {
+    "vi": "Bánh hành chiên kiểu Trung Hoa",
+    "zh": "葱油饼"
+  },
+  "intlName": "Scallion pancakes (cong you bing)",
+  "cuisine": "cn",
+  "dishType": "bread",
+  "description": {
+    "vi": "Bột mì nhồi nước nóng, cán mỏng, rải hành, cuộn tròn rồi cán lại để có nhiều lớp, áp chảo đến vàng giòn và chấm nước tương tỏi.",
+    "zh": "烫面面团擀开，刷油撒葱花，卷起来盘成圆再擀成饼，煎到两面金黄、层次分明，蘸着蒜香酱油吃。"
+  },
+  "prepMin": 40,
+  "cookMin": 20,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "all_purpose_flour",
+      "amount": 190,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1,5 cốc",
+        "zh": "约1.5杯"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 135,
+      "unit": "ml",
+      "note": {
+        "vi": "120 ml nước nóng để nhồi bột, 1 thìa canh cho nước chấm",
+        "zh": "120毫升热水和面，1汤匙调蘸汁"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái mỏng cho bánh; thêm 1 thìa canh hành thái cho nước chấm",
+        "zh": "切细葱花做饼；另备1汤匙葱花调蘸汁"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "để quét lên bột; khoảng 1 thìa canh mỗi lần rán",
+        "zh": "刷面饼用；每次煎饼约1汤匙"
+      }
+    },
+    {
+      "id": "sesame_seeds",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "unit": "pinch",
+      "note": {
+        "vi": "khoảng 1/8 thìa cà phê",
+        "zh": "约1/8茶匙"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "băm thật nhỏ",
+        "zh": "切细末"
+      }
+    }
+  ],
+  "tools": [
+    "bowl",
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho bột mì vào tô, đổ 120 ml nước nóng vào, khuấy đến khi thành khối bột.",
+        "zh": "面粉放进盆里，倒入120毫升热水，边倒边搅，搅成面絮后揉成团。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rắc chút bột lên mặt bàn, nhồi khoảng 5 phút đến khi bột mịn.",
+        "zh": "案板上撒点干面粉，把面团揉5分钟左右，揉到表面光滑。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Cho bột lại vào tô, đậy kín, để nghỉ 30 phút. Trong lúc chờ, thái hành và pha nước chấm từ xì dầu, giấm đen, 1 thìa canh nước, đường, tỏi và hành.",
+        "zh": "面团放回盆里盖好，醒30分钟。趁这时切好葱花，再用生抽、香醋、1汤匙清水、糖、蒜末和葱花调好蘸汁。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Chia bột làm ba phần. Cán mỗi phần thành hình tròn đường kính khoảng 18 cm, sau mỗi lần cán xoay bột một phần tư vòng để bánh tròn đều và không dính.",
+        "zh": "面团分成三等份，每份擀成直径18厘米左右的圆饼，每擀一下就把面饼转四分之一圈，这样擀出来更圆，也不容易粘案板。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Quét dầu lên mặt bánh, rắc muối và hành. Cuộn chặt thành thỏi dài, cuộn tiếp thành hình xoắn ốc như vỏ ốc sên, rồi cán dẹt thành bánh khoảng 15 cm, giữ bánh hơi dày.",
+        "zh": "面饼上刷一层油，撒盐和葱花，从一边卷成长条，再盘成蜗牛一样的圆饼，然后擀成直径15厘米左右的饼，别擀得太薄。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rắc mè lên mặt bánh, ấn nhẹ cho dính. Làm tương tự với hai phần bột còn lại.",
+        "zh": "饼面撒上熟芝麻，轻轻按一下让芝麻粘牢。剩下两份面团也照这样做好。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng chảo chống dính hoặc chảo gang với khoảng 1 thìa canh dầu, rán mỗi bánh 3–4 phút một mặt đến khi vàng nâu.",
+        "zh": "不粘锅或铸铁锅里放1汤匙左右的油烧热，饼下锅每面煎3到4分钟，煎到金黄。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Cắt bánh thành miếng tam giác, chấm với nước chấm.",
+        "zh": "煎好的饼切成三角块，蘸着蘸汁吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Xoay bột một phần tư vòng sau mỗi lần cán giúp bánh tròn đều và không dính mặt bàn.",
+      "zh": "每擀一下转四分之一圈，饼会更圆，也不容易粘在案板上。"
+    },
+    {
+      "vi": "Muốn làm nhiều thì cứ nhân đôi, nhân ba lượng nguyên liệu; nước chấm cũng có thể pha theo khẩu vị riêng.",
+      "zh": "人多的话配料可以按比例翻倍；蘸汁也可以按自己的口味来调。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cán lần cuối quá mỏng thì bánh mất độ dày, ăn khô và cứng.",
+      "zh": "最后一次擀得太薄，饼就没有厚度，吃起来又干又硬。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi vừa rán; bánh nguội cho hộp kín để tủ lạnh 1–2 ngày, áp chảo lại cho giòn.",
+    "zh": "刚出锅最好吃；放凉后密封冷藏1到2天，吃的时候再下锅煎一煎，又会变脆。"
+  },
+  "substitutions": [
+    {
+      "id": "black_vinegar",
+      "with": {
+        "vi": "Giấm gạo",
+        "zh": "米醋"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 2,
+    "homesick": 3,
+    "happy": 2,
+    "try_new": 2
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "student"
+  ],
+  "source": {
+    "title": "Cong You Bing Scallion Pancakes with Dipping Sauce",
+    "publisher": "The Woks of Life (Sarah Leung)",
+    "url": "https://thewoksoflife.com/scallion-pancakes-with-garlic-soy-dipping-sauce/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "brown",
+    "green"
+  ]
+}

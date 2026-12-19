@@ -1,0 +1,280 @@
+{
+  "id": "dan-dan-mian",
+  "name": {
+    "vi": "Mì Dan Dan Tứ Xuyên",
+    "zh": "担担面"
+  },
+  "intlName": "Dan dan noodles",
+  "cuisine": "cn",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Mì trộn Tứ Xuyên: sốt mè béo, dầu ớt và hoa tiêu tê nhẹ, phủ thịt băm xào cải muối và đậu phộng giòn. Một bát đậm vị cho bữa tối nhanh.",
+    "zh": "四川街头小吃：芝麻酱、红油和花椒粉调成麻辣香浓的底料，铺上芽菜炒的肉末和酥脆的花生碎，拌匀就是一碗过瘾的晚饭。"
+  },
+  "prepMin": 10,
+  "cookMin": 15,
+  "difficulty": "medium",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "ground_pork",
+      "amount": 115,
+      "unit": "g",
+      "note": {
+        "vi": "hoặc bò xay",
+        "zh": "也可以用牛肉末"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 8,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "2 thìa cà phê ướp thịt, 2 thìa canh cho sốt",
+        "zh": "2茶匙拌肉末，2汤匙调底料"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "peanut",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nguồn dùng đậu phộng sống đã bóc vỏ lụa, đập dập",
+        "zh": "原方用去皮生花生，压成粗粒"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "preserved_mustard",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "chili_flakes",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sesame_paste",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "để pha loãng sốt mè; nước luộc mì tính riêng",
+        "zh": "用来澥芝麻酱，煮面的水另算"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sichuan_pepper",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "xay mịn",
+        "zh": "磨成粉"
+      }
+    },
+    {
+      "id": "chili_oil",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "unit": "pinch"
+    },
+    {
+      "id": "wheat_noodles",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "mì khô sợi nhỏ hoặc mì tươi, khoảng 100 g mỗi phần",
+        "zh": "细干面或鲜面，每份约100克"
+      }
+    },
+    {
+      "id": "bok_choy",
+      "unit": "piece",
+      "note": {
+        "vi": "một nắm rau lá: cải thìa, cải ngọt hoặc cải bó xôi",
+        "zh": "一把绿叶菜，小油菜、菜心或菠菜都可以"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "wok",
+    "bowl",
+    "strainer",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho thịt băm vào bát, thêm 2 thìa cà phê xì dầu và rượu, trộn đều và đánh tơi thịt hết mức.",
+        "zh": "肉末放进碗里，加2茶匙生抽和料酒拌匀，尽量把肉末搅散。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho dầu vào chảo nguội cùng đậu phộng, rang lửa nhỏ đến khi vàng đều. Vớt đậu phộng ra, giữ dầu trong chảo.",
+        "zh": "冷锅倒油，放入花生，小火慢慢炸到金黄，捞出花生，油留在锅里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dùng phần dầu đó xào thịt cùng gừng, cải muối và ớt khô vụn đến khi thịt chín hẳn, trút ra để riêng.",
+        "zh": "用锅里的油把肉末和姜末、芽菜、干辣椒碎一起炒，炒到肉末完全熟透，盛出备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khuấy sốt mè với 1,5 thìa canh nước đến khi mịn và hơi lỏng. Thêm tỏi, 2 thìa canh xì dầu, giấm, bột hoa tiêu, dầu ớt và đường, trộn đều.",
+        "zh": "芝麻酱加1.5汤匙清水搅开，搅到顺滑、能稍微流动。再加蒜末、2汤匙生抽、香醋、花椒粉、红油和糖拌匀，底料就调好了。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi một nồi nước lớn, luộc mì theo hướng dẫn trên gói, cuối cùng thả rau vào. Vớt ra, xả nhanh qua nước lạnh cho bớt nhớt.",
+        "zh": "烧一大锅水，按包装上的时间煮面，快出锅时放入青菜。捞出后用凉水稍微冲一下，冲掉多余的淀粉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chia sốt vào hai bát, cho mì và rau lên, phủ thịt xào và đậu phộng, rắc hành lá. Trộn đều trước khi ăn.",
+        "zh": "底料分到两个碗里，放上面条和青菜，再铺上肉末和花生碎，撒点葱花，吃之前拌匀。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Sốt mè Trung Hoa làm từ mè rang nên thơm đậm; sốt tahini có vị khác, không thay thế y hệt được.",
+      "zh": "中式芝麻酱是用熟芝麻磨的，香味更浓，和中东芝麻酱味道不一样，不能直接替换。"
+    },
+    {
+      "vi": "Có thể pha sẵn sốt (chưa cho tỏi) và xào sẵn thịt, đậu phộng; tối về chỉ cần luộc mì.",
+      "zh": "底料（先不放蒜）、肉末和花生都可以提前做好，下班回家只要煮个面。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Thả đậu phộng vào dầu đang nóng dễ cháy; nên cho vào từ lúc dầu còn nguội.",
+      "zh": "花生下到热油里很容易炸糊，要冷油下锅慢慢炸。"
+    }
+  ],
+  "storage": {
+    "vi": "Sốt (chưa cho tỏi) giữ tủ lạnh được 1 tuần; thịt xào và đậu phộng để hộp kín trong tủ lạnh 4 ngày; mì thì luộc mới mỗi lần.",
+    "zh": "底料不放蒜可以冷藏一周，肉末和花生密封冷藏4天，面条每次现煮。"
+  },
+  "substitutions": [
+    {
+      "id": "ground_pork",
+      "with": {
+        "vi": "Nấm hương hoặc nấm đùi gà băm nhỏ cho bản chay",
+        "zh": "香菇或杏鲍菇切碎，做成素版"
+      }
+    },
+    {
+      "id": "wheat_noodles",
+      "with": {
+        "vi": "Bún gạo sợi tròn hoặc miến nếu cần không gluten",
+        "zh": "需要无麸质的话可以用米粉或粉丝"
+      }
+    },
+    {
+      "id": "preserved_mustard",
+      "with": {
+        "vi": "Cải muối Tứ Xuyên loại khác (cha chai hoặc nha thái) đều dùng được",
+        "zh": "芽菜和榨菜可以互换"
+      }
+    }
+  ],
+  "moods": {
+    "stressed": 2,
+    "irritated": 2,
+    "try_new": 3,
+    "treat": 2
+  },
+  "weather": [
+    "cold",
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Dan Dan Noodles (Spicy Sichuan Noodles, 担担面)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/dan-dan-noodles/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "red",
+    "brown",
+    "green"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "_ghi_chu": "Mỗi dòng trong 'groups' là một nhóm từ cùng nghĩa. Gõ một từ trong nhóm sẽ tìm được món chứa các từ còn lại. Viết tiếng Việt có hay không dấu đều được.",
+  "groups": [
+    [
+      "西红柿",
+      "番茄"
+    ],
+    [
+      "土豆",
+      "马铃薯",
+      "洋芋"
+    ],
+    [
+      "甜点",
+      "甜品",
+      "点心"
+    ],
+    [
+      "蛋糕",
+      "糕点"
+    ],
+    [
+      "米线",
+      "米粉"
+    ],
+    [
+      "豆腐",
+      "豆干"
+    ],
+    [
+      "đậu phụ",
+      "đậu hũ",
+      "đậu hủ",
+      "tàu hũ"
+    ],
+    [
+      "thịt heo",
+      "thịt lợn"
+    ],
+    [
+      "heo",
+      "lợn"
+    ],
+    [
+      "bắp",
+      "ngô"
+    ],
+    [
+      "bắp cải",
+      "cải bắp"
+    ],
+    [
+      "dứa",
+      "thơm",
+      "khóm"
+    ],
+    [
+      "mì",
+      "mỳ"
+    ],
+    [
+      "tráng miệng",
+      "món ngọt"
+    ],
+    [
+      "khoai tây",
+      "khoai"
+    ],
+    [
+      "trứng",
+      "trứng gà"
+    ]
+  ]
+}

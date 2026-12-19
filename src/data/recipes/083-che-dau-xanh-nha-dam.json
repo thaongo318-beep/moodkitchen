@@ -1,0 +1,149 @@
+{
+  "id": "che-dau-xanh-nha-dam",
+  "name": {
+    "vi": "Chè đậu xanh nha đam",
+    "zh": "越式芦荟绿豆糖水"
+  },
+  "intlName": "Vietnamese mung bean and aloe vera sweet soup",
+  "cuisine": "vn",
+  "dishType": "dessert",
+  "description": {
+    "vi": "Đậu xanh cà nấu nhừ với đường phèn, thêm nha đam giòn mát, ăn nóng hay để lạnh với đá đều được.",
+    "zh": "去皮绿豆加冰糖煮到软烂，再放入脆爽的芦荟，热着吃或加冰吃都可以。"
+  },
+  "prepMin": 15,
+  "cookMin": 30,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "mung_bean",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "aloe_vera",
+      "amount": 1000,
+      "unit": "g",
+      "note": {
+        "vi": "gọt vỏ xanh, lấy phần thịt, rửa sạch nhớt, cắt hạt lựu",
+        "zh": "削去绿皮取肉，洗掉黏液，切丁"
+      }
+    },
+    {
+      "id": "rock_sugar",
+      "amount": 200,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ để nấu đậu",
+        "zh": "够煮绿豆的量"
+      }
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Vo sạch đậu xanh, cho vào nồi nước nấu, thỉnh thoảng hớt bọt, đến khi đậu chín mềm.",
+        "zh": "绿豆淘洗干净，加水下锅煮，不时撇去浮沫，煮到绿豆软烂。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trong lúc nấu đậu, gọt bỏ vỏ nha đam, rửa thật kỹ cho hết nhớt rồi để ráo.",
+        "zh": "煮豆的同时，把芦荟削皮，反复冲洗去掉黏液，沥干。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi đậu đã chín, cho nha đam và đường phèn vào, khuấy đến khi đường tan, nêm độ ngọt cho vừa.",
+        "zh": "绿豆煮好后放入芦荟和冰糖，搅拌到冰糖化开，按口味调整甜度。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Ăn nóng hoặc để nguội rồi thêm đá. Nếu ăn với đá thì nấu ngọt hơn một chút.",
+        "zh": "可以热着吃，也可以放凉后加冰。如果要加冰吃，糖水要煮得稍微甜一点。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Rửa nha đam nhiều lần dưới vòi nước để hết vị đắng và nhớt.",
+      "zh": "芦荟要在流水下多冲几遍，去掉苦味和黏液。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cho nha đam vào quá sớm và nấu lâu: nha đam mất độ giòn.",
+      "zh": "芦荟放得太早、煮太久，就不脆了。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội rồi giữ tủ lạnh trong hộp kín 2–3 ngày.",
+    "zh": "放凉后密封冷藏，可放2到3天。"
+  },
+  "substitutions": [
+    {
+      "id": "rock_sugar",
+      "with": {
+        "vi": "Đường cát trắng",
+        "zh": "白砂糖"
+      }
+    },
+    {
+      "id": "aloe_vera",
+      "with": {
+        "vi": "Bỏ qua, nấu chè đậu xanh không",
+        "zh": "不放芦荟，只煮绿豆糖水"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "treat": 2,
+    "irritated": 1,
+    "sad": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "beginner",
+    "leftovers",
+    "one_pot"
+  ],
+  "source": {
+    "title": "Chè Đậu Xanh Nha Đam Ngày Nắng",
+    "publisher": "Cookpad Vietnam (Rose Truong)",
+    "url": "https://cookpad.com/vn/cong-thuc/24716594",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "white"
+  ]
+}

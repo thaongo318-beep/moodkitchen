@@ -1,0 +1,160 @@
+{
+  "id": "canh-muop-thit-bam",
+  "name": {
+    "vi": "Canh mướp thịt băm",
+    "zh": "丝瓜肉末汤"
+  },
+  "intlName": "Luffa soup with ground pork",
+  "cuisine": "vn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Mướp hương mềm ngọt nấu cùng thịt vai xay, chỉ khoảng 15 phút là có nồi canh nóng cho bữa tối.",
+    "zh": "丝瓜软嫩清甜，和猪前腿肉末一起煮，大约15分钟就能端上一锅热汤。"
+  },
+  "prepMin": 5,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "ground_pork",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "thịt vai xay",
+        "zh": "猪前腿肉末"
+      }
+    },
+    {
+      "id": "luffa",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "trái lớn, gọt vỏ",
+        "zh": "大的一根，去皮"
+      }
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste",
+      "note": {
+        "vi": "giữ riêng phần đầu trắng để phi",
+        "zh": "葱白留出来炝锅"
+      }
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste"
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "unit": "to_taste"
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "khoảng 2 bát canh",
+        "zh": "约两碗汤的量"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Gọt vỏ mướp, bổ đôi theo chiều dài rồi cắt xéo thành miếng. Thái nhỏ hành lá và ngò, giữ riêng phần đầu hành trắng.",
+        "zh": "丝瓜去皮，纵向对半切开，再斜切成块。小葱和香菜切碎，葱白单独留出。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phi thơm đầu hành với chút dầu, cho thịt xay vào đảo sơ. Đổ nước, nêm muối và hạt nêm rồi đun sôi.",
+        "zh": "锅里放少许油，下葱白炒香，放入肉末略炒。加水，用盐和鸡精调味，烧开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nước sôi lại thì cho mướp vào, nấu đến khi mướp mềm. Rắc hành lá, ngò rồi tắt bếp.",
+        "zh": "汤再次烧开后放入丝瓜，煮到丝瓜变软。撒上葱花和香菜，关火。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Mướp chín nhanh, chỉ cần vài phút là mềm; nấu lâu mướp sẽ nhũn.",
+      "zh": "丝瓜熟得快，煮几分钟就软了，煮久了会烂。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cắt mướp xong để lâu ngoài không khí làm mướp bị thâm; nên cắt ngay trước khi nấu.",
+      "zh": "丝瓜切好后放太久会氧化发黑，最好下锅前再切。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn hết trong bữa; canh mướp để qua đêm sẽ mềm nhũn và kém ngon.",
+    "zh": "最好一顿吃完，丝瓜汤隔夜会变得软烂，口感变差。"
+  },
+  "substitutions": [
+    {
+      "id": "luffa",
+      "with": {
+        "vi": "Bầu hoặc bí xanh",
+        "zh": "瓠瓜或冬瓜"
+      }
+    },
+    {
+      "id": "ground_pork",
+      "with": {
+        "vi": "Tôm bóc vỏ băm nhỏ",
+        "zh": "剥壳虾仁剁碎"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 3,
+    "no_motivation": 2,
+    "homesick": 2,
+    "no_appetite": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Canh mướp thịt vai xay nấu nhanh",
+    "publisher": "Cookpad Vietnam (Annie Vo)",
+    "url": "https://cookpad.com/vn/cong-thuc/24465782",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green"
+  ]
+}

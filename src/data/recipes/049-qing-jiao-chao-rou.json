@@ -1,0 +1,221 @@
+{
+  "id": "qing-jiao-chao-rou",
+  "name": {
+    "vi": "Thịt heo xào ớt xanh",
+    "zh": "青椒炒肉"
+  },
+  "intlName": "Pork and green pepper stir-fry",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thịt heo thái lát mỏng ướp cho mềm, xào nhanh với ớt xanh thái sợi; ít nguyên liệu, rất hợp ăn với cơm.",
+    "zh": "肉片提前腌得滑嫩，和青椒丝一起大火快炒，用料简单，配一碗米饭正合适。"
+  },
+  "prepMin": 20,
+  "cookMin": 5,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "pork_lean",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "thái lát nhỏ, mỏng",
+        "zh": "切成小薄片"
+      }
+    },
+    {
+      "id": "green_chili_pepper",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "3–4 quả, bỏ hạt, thái sợi mảnh",
+        "zh": "3到4个，去籽切细丝"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 60,
+      "unit": "ml",
+      "note": {
+        "vi": "không dùng hết; thêm 2 thìa cà phê để trộn thịt",
+        "zh": "不会全部用完；另备2茶匙拌肉用"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa canh ướp thịt, 1 thìa canh khi xào",
+        "zh": "1汤匙腌肉，1汤匙炒菜时用"
+      }
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 0.5,
+      "unit": "tsp",
+      "optional": true,
+      "note": {
+        "vi": "cho vào phần ướp để màu đậm hơn",
+        "zh": "加进腌料里，颜色更好看"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "để ướp; thêm một chút khi xào ớt",
+        "zh": "腌肉用；炒青椒时再加少许"
+      }
+    },
+    {
+      "id": "white_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 0.5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "amount": 4,
+      "unit": "tbsp",
+      "note": {
+        "vi": "hoặc nước dùng gà",
+        "zh": "或鸡汤"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 3,
+      "unit": "tsp"
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái thịt thành lát nhỏ, mỏng rồi cho vào bát lớn. Thêm đường, muối, tiêu trắng, 1 thìa canh xì dầu (và xì dầu đen nếu dùng), rượu và nước, trộn đều, ướp ít nhất 15 phút.",
+        "zh": "猪肉切成小薄片，放进大碗里，加白糖、盐、白胡椒粉、1汤匙生抽（喜欢颜色深可以加老抽）、料酒和清水抓匀，腌至少15分钟。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Cho bột bắp vào trộn đều, cuối cùng trộn thêm 2 thìa cà phê dầu. Trong lúc ướp, bỏ hạt ớt, thái sợi mảnh và băm tỏi.",
+        "zh": "再加入淀粉抓匀，最后拌入2茶匙油。腌肉的时候把青椒去籽切细丝，大蒜切末。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun chảo thật nóng, cho dầu vào và đun thêm khoảng 30 giây. Thả thịt vào xào không quá 10 giây, thịt vừa chuyển trắng là được, còn hơi hồng cũng không sao. Bếp yếu thì chia làm hai mẻ.",
+        "zh": "炒锅烧得很热，倒油再加热约30秒。下肉片快速滑散，不要超过10秒，肉片变白就行，稍微带点粉色也没关系。家里火力不够的话分两次炒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vớt thịt ra ngay, để ráo dầu. Chừa lại khoảng 1 thìa canh dầu trong chảo, phi tỏi đến thơm.",
+        "zh": "肉片马上盛出沥油。锅里留约1汤匙油，下蒜末炒香。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho ớt vào xào 10–20 giây đến khi hơi mềm, rưới 1 thìa canh xì dầu còn lại quanh thành chảo và rắc thêm chút muối.",
+        "zh": "放入青椒丝翻炒10到20秒，炒到稍微变软，沿锅边淋入剩下的1汤匙生抽，再撒一点盐。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho thịt trở lại chảo, đảo nhanh cho đều rồi múc ra ăn nóng.",
+        "zh": "倒回肉片，快速翻匀，趁热出锅。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thịt vẫn chín thêm nhờ hơi nóng sau khi vớt ra, nên đừng xào quá tay.",
+      "zh": "肉片出锅后余温还会继续加热，所以千万别炒过头。"
+    },
+    {
+      "vi": "Lớp bột bắp giúp thịt giữ nước, ăn mềm hơn.",
+      "zh": "裹上一层淀粉能锁住水分，肉片吃起来更嫩。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đợi dầu nóng bốc khói mới thả thịt thì thịt dễ dính chảo; chảo nóng trước, dầu vừa nóng là cho thịt vào.",
+      "zh": "等油烧到冒烟才下肉片，很容易粘锅；应该先把锅烧热，油温一热就下肉。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; phần thừa để hộp kín trong tủ lạnh, ăn trong 1–2 ngày.",
+    "zh": "现炒现吃最好，吃不完就密封冷藏，1到2天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "green_chili_pepper",
+      "with": {
+        "vi": "Thêm hoặc thay bằng cà rốt, cần tây hay hành tím",
+        "zh": "也可以加入或换成胡萝卜、芹菜、紫洋葱"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "homesick": 2,
+    "no_motivation": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Pork and Pepper Stir Fry",
+    "publisher": "China Sichuan Food (Elaine)",
+    "url": "https://www.chinasichuanfood.com/pork-and-pepper-stir-fry/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "brown"
+  ]
+}

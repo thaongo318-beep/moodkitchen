@@ -1,0 +1,224 @@
+{
+  "id": "black-bean-tacos",
+  "name": {
+    "vi": "Bánh taco đậu đen",
+    "zh": "黑豆塔可"
+  },
+  "intlName": "Black bean tacos",
+  "cuisine": "mx",
+  "dishType": "roll",
+  "description": {
+    "vi": "Đậu đen xào cùng hành, ớt jalapeño, tỏi và gia vị taco, dằm sơ cho sánh, cuộn trong bánh tortilla ấm với rau và phô mai. Món chay no bụng mà rẻ.",
+    "zh": "黑豆和洋葱、墨西哥青辣椒、大蒜、塔可调味粉一起炒，稍微压碎让它更绵密，再包进温热的薄饼里，加点蔬菜和奶酪。实惠又顶饱的素食。"
+  },
+  "prepMin": 15,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nguồn dùng dầu bơ",
+        "zh": "原食谱用牛油果油"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "hành tây trắng cỡ vừa, thái hạt lựu",
+        "zh": "中等大小的白洋葱，切丁"
+      }
+    },
+    {
+      "id": "jalapeno",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái hạt lựu; thêm vài lát để rắc lên nếu thích",
+        "zh": "切丁；喜欢的话再切几片放在上面"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "taco_seasoning",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cayenne",
+      "amount": 1,
+      "unit": "pinch",
+      "optional": true
+    },
+    {
+      "id": "black_beans",
+      "amount": 510,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 3 chén đậu chín, chắt ráo; giữ lại 120 ml nước đậu trước khi rửa",
+        "zh": "约3杯熟黑豆，沥干；冲洗前先留出120毫升豆汁"
+      }
+    },
+    {
+      "id": "lime",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 thìa canh nước cốt, phần còn lại cắt múi ăn kèm",
+        "zh": "挤1汤匙汁，剩下的切角配着吃"
+      }
+    },
+    {
+      "id": "tortilla",
+      "amount": 8,
+      "unit": "piece",
+      "note": {
+        "vi": "hơ ấm",
+        "zh": "加热"
+      }
+    },
+    {
+      "id": "cabbage",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "thái sợi, trộn chút dầu, nước cốt chanh và muối",
+        "zh": "切丝，拌少许油、青柠汁和盐"
+      }
+    },
+    {
+      "id": "cotija",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun nóng dầu trong chảo lớn ở lửa vừa. Cho hành tây, jalapeño, tỏi và muối vào xào khoảng 8 phút, thỉnh thoảng đảo, đến khi mềm.",
+        "zh": "大平底锅中火热油，放入洋葱、墨西哥青辣椒、大蒜和盐，偶尔翻炒，炒约8分钟到变软。"
+      },
+      "timerSec": 480
+    },
+    {
+      "text": {
+        "vi": "Cho gia vị taco và ớt cayenne (nếu dùng), xào 1 phút. Thêm đậu đen và 60 ml nước đậu, nấu 5–8 phút đến khi rau thật mềm và hỗn hợp sệt lại; nếu khô thì thêm 60 ml nước đậu còn lại.",
+        "zh": "加入塔可调味粉和卡宴辣椒粉（如用），炒1分钟。放入黑豆和60毫升豆汁，煮5到8分钟，直到蔬菜很软、豆子变得浓稠；太干就把剩下的60毫升豆汁加进去。"
+      },
+      "timerSec": 360
+    },
+    {
+      "text": {
+        "vi": "Dùng lưng muỗng gỗ dằm một phần đậu cho sánh mịn. Vắt nước cốt chanh vào, nêm lại cho vừa.",
+        "zh": "用木勺背面压碎一部分黑豆，让口感更绵密。挤入青柠汁，尝味调整。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Múc đậu vào bánh tortilla ấm, thêm bắp cải, phô mai, ngò, lát jalapeño tùy thích và ăn kèm chanh.",
+        "zh": "把黑豆舀进温热的薄饼里，按喜好加卷心菜丝、奶酪、香菜和青辣椒片，配青柠角吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Đừng đổ bỏ nước đậu: đó là thứ làm phần nhân sánh mịn.",
+      "zh": "别把豆汁倒掉，馅料绵密全靠它。"
+    },
+    {
+      "vi": "Phần đậu làm trước được và giữ tủ lạnh 3 ngày, tối về chỉ cần hâm và cuốn.",
+      "zh": "黑豆馅可以提前做好冷藏3天，下班回家热一热就能包。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào đậu khô quá: nhân bị bở, rơi vãi khi cuốn.",
+      "zh": "豆子炒得太干：馅料松散，包的时候容易掉。"
+    }
+  ],
+  "storage": {
+    "vi": "Phần nhân đậu giữ tủ lạnh trong hộp kín tối đa 3 ngày; bánh tortilla hơ ấm lúc ăn.",
+    "zh": "黑豆馅密封冷藏最多3天，薄饼吃之前再加热。"
+  },
+  "substitutions": [
+    {
+      "id": "black_beans",
+      "with": {
+        "vi": "Đậu pinto",
+        "zh": "斑豆"
+      }
+    },
+    {
+      "id": "cotija",
+      "with": {
+        "vi": "Bỏ phô mai và thay bằng sốt bơ (guacamole) cho món thuần chay",
+        "zh": "不放奶酪，改用牛油果酱，就是纯素版"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "try_new": 2,
+    "no_motivation": 1,
+    "irritated": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "student",
+    "leftovers",
+    "beginner"
+  ],
+  "source": {
+    "title": "Black Bean Tacos",
+    "publisher": "Love and Lemons (Jeanine Donofrio)",
+    "url": "https://www.loveandlemons.com/black-bean-tacos/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "black",
+    "white",
+    "green"
+  ]
+}

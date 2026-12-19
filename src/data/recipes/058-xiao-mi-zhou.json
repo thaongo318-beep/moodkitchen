@@ -1,0 +1,127 @@
+{
+  "id": "xiao-mi-zhou",
+  "name": {
+    "vi": "Cháo hạt kê",
+    "zh": "小米粥"
+  },
+  "intlName": "Millet porridge",
+  "cuisine": "cn",
+  "dishType": "porridge",
+  "description": {
+    "vi": "Cháo kê nấu chỉ với nước, vàng nhạt và sánh mịn; đun 15 phút rồi ủ trong nồi, không phải đứng canh bếp lâu.",
+    "zh": "只用小米和清水熬成，颜色金黄，米油浓稠；小火煮15分钟再焖一会儿，不用一直守着灶台。"
+  },
+  "prepMin": 5,
+  "cookMin": 30,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "water",
+      "amount": 1420,
+      "unit": "ml",
+      "note": {
+        "vi": "6 cốc",
+        "zh": "6杯"
+      }
+    },
+    {
+      "id": "millet",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1/2 cốc",
+        "zh": "约半杯"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun sôi nước trong nồi đáy dày. Trong lúc chờ, vo kê rồi để ráo.",
+        "zh": "厚底锅里烧一锅开水，等水开的时候把小米淘洗干净，沥干。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho kê vào nước sôi, khuấy ngay từ đáy nồi để hạt không dính.",
+        "zh": "小米倒进开水里，马上从锅底搅一搅，防止粘锅。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hạ lửa liu riu, đậy hé nắp cho khỏi trào, nấu 15 phút.",
+        "zh": "转小火，锅盖留一条缝防止溢锅，煮15分钟。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Tắt bếp, đậy kín nắp, để nồi trên bếp ủ thêm 15–20 phút rồi múc ra ăn.",
+        "zh": "关火，盖严锅盖，放在灶上再焖15到20分钟，就可以盛出来了。"
+      },
+      "timerSec": 900
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Hạt kê chỉ cần ngâm trong nước nóng là nở và sánh, không cần đun suốt; ủ bằng hơi nóng còn lại vừa đỡ ga vừa rảnh tay.",
+      "zh": "小米只要泡在热水里就会慢慢涨开变稠，不用一直开火煮，关火焖着既省火又省事。"
+    },
+    {
+      "vi": "Muốn ăn mặn thì thêm thịt heo hoặc gà, trứng bắc thảo, gừng, hành, ngò.",
+      "zh": "想吃咸口的，可以加猪肉或鸡肉、皮蛋、姜丝、葱花和香菜。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đun lửa to và đậy kín nắp khi đang sôi thì cháo dễ trào ra ngoài.",
+      "zh": "大火煮的时候把锅盖盖严，粥很容易溢出来。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ trong hộp đậy kín ở tủ lạnh đến 3 ngày hoặc tủ đông đến 3 tháng; cháo sẽ đặc lại, khi hâm thêm chút nước.",
+    "zh": "加盖冷藏可放3天，冷冻可放3个月；粥放凉后会变稠，加热时加点水就好。"
+  },
+  "substitutions": [],
+  "moods": {
+    "tired": 3,
+    "no_appetite": 3,
+    "homesick": 2,
+    "sad": 1,
+    "lonely": 1
+  },
+  "weather": [
+    "cold",
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Millet Porridge (小米粥)",
+    "publisher": "The Woks of Life (Judy Leung)",
+    "url": "https://thewoksoflife.com/millet-porridge/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow"
+  ]
+}

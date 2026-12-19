@@ -1,0 +1,186 @@
+{
+  "id": "dorayaki",
+  "name": {
+    "vi": "Bánh rán Doraemon (dorayaki)",
+    "zh": "铜锣烧"
+  },
+  "intlName": "Dorayaki",
+  "cuisine": "jp",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Hai chiếc bánh pancake mật ong vàng nâu, xốp mềm, kẹp nhân đậu đỏ ngọt ở giữa. Làm bằng chảo, không cần lò.",
+    "zh": "两片金棕色的蜂蜜松饼，蓬松柔软，中间夹着甜红豆沙。用平底锅就能做，不用烤箱。"
+  },
+  "prepMin": 15,
+  "cookMin": 15,
+  "restMin": 15,
+  "difficulty": "medium",
+  "servings": 6,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "red_bean_paste",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "mua sẵn hoặc tự nấu",
+        "zh": "买现成的或自己煮"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "trứng lớn, khoảng 50 g một quả không vỏ",
+        "zh": "大号鸡蛋，去壳每个约50克"
+      }
+    },
+    {
+      "id": "honey",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 135,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 2/3 cup",
+        "zh": "约三分之二杯"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 160,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1⅓ cup, rây trước",
+        "zh": "约1又1/3杯，先过筛"
+      }
+    },
+    {
+      "id": "baking_powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "1–2 thìa canh, thêm dần",
+        "zh": "1到2汤匙，按需添加"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "chỉ để lau chảo",
+        "zh": "只用来擦锅"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đánh trứng, đường và mật ong đến khi hỗn hợp nhạt màu và sánh. Rây bột mì và bột nở vào, trộn đến khi hết vệt bột. Để tủ lạnh 15 phút đến 1 tiếng.",
+        "zh": "鸡蛋、糖和蜂蜜搅打到颜色发白、变浓稠。筛入面粉和泡打粉，拌到没有干粉。放冰箱静置15分钟到1小时。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Khuấy 1 thìa canh nước vào bột, nếu còn đặc thì thêm tối đa 1 thìa nữa; bột chảy được như bột pancake.",
+        "zh": "面糊里加1汤匙水搅匀，还太稠就再加最多1汤匙，稠度像松饼糊、能流动即可。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Làm nóng chảo chống dính ở lửa nhỏ nhất 5 phút, đặt chảo lên khăn ướt một chút cho nhiệt đều rồi chỉnh lửa vừa nhỏ. Lấy giấy thấm dầu lau chảo, sau đó lau lại bằng giấy sạch cho gần khô.",
+        "zh": "不粘锅最小火预热5分钟，在湿毛巾上放一下让温度均匀，再调成中小火。用沾了油的厨房纸擦一遍锅，再用干净的纸擦到几乎没油。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Rót khoảng 3 thìa canh bột từ độ cao chừng 8 cm thành bánh tròn đường kính 8 cm. Chiên 60–90 giây đến khi mặt nổi bọt, lật lại chiên thêm 20–30 giây đến khi mặt dưới vàng nâu.",
+        "zh": "从约8厘米高处倒下约3汤匙面糊，摊成直径8厘米的圆饼。煎60到90秒到表面冒泡，翻面再煎20到30秒，底面金棕即可。"
+      },
+      "timerSec": 90
+    },
+    {
+      "text": {
+        "vi": "Xếp bánh ra đĩa, mặt đẹp hướng lên, phủ khăn ẩm vắt thật ráo. Lau dầu lại trước mỗi chiếc.",
+        "zh": "煎好的饼漂亮面朝上放盘子里，盖上拧得很干的湿毛巾。每煎一张前都重新擦一次油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi bánh nguội bớt, phết một thìa nhân đậu đỏ lên một chiếc, vun cao ở giữa, úp chiếc thứ hai lên. Bọc từng cái bằng màng bọc thực phẩm đến khi ăn.",
+        "zh": "饼稍凉后，在一片上放一勺红豆沙，中间堆高一点，再盖上另一片。每个单独用保鲜膜包好，吃的时候再拆。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Đánh trứng thật kỹ đến khi bông nhạt màu và cho bột nghỉ, bánh mới xốp; chảo để lửa vừa nhỏ vì mật ong và đường rất dễ cháy.",
+      "zh": "鸡蛋要打到发白，面糊要静置，饼才蓬松；用中小火，因为蜂蜜和糖很容易煎糊。"
+    },
+    {
+      "vi": "Ở một mình thì bọc từng cái cho vào túi trữ đông, ăn đến đâu lấy ra đến đó.",
+      "zh": "一个人吃可以每个单独包好放进冷冻袋，想吃时拿一个。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Để quá nhiều dầu trong chảo: mặt bánh loang lổ, màu không đều.",
+      "zh": "锅里油太多：饼面花花的，上色不均。"
+    }
+  ],
+  "storage": {
+    "vi": "Bọc riêng từng cái, để nhiệt độ phòng tối đa 2 ngày hoặc ngăn đá tối đa 1 tháng, rã đông rồi hâm nhẹ bằng lò nướng nhỏ.",
+    "zh": "每个单独包好，室温最多放2天，或冷冻最多1个月，解冻后用小烤箱稍微加热。"
+  },
+  "substitutions": [],
+  "moods": {
+    "happy": 3,
+    "treat": 2,
+    "lonely": 2,
+    "sad": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "leftovers"
+  ],
+  "colors": [
+    "brown",
+    "yellow"
+  ],
+  "source": {
+    "title": "Dorayaki (Japanese Red Bean Pancake) (Video) どら焼き",
+    "publisher": "Just One Cookbook",
+    "url": "https://www.justonecookbook.com/dorayaki",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

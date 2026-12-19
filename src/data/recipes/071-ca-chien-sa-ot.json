@@ -1,0 +1,173 @@
+{
+  "id": "ca-chien-sa-ot",
+  "name": {
+    "vi": "Cá chiên muối sả ớt",
+    "zh": "越式香茅辣椒煎鱼"
+  },
+  "intlName": "Vietnamese lemongrass and chili fried fish",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Cá đù khứa nhẹ, ướp sả, ớt và muối giã nhuyễn rồi chiên vàng hai mặt, thơm mùi sả, ăn với cơm nóng.",
+    "zh": "黄鱼在鱼身上划几刀，用捣碎的香茅、辣椒和盐腌入味，再煎到两面金黄，香茅味浓，配热米饭正好。"
+  },
+  "prepMin": 5,
+  "cookMin": 15,
+  "restMin": 30,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "fish",
+      "amount": 600,
+      "unit": "g",
+      "note": {
+        "vi": "nguồn dùng cá đù, làm sạch, để nguyên con",
+        "zh": "原食谱用小黄鱼，去鳞去内脏，整条使用"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "amount": 25,
+      "unit": "g",
+      "note": {
+        "vi": "giã nhuyễn",
+        "zh": "捣碎"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 6,
+      "unit": "g",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn ghi 6–8 g",
+        "zh": "原食谱写6到8克"
+      }
+    },
+    {
+      "id": "spur_chili",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "giã cùng sả",
+        "zh": "和香茅一起捣碎"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "ớt hiểm, nếu thích cay",
+        "zh": "小米辣，喜欢吃辣再放"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ để chiên cá",
+        "zh": "够煎鱼的量"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "mortar",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm sạch cá, rửa lại và để ráo. Khứa hai đường nhẹ trên thân cá.",
+        "zh": "鱼处理干净，冲洗后沥干水，在鱼身上轻轻划两刀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Giã chung sả, muối và ớt cho nhuyễn, xoa đều lên cá. Ướp khoảng 30 phút, có thể để thêm trong tủ lạnh cho thấm (nguồn hay ướp từ sáng, chiều mới chiên).",
+        "zh": "把香茅、盐和辣椒一起捣成碎末，均匀抹在鱼身上，腌约30分钟。想更入味可以再放冰箱冷藏，原作者常常早上腌好、下午再煎。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Đun dầu thật nóng, cho cá vào chiên đến khi hai mặt vàng giòn.",
+        "zh": "锅里的油烧到够热，下鱼煎到两面金黄酥脆。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Gắp cá ra đĩa, ăn nóng với cơm.",
+        "zh": "把鱼盛到盘里，趁热配米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thấm khô mặt cá trước khi chiên để dầu ít bắn.",
+      "zh": "下锅前用厨房纸把鱼身擦干，煎的时候不容易溅油。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Lật cá khi mặt dưới chưa vàng: da cá dễ dính chảo và rách.",
+      "zh": "底面还没煎黄就急着翻面，鱼皮容易粘锅破掉。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; cá dư để tủ lạnh 1 ngày, áp chảo lại cho giòn.",
+    "zh": "现煎现吃最好吃；吃不完可冷藏1天，再用平底锅煎一下恢复酥脆。"
+  },
+  "substitutions": [
+    {
+      "id": "fish",
+      "with": {
+        "vi": "Cá nục, cá basa cắt khúc",
+        "zh": "巴浪鱼或巴沙鱼块"
+      }
+    },
+    {
+      "id": "spur_chili",
+      "with": {
+        "vi": "Ớt bột",
+        "zh": "辣椒粉"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "happy": 2,
+    "treat": 1
+  },
+  "weather": [
+    "rainy",
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner"
+  ],
+  "source": {
+    "title": "Cá Chiên Muối Ớt Sả",
+    "publisher": "Cookpad Vietnam (Rose Truong)",
+    "url": "https://cookpad.com/vn/cong-thuc/24224346",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "brown"
+  ]
+}

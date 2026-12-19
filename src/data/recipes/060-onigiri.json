@@ -1,0 +1,195 @@
+{
+  "id": "onigiri",
+  "name": {
+    "vi": "Cơm nắm Nhật (onigiri)",
+    "zh": "日式饭团"
+  },
+  "intlName": "Onigiri (Japanese rice balls)",
+  "cuisine": "jp",
+  "dishType": "rice",
+  "description": {
+    "vi": "Cơm Nhật dẻo nắm thành hình tam giác, nhân cá ngừ trộn mayonnaise, quấn một dải rong biển giòn. Mang đi làm hay ăn tối nhẹ đều tiện.",
+    "zh": "用软糯的日本米饭捏成三角形，包进金枪鱼蛋黄酱馅，外面裹一条脆海苔。带饭或者当简单的晚饭都很方便。"
+  },
+  "prepMin": 30,
+  "cookMin": 30,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "rice",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "gạo Nhật hạt tròn",
+        "zh": "日本短粒米"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 600,
+      "unit": "ml",
+      "note": {
+        "vi": "để nấu cơm",
+        "zh": "煮饭用"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste",
+      "note": {
+        "vi": "xoa lên tay khi nắm cơm",
+        "zh": "捏饭团时抹在手上"
+      }
+    },
+    {
+      "id": "nori",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "mỗi tờ cắt làm 3 dải",
+        "zh": "每张剪成3条"
+      }
+    },
+    {
+      "id": "canned_tuna",
+      "amount": 140,
+      "unit": "g",
+      "note": {
+        "vi": "1 hộp, nên chọn loại ngâm dầu ô liu, chắt ráo",
+        "zh": "1罐，最好选橄榄油浸的，沥干"
+      }
+    },
+    {
+      "id": "mayonnaise",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nguồn dùng mayonnaise Kewpie của Nhật",
+        "zh": "原食谱用日本丘比沙拉酱"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "½ thìa cho nhân cá ngừ, 1 thìa cho nhân cá bào",
+        "zh": "金枪鱼馅用半汤匙，木鱼花馅用1汤匙"
+      }
+    },
+    {
+      "id": "katsuobushi",
+      "amount": 3,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "1 gói nhỏ, để làm nhân cá bào (okaka)",
+        "zh": "1小包，做木鱼花馅用"
+      }
+    }
+  ],
+  "tools": [
+    "rice_cooker",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Vo gạo, cho 600 ml nước, ngâm 20–30 phút rồi nấu chín bằng nồi cơm điện hoặc nồi thường.",
+        "zh": "大米淘洗干净，加600毫升水浸泡20到30分钟，再用电饭锅或普通锅煮熟。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Làm nhân: chắt ráo cá ngừ, trộn với mayonnaise và ½ thìa xì dầu. Nếu làm thêm nhân cá bào, trộn cá bào với 1 thìa xì dầu, chỉ cần vừa ẩm chứ đừng để sũng.",
+        "zh": "做馅：金枪鱼沥干，拌入蛋黄酱和半汤匙生抽。想再做木鱼花馅的话，把木鱼花和1汤匙生抽拌匀，微微湿润就好，别拌得太湿。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nắm khi cơm còn ấm: làm ướt tay, xoa một chút muối lên lòng bàn tay. Lấy khoảng 50 g cơm, đặt 1–2 thìa cà phê nhân vào giữa rồi phủ thêm khoảng 50 g cơm.",
+        "zh": "趁米饭还温热时捏：手先沾湿，掌心抹少许盐。取约50克米饭，中间放1到2茶匙馅料，再盖上约50克米饭。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vừa ấn nhẹ vừa xoay nắm cơm, nén chặt ba góc để thành hình tam giác.",
+        "zh": "双手边轻压边转动饭团，把三个角捏紧，整成三角形。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hơ nhanh rong biển trên lửa cho giòn, quấn một dải quanh mỗi nắm cơm. Ăn ấm hoặc để nguội bằng nhiệt độ phòng đều được.",
+        "zh": "海苔在火上快速烤一下更脆，每个饭团裹上一条。温热吃或放到常温吃都可以。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Lượng này làm được khoảng 9 nắm. Muốn rong biển giòn, để riêng và chỉ quấn ngay trước khi ăn.",
+      "zh": "这个分量大约能做9个饭团。想让海苔保持酥脆，可以分开放，吃之前再包上。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đợi cơm nguội hẳn mới nắm: hạt cơm khó dính vào nhau, nắm cơm dễ vỡ.",
+      "zh": "米饭凉透了再捏：饭粒不容易粘在一起，饭团容易散。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nơi mát và ăn trong vòng 6 tiếng; cho vào tủ lạnh sẽ làm cơm bị cứng.",
+    "zh": "放在阴凉处，6小时内吃完；放冰箱米饭会变硬。"
+  },
+  "substitutions": [
+    {
+      "id": "canned_tuna",
+      "with": {
+        "vi": "Cá hồi ướp muối, nướng chín rồi gỡ nhỏ",
+        "zh": "撒盐烤熟后拆碎的三文鱼"
+      }
+    },
+    {
+      "id": "katsuobushi",
+      "with": {
+        "vi": "Rắc furikake (gia vị rắc cơm) quanh nắm cơm",
+        "zh": "在饭团外面滚一层日式拌饭料"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "no_motivation": 2,
+    "lonely": 1,
+    "try_new": 2
+  },
+  "weather": [
+    "hot",
+    "cool",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "Onigiri (Japanese Rice Balls)",
+    "publisher": "Just One Cookbook (Namiko Chen)",
+    "url": "https://www.justonecookbook.com/onigiri-rice-balls/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "black"
+  ]
+}

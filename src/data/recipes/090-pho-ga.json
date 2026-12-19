@@ -1,0 +1,268 @@
+{
+  "id": "pho-ga",
+  "name": {
+    "vi": "Phở gà",
+    "zh": "越南鸡肉河粉"
+  },
+  "intlName": "Pho ga (Vietnamese chicken pho)",
+  "cuisine": "vn",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Nước dùng ninh từ gà nguyên con với hành tây, gừng nướng và hoa hồi, quế rang thơm, chan lên bánh phở với thịt gà xé và rau ăn kèm.",
+    "zh": "整鸡和烤过的洋葱、生姜，加上炒香的八角、桂皮一起熬汤，浇在河粉上，再放手撕鸡肉和配菜。"
+  },
+  "prepMin": 25,
+  "cookMin": 50,
+  "difficulty": "medium",
+  "servings": 6,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "whole_chicken",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "chặt đôi",
+        "zh": "对半切开"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "củ vừa, cắt đôi",
+        "zh": "中等大小，对半切"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "star_anise",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "coriander_seed",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cardamom_pod",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "đập nứt",
+        "zh": "拍裂"
+      }
+    },
+    {
+      "id": "fennel_seed",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cinnamon",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thanh quế",
+        "zh": "桂皮条"
+      }
+    },
+    {
+      "id": "clove",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "water",
+      "amount": 3800,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "amount": 2.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "msg",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "pho_noodles",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "loại sợi nhỏ",
+        "zh": "细款"
+      }
+    },
+    {
+      "id": "bean_sprouts",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "nên trụng qua",
+        "zh": "最好焯一下"
+      }
+    },
+    {
+      "id": "thai_basil",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "culantro",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "lime",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "cắt múi",
+        "zh": "切角"
+      }
+    },
+    {
+      "id": "chili",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "nguồn dùng ớt jalapeño thái lát",
+        "zh": "原文用切片的墨西哥青辣椒"
+      }
+    },
+    {
+      "id": "hoisin",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "sriracha",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "oven",
+    "pot",
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cắt đôi hành tây, chẻ gừng ra cho nhiều mặt tiếp xúc. Nướng trên khay ở 200°C khoảng 15–30 phút đến khi nâu sẫm nhưng không cháy đen.",
+        "zh": "洋葱对半切，生姜劈开增加受热面。放烤盘上200°C烤15到30分钟，烤到深褐色但不要烤黑。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Gói hoa hồi, hạt ngò, bạch đậu khấu, tiểu hồi, quế và đinh hương trong giấy bạc, nướng ở 175°C khoảng 5 phút đến khi dậy mùi. Hoặc rang khô trong chảo lửa vừa, đảo liên tục đến khi hơi sém vàng.",
+        "zh": "把八角、芫荽籽、小豆蔻、小茴香、桂皮和丁香用锡纸包好，175°C烤约5分钟到出香味。也可以放干锅里中火炒，不停翻动，炒到微微上色。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Cho hành, gừng nướng, gói gia vị, gà, nước, muối, đường và bột ngọt vào nồi lớn. Đun sôi lửa lớn rồi hạ lửa cho sôi nhẹ đến khi gà chín (chỗ dày nhất đạt 74°C hoặc nước chảy ra trong).",
+        "zh": "把烤好的洋葱、生姜、香料、鸡、清水、盐、糖和味精放进大汤锅。大火烧开后转小火保持微沸，煮到鸡肉熟透（最厚处达到74°C，或者流出的汁是清的）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vớt gà ra, xả dưới nước lạnh khoảng 1 phút để da không bị thâm. Khi nguội bớt, xé hoặc thái thành miếng vừa ăn.",
+        "zh": "把鸡捞出来，用冷水冲约1分钟，防止颜色变暗。稍凉后撕成或切成小块。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Trụng bánh phở theo hướng dẫn trên gói, canh cho xong ngay trước khi ăn (thường khoảng 5 phút sau khi nước sôi).",
+        "zh": "按包装说明煮河粉，掐好时间在开吃前刚好煮好（一般水开后约5分钟）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chia bánh phở ra tô, chan nước dùng nóng, xếp thịt gà lên. Giá, rau thơm, chanh, ớt và các loại tương để riêng cho mỗi người tự thêm.",
+        "zh": "河粉分到碗里，浇上热汤，铺上鸡肉。豆芽、香草、青柠、辣椒和各种酱料另外装盘，大家自己加。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Hoa hồi là mùi hương chính của phở. Dùng thịt đùi, phần thịt sẫm màu sẽ thơm hơn ức.",
+      "zh": "八角是河粉香味的灵魂。用鸡腿等深色肉比鸡胸更香。"
+    },
+    {
+      "vi": "Nước dùng trong là điểm cộng, không phải điều bắt buộc.",
+      "zh": "汤清是加分项，不是硬性要求。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nướng hành, gừng đến cháy đen: nước dùng sẽ bị đắng.",
+      "zh": "洋葱和姜烤到发黑，汤会发苦。"
+    }
+  ],
+  "storage": {
+    "vi": "Nước dùng và thịt gà để riêng trong hộp kín ở tủ lạnh, bánh phở và rau cũng để riêng, khi ăn mới đun sôi nước dùng.",
+    "zh": "汤和鸡肉分别密封冷藏，河粉和配菜也分开放，吃的时候再把汤烧开。"
+  },
+  "substitutions": [
+    {
+      "id": "msg",
+      "with": {
+        "vi": "2 thìa canh hạt nêm chay",
+        "zh": "2汤匙素食调味粉"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "sad": 2,
+    "tired": 2,
+    "lonely": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Chicken Phở – Authentic Vietnamese Chicken Noodle Soup",
+    "publisher": "Hungry Huy",
+    "url": "https://www.hungryhuy.com/chicken-pho-recipe/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "green"
+  ]
+}

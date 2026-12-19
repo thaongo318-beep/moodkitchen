@@ -1,0 +1,186 @@
+{
+  "id": "chicken-caesar-salad",
+  "name": {
+    "vi": "Salad gà Caesar",
+    "zh": "鸡肉凯撒沙拉"
+  },
+  "intlName": "Chicken Caesar salad",
+  "cuisine": "us",
+  "dishType": "salad",
+  "description": {
+    "vi": "Xà lách romaine giòn trộn ức gà áp chảo, bánh mì nướng giòn và sốt mayonnaise tỏi cá cơm, phủ phô mai Parmesan bào lát.",
+    "zh": "爽脆的罗马生菜拌上煎鸡胸、烤面包丁和蒜香凤尾鱼蛋黄酱汁，最后撒上帕玛森奶酪薄片。"
+  },
+  "prepMin": 10,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "bread",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "4 lát bánh mì dày hoặc 1 ổ ciabatta cỡ vừa, xé miếng",
+        "zh": "4片厚切面包或1个中等大小的夏巴塔面包，撕成块"
+      }
+    },
+    {
+      "id": "olive_oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chicken_breast",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "không da, không xương",
+        "zh": "去皮去骨"
+      }
+    },
+    {
+      "id": "lettuce",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 cây xà lách romaine lớn, tách lá",
+        "zh": "1棵大的罗马生菜，掰开叶子"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece"
+    },
+    {
+      "id": "anchovy_fillet",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "parmesan",
+      "unit": "to_taste",
+      "note": {
+        "vi": "một miếng vừa để bào và cắt lát mỏng",
+        "zh": "一块，用来擦碎和削薄片"
+      }
+    },
+    {
+      "id": "mayonnaise",
+      "amount": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "white_wine_vinegar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "oven",
+    "pan",
+    "bowl",
+    "knife",
+    "board",
+    "grater"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 200°C (180°C nếu lò có quạt). Xé bánh mì thành miếng, trải lên khay, rưới 2 thìa dầu ô liu, nêm muối tiêu rồi nướng 8–10 phút, thỉnh thoảng đảo để vàng đều.",
+        "zh": "烤箱预热到200°C（热风烤箱180°C）。面包撕成块铺在烤盘上，淋2汤匙橄榄油，撒盐和胡椒，烤8到10分钟，中途翻动几次，烤得均匀金黄。"
+      },
+      "timerSec": 540
+    },
+    {
+      "text": {
+        "vi": "Xoa phần dầu còn lại lên ức gà, nêm muối tiêu. Làm nóng chảo ở lửa vừa khoảng 1 phút, áp chảo gà mỗi mặt 4 phút. Kiểm tra chỗ dày nhất phải chín hẳn, không còn hồng và nước thịt trong.",
+        "zh": "鸡胸抹上剩下的橄榄油，加盐和胡椒调味。平底锅中火烧热约1分钟，鸡胸每面煎4分钟。检查最厚的地方要完全熟透，不带粉色，流出的汁水是清的。"
+      },
+      "timerSec": 240
+    },
+    {
+      "text": {
+        "vi": "Đập dập tỏi, dầm nát cá cơm. Bào một nắm phô mai rồi trộn tất cả với mayonnaise và giấm. Nêm vừa ăn; sốt quá đặc thì thêm chút nước.",
+        "zh": "大蒜压成泥，凤尾鱼压碎。擦一把奶酪碎，和蛋黄酱、醋一起拌成酱汁。尝味调整，太稠就加一点水。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dùng dao bào rau cắt vài lát phô mai mỏng. Xé xà lách vào bát lớn, thái gà thành dải.",
+        "zh": "用削皮刀削一些奶酪薄片。生菜撕进大碗，鸡胸切成条。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho một nửa gà, một nửa bánh mì nướng và phần lớn nước sốt vào trộn đều. Thêm phần gà, bánh mì và sốt còn lại, rắc phô mai lát lên và ăn ngay.",
+        "zh": "先放一半鸡肉、一半面包丁和大部分酱汁拌匀。再加入剩下的鸡肉、面包丁和酱汁，撒上奶酪薄片，马上吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Có thể thêm thịt xông khói chiên giòn, bơ hoặc cá ngừ vào salad.",
+      "zh": "还可以加些煎脆的培根、牛油果或金枪鱼。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Trộn sốt quá sớm: xà lách và bánh mì nướng sẽ mềm nhũn.",
+      "zh": "酱汁拌得太早：生菜和面包丁都会变软。"
+    }
+  ],
+  "storage": {
+    "vi": "Trộn xong nên ăn ngay; nếu chưa ăn hết thì để riêng gà, bánh mì và sốt, khi ăn mới trộn.",
+    "zh": "拌好后要马上吃；吃不完的话，鸡肉、面包丁和酱汁分开放，吃的时候再拌。"
+  },
+  "substitutions": [
+    {
+      "id": "white_wine_vinegar",
+      "with": {
+        "vi": "Nước cốt chanh",
+        "zh": "青柠汁"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 2,
+    "happy": 1,
+    "treat": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Chicken Caesar salad",
+    "publisher": "Good Food Middle East",
+    "url": "https://bbcgoodfoodme.com/recipes/chicken-caesar-salad",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "white"
+  ]
+}

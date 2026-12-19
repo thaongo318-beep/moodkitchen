@@ -1,0 +1,167 @@
+{
+  "id": "daifuku-mochi",
+  "name": {
+    "vi": "Bánh mochi nhân đậu đỏ (daifuku)",
+    "zh": "红豆大福麻薯"
+  },
+  "intlName": "Daifuku mochi",
+  "cuisine": "jp",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Vỏ mochi bột nếp làm nhanh bằng lò vi sóng, dẻo mềm, bọc nhân đậu đỏ ngọt và phủ lớp bột mỏng bên ngoài.",
+    "zh": "用微波炉快速做好的糯米麻薯皮，软糯有弹性，包上甜红豆沙，外面裹一层薄薄的淀粉。"
+  },
+  "prepMin": 30,
+  "cookMin": 3,
+  "restMin": 15,
+  "difficulty": "medium",
+  "servings": 6,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "glutinous_rice_flour",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "shiratamako (khoảng 3/4 cup), hoặc 3/4 cup mochiko",
+        "zh": "白玉粉（约四分之三杯），也可用四分之三杯水磨糯米粉"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 50,
+      "unit": "g",
+      "note": {
+        "vi": "đừng bỏ, đường giúp mochi mềm lâu",
+        "zh": "不要省略，糖能让麻薯保持柔软"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 180,
+      "unit": "ml"
+    },
+    {
+      "id": "potato_starch",
+      "amount": 64,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1/2 cup, để rắc chống dính",
+        "zh": "约半杯，撒在表面防粘"
+      }
+    },
+    {
+      "id": "red_bean_paste",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1½ cup, nên dùng loại còn hạt (tsubuan)",
+        "zh": "约1.5杯，最好用带颗粒的红豆馅"
+      }
+    }
+  ],
+  "tools": [
+    "microwave",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đánh đều bột nếp với đường trong tô, thêm nước khuấy kỹ.",
+        "zh": "碗里把糯米粉和糖拌匀，加水搅拌均匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phủ hờ màng bọc, quay lò vi sóng mức cao (1100W) 1 phút. Khuấy bằng phới silicon nhúng nước, phủ lại quay thêm 1 phút, khuấy tiếp rồi quay 30 giây nữa, đến khi bột chuyển từ trắng sang gần trong.",
+        "zh": "松松地盖上保鲜膜，微波炉高火（1100瓦）加热1分钟。用沾湿的硅胶刮刀搅一搅，再盖上加热1分钟，再搅一次后加热30秒，直到面团从白色变得几乎半透明。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Rắc nhiều tinh bột khoai tây lên giấy nến, đổ mochi nóng ra, rắc thêm bột lên mặt. Khi bớt nóng, cán mỏng khoảng 4–5 mm, nhớ rắc bột lên tay và cây cán.",
+        "zh": "油纸上多撒些土豆淀粉，把热麻薯倒上去，表面也撒上淀粉。稍凉后擀成约4到5毫米厚的片，手和擀面杖也要沾淀粉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chuyển cả giấy lên khay, để tủ lạnh 15 phút, không lâu hơn, cho mochi se lại.",
+        "zh": "连油纸一起移到烤盘上，冷藏15分钟，不要更久，让麻薯定型。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Dùng khuôn cắt tròn 9 cm cắt vỏ, phủi bớt bột thừa, xếp chồng các vỏ cách nhau bằng màng bọc. Gom phần vụn cán lại để cắt đủ khoảng 12 vỏ.",
+        "zh": "用直径9厘米的圆形切模切出面皮，刷掉多余的淀粉，面皮之间垫保鲜膜叠放。边角料重新擀开再切，一共约12张。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đặt một vỏ lên màng bọc, cho một viên nhân đậu đỏ vào giữa. Túm bốn góc đối nhau lại trước, rồi véo kín các mép còn lại. Rắc chút bột lên mối nối và đặt úp mối nối xuống.",
+        "zh": "把一张面皮放在保鲜膜上，中间放一球红豆沙。先把相对的四个角捏到一起，再把剩下的边捏紧。收口处撒点淀粉，收口朝下放好。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Không có lò vi sóng thì hấp tô bột 15 phút (khăn bọc nắp, giữa chừng khuấy một lần) cũng được, như bài gốc hướng dẫn.",
+      "zh": "没有微波炉也可以照原文蒸15分钟（锅盖包毛巾，中途搅一次）。"
+    },
+    {
+      "vi": "Công thức ra khoảng 12 viên; muốn ít thì chia đôi mọi nguyên liệu, không có trứng nên chia rất dễ.",
+      "zh": "这个量能做约12个；想少做就全部减半，配方没有鸡蛋，很好减。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Để vỏ mochi trong tủ lạnh quá 15 phút: mochi cứng lại, khó gói.",
+      "zh": "麻薯皮冷藏超过15分钟：会变硬，不好包。"
+    }
+  ],
+  "storage": {
+    "vi": "Để trong hộp kín ở nơi khô mát, ăn trong 2 ngày; trời nóng mới cho tủ lạnh và bọc hộp bằng khăn dày vì mochi gặp lạnh sẽ cứng.",
+    "zh": "装密封盒放在阴凉干燥处，2天内吃完；天热才放冰箱，盒子外面裹一条厚毛巾，因为麻薯一冷就变硬。"
+  },
+  "substitutions": [
+    {
+      "id": "potato_starch",
+      "with": {
+        "vi": "Bột bắp",
+        "zh": "玉米淀粉"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "try_new": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "colors": [
+    "white"
+  ],
+  "source": {
+    "title": "Daifuku (Video) 大福",
+    "publisher": "Just One Cookbook",
+    "url": "https://www.justonecookbook.com/daifuku/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

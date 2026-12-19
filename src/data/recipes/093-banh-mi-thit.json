@@ -1,0 +1,202 @@
+{
+  "id": "banh-mi-thit",
+  "name": {
+    "vi": "Bánh mì thịt ba chỉ",
+    "zh": "越南五花肉法棍"
+  },
+  "intlName": "Banh mi (Vietnamese pork belly sandwich)",
+  "cuisine": "vn",
+  "dishType": "bread",
+  "description": {
+    "vi": "Ổ bánh mì vỏ giòn phết mayonnaise, pa tê, kẹp thịt ba chỉ chín, dưa leo, đồ chua, ngò và ớt, rưới vài giọt Maggi và rắc tiêu.",
+    "zh": "外皮酥脆的越南法棍抹上蛋黄酱和肝酱，夹熟五花肉、黄瓜、腌萝卜丝、香菜和辣椒，再滴几滴美极酱油、撒点黑胡椒。"
+  },
+  "prepMin": 20,
+  "cookMin": 0,
+  "difficulty": "easy",
+  "servings": 6,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "bread",
+      "unit": "to_taste",
+      "note": {
+        "vi": "4–6 ổ bánh mì Việt Nam vỏ giòn, ruột xốp",
+        "zh": "4到6个外脆内松的越南法棍"
+      }
+    },
+    {
+      "id": "pork_belly",
+      "amount": 570,
+      "unit": "g",
+      "note": {
+        "vi": "đã nấu chín, thái lát (nguồn dùng ba chỉ tự làm theo công thức riêng; thịt nướng cũng được)",
+        "zh": "已做熟并切片（原文用另一篇食谱做的五花肉，烤肉也可以）"
+      }
+    },
+    {
+      "id": "cucumber",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "loại nhỏ giòn, thái lát",
+        "zh": "小黄瓜，切片"
+      }
+    },
+    {
+      "id": "mayonnaise",
+      "unit": "to_taste"
+    },
+    {
+      "id": "pate",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "phết mỏng",
+        "zh": "薄薄抹一层"
+      }
+    },
+    {
+      "id": "pickled_daikon_carrot",
+      "unit": "to_taste"
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "note": {
+        "vi": "8–12 nhánh",
+        "zh": "8到12根"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "unit": "to_taste",
+      "note": {
+        "vi": "hoặc nước tương Maggi",
+        "zh": "或美极鲜酱油"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 2,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "nguồn dùng ớt jalapeño, thái lát mỏng",
+        "zh": "原文用墨西哥青辣椒，切薄片"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "thái mỏng",
+        "zh": "切细丝"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng bánh mì cho ấm, đừng để quá giòn kẻo bánh vỡ khi xẻ.",
+        "zh": "把法棍烤热，不要烤得太脆，不然切开时会碎。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rửa sạch rau, thái lát dưa leo, ớt và hành tây cho đều.",
+        "zh": "蔬菜洗净，黄瓜、辣椒和洋葱切成均匀的片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xẻ dọc bánh mì, chừa lại phần lưng để ổ bánh còn liền.",
+        "zh": "法棍纵向剖开，背面留一点不切断，让面包保持一整条。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phết mayonnaise và/hoặc pa tê lên mặt dưới, xếp thịt và rau theo ý thích.",
+        "zh": "在下半边抹上蛋黄酱和（或）肝酱，按自己喜欢的顺序放肉和蔬菜。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rưới vài giọt Maggi hoặc xì dầu, xay chút tiêu lên là ăn được.",
+        "zh": "滴几滴美极鲜酱油或生抽，现磨一点黑胡椒，就可以吃了。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Chọn bánh mì vỏ mỏng giòn, ruột xốp; bánh quá chắc hoặc bánh mì chua sẽ khó ăn.",
+      "zh": "选皮薄酥脆、内里蓬松的面包；太紧实的面包或酸面包都不合适。"
+    },
+    {
+      "vi": "Thịt có thể thay bằng chả lụa, thịt nướng hoặc đậu phụ chiên.",
+      "zh": "肉也可以换成越南扎肉、烤肉或煎豆腐。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Phết pa tê quá dày: vị béo lấn át cả ổ bánh.",
+      "zh": "肝酱抹太厚，油腻感会盖过整个三明治。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên kẹp và ăn ngay; thịt, đồ chua và rau để riêng trong tủ lạnh, khi ăn mới kẹp vào bánh.",
+    "zh": "最好现夹现吃；肉、腌菜和蔬菜分开冷藏，吃的时候再夹进面包。"
+  },
+  "substitutions": [
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Chả lụa, thịt nướng hoặc đậu phụ chiên",
+        "zh": "越南扎肉、烤肉或煎豆腐"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 3,
+    "tired": 2,
+    "homesick": 2,
+    "happy": 1
+  },
+  "weather": [
+    "hot",
+    "cool",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "beginner"
+  ],
+  "source": {
+    "title": "Bánh Mì Recipe – Vietnamese Sandwiches w/ Pork Belly",
+    "publisher": "Hungry Huy",
+    "url": "https://www.hungryhuy.com/banh-mi-recipe/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "green"
+  ]
+}

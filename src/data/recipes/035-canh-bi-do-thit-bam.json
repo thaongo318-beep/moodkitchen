@@ -1,0 +1,179 @@
+{
+  "id": "canh-bi-do-thit-bam",
+  "name": {
+    "vi": "Canh bí đỏ thịt bằm",
+    "zh": "南瓜肉末汤"
+  },
+  "intlName": "Vietnamese pumpkin and pork soup",
+  "cuisine": "vn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Bí đỏ nấu mềm với thịt nạc băm, nước canh ngọt dịu, nấu khoảng 20 phút cho 2 người.",
+    "zh": "南瓜和瘦肉末一起煮软，汤头清甜，两个人吃，约20分钟就能做好。"
+  },
+  "prepMin": 10,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "pumpkin",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "ground_pork",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "thịt nạc thăn băm",
+        "zh": "里脊瘦肉剁碎"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "amount": 0.33,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn ghi \"1 mc\", có thể là thìa canh",
+        "zh": "原文写“1 mc”，可能指汤匙"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn ghi \"1 mc\"; nêm dần cho vừa",
+        "zh": "原文写“1 mc”，按口味慢慢调"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "khoảng 2 bát canh",
+        "zh": "约两碗汤的量"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Gọt vỏ bí, cắt miếng dày khoảng 2 cm. Tách hành lá: phần trắng băm nhỏ, phần lá thái nhỏ.",
+        "zh": "南瓜去皮，切成约2厘米厚的块。小葱分开：葱白切末，葱叶切葱花。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Ướp thịt băm với hạt nêm, muối và phần hành trắng.",
+        "zh": "肉末加鸡精、盐和葱白末拌匀腌一下。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi nước, cho bí vào nấu đến khi mềm.",
+        "zh": "水烧开，放入南瓜煮到变软。"
+      },
+      "timerSec": 480
+    },
+    {
+      "text": {
+        "vi": "Thả thịt vào, dùng đũa đánh tơi, nấu đến khi thịt chín. Nêm đường và nước mắm cho vừa.",
+        "zh": "放入肉末，用筷子搅散，煮到肉熟。加白糖和鱼露调味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho hành lá vào rồi tắt bếp. Múc ra bát, rắc tiêu.",
+        "zh": "放入葱花后关火。盛碗，撒上胡椒粉。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bí đỏ già, ruột vàng đậm sẽ cho canh ngọt và sánh hơn.",
+      "zh": "选老一点、瓤色深黄的南瓜，汤更甜更浓。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nấu bí quá lâu sẽ nát và làm canh đục.",
+      "zh": "南瓜煮太久会烂，汤会变浑。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh 1–2 ngày, đun sôi lại trước khi ăn.",
+    "zh": "冷藏可放1到2天，吃前重新煮开。"
+  },
+  "substitutions": [
+    {
+      "id": "pumpkin",
+      "with": {
+        "vi": "Bí xanh hoặc bầu",
+        "zh": "冬瓜或葫芦瓜"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 2,
+    "tired": 2,
+    "sad": 1,
+    "no_appetite": 1,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Canh bí đỏ thịt bằm",
+    "publisher": "Cookpad Vietnam (Huyen le Tran)",
+    "url": "https://cookpad.com/vn/cong-thuc/23874515",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "orange"
+  ]
+}

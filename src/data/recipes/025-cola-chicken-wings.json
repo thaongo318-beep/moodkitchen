@@ -1,0 +1,181 @@
+{
+  "id": "cola-chicken-wings",
+  "name": {
+    "vi": "Cánh gà kho cola",
+    "zh": "可乐鸡翅"
+  },
+  "intlName": "Cola chicken wings",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Cánh gà áp chảo rồi kho với cola, xì dầu và gừng đến khi sốt sánh bóng.",
+    "zh": "鸡翅先煎香，再加可乐、酱油和生姜一起收汁，色泽红亮。"
+  },
+  "prepMin": 17,
+  "cookMin": 30,
+  "difficulty": "easy",
+  "servings": 8,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_wings",
+      "amount": 900,
+      "unit": "g"
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ginger",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "lát",
+        "zh": "片"
+      }
+    },
+    {
+      "id": "cola",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "lon 330 ml, loại thường (có đường)",
+        "zh": "一罐330毫升，普通含糖可乐"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "orange_peel",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true
+    },
+    {
+      "id": "cinnamon",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "một thanh nhỏ",
+        "zh": "一小段"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "pot",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa sạch cánh gà và thấm thật khô bằng giấy để khi áp chảo không bắn dầu.",
+        "zh": "鸡翅洗净，用厨房纸彻底擦干，煎的时候才不会溅油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu ở lửa vừa, xếp cánh gà và gừng vào, áp chảo mỗi mặt khoảng 2–3 phút đến khi vàng nhẹ.",
+        "zh": "中火热油，放入鸡翅和姜片，每面煎2到3分钟至微黄。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Đổ cola, rượu Thiệu Hưng, xì dầu đen, xì dầu, vỏ quýt và quế (nếu dùng) vào. Đun sôi, đậy nắp, hạ lửa nhỏ kho khoảng 15 phút.",
+        "zh": "倒入可乐、绍兴料酒、老抽、生抽，喜欢的话加陈皮和桂皮。煮开后盖上盖子，转小火焖约15分钟。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Mở nắp, tăng lửa vừa lớn, đảo thường xuyên cho đến khi nước sốt sánh lại và bám bóng vào cánh gà. Nếm, thêm muối nếu cần.",
+        "zh": "打开锅盖，转中大火，不停翻动，直到汤汁浓稠、均匀裹在鸡翅上。尝一下，按需加盐。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Phải dùng cola có đường; cola không đường sẽ không tạo được lớp sốt sánh.",
+      "zh": "要用普通含糖可乐，无糖可乐收不出浓稠的酱汁。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Rời bếp khi đang rút sốt: đường trong cola rất dễ cháy.",
+      "zh": "收汁时离开灶台，可乐里的糖很容易烧糊。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 3 ngày, hâm lại bằng chảo hoặc lò vi sóng.",
+    "zh": "密封冷藏可放3天，用锅或微波炉回热。"
+  },
+  "substitutions": [
+    {
+      "id": "shaoxing_wine",
+      "with": {
+        "vi": "Bỏ qua, hoặc dùng chút rượu nấu ăn khác",
+        "zh": "不放，或用其他料酒"
+      }
+    },
+    {
+      "id": "chicken_wings",
+      "with": {
+        "vi": "Đùi gà góc tư chặt nhỏ",
+        "zh": "剁小块的鸡腿"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "sad": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Coca Cola Chicken Wings (可乐鸡翅)",
+    "publisher": "The Woks of Life (Judy Leung)",
+    "url": "https://thewoksoflife.com/coca-cola-chicken-wings/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown"
+  ]
+}

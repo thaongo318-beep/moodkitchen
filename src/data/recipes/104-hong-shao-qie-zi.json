@@ -1,0 +1,200 @@
+{
+  "id": "hong-shao-qie-zi",
+  "name": {
+    "vi": "Cà tím om xì dầu kiểu Trung Hoa",
+    "zh": "红烧茄子"
+  },
+  "intlName": "Chinese braised eggplant",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Cà tím cắt miếng lớn, áo chút bột rồi áp chảo cho xém mặt, rưới sốt xì dầu tỏi ớt sánh nhẹ. Mềm, đậm vị, rất hợp ăn với cơm.",
+    "zh": "茄子切滚刀块，裹一层薄淀粉，煎到表面微焦，再淋上蒜香酱汁，软糯入味，配米饭一绝。"
+  },
+  "prepMin": 10,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "eggplant",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cà tím dài; cắt xéo xoay thành khối khoảng 4 cm",
+        "zh": "长茄子，滚刀切成4厘米左右的块"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "cho vào nước ngâm cà tím",
+        "zh": "放进泡茄子的水里"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 5,
+      "unit": "tsp",
+      "note": {
+        "vi": "khoảng 1 thìa canh để áo cà tím, 2 thìa cà phê cho sốt",
+        "zh": "约1汤匙裹茄子，2茶匙调汁"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "băm hoặc thái lát",
+        "zh": "切末或切片"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 2,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "thái khúc",
+        "zh": "切段"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "cho bát sốt; nước ngâm tính riêng",
+        "zh": "调汁用，泡茄子的水另算"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cắt cà tím thành khối khoảng 4 cm, cho vào tô lớn với 1 thìa cà phê muối, đổ nước ngập, ngâm khoảng 10 phút.",
+        "zh": "茄子切成4厘米左右的滚刀块，放进大碗里，加1茶匙盐，倒水没过，泡10分钟左右。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Chắt thật ráo nước, rắc khoảng 1 thìa canh bột bắp lên cà tím, trộn đều. Trong bát nhỏ, pha xì dầu, xì dầu đen, dầu hào (nếu dùng), 2 thìa cà phê bột bắp và 2 thìa canh nước.",
+        "zh": "把水彻底沥干，撒上约1汤匙淀粉拌匀。另取小碗，放生抽、老抽、蚝油（可不放）、2茶匙淀粉和2汤匙清水调成碗汁。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu trong chảo, xếp cà tím vào, áp chảo 5–7 phút đến khi các mặt hơi xém. Để một mặt xém rồi mới lật sang mặt khác, đừng đảo liên tục.",
+        "zh": "锅里倒油烧热，放入茄子块煎5到7分钟，煎到表面微焦。一面煎好再翻另一面，不要一直翻动。"
+      },
+      "timerSec": 360
+    },
+    {
+      "text": {
+        "vi": "Cho tỏi vào đảo đến khi thơm, rồi cho ớt. Thích ớt giòn thì để ớt đến sát lúc tắt bếp mới cho; thích mềm thì cho cùng tỏi.",
+        "zh": "下蒜炒出香味，再放辣椒。喜欢辣椒脆一点就快出锅时再放，喜欢软一点就和蒜一起下。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khuấy lại bát sốt, đổ vào chảo, đảo thêm khoảng 1 phút đến khi sốt bám đều. Bày ra đĩa, ăn nóng.",
+        "zh": "把碗汁再搅一下倒进锅里，翻炒1分钟左右，让汤汁均匀裹住茄子，盛出趁热吃。"
+      },
+      "timerSec": 60
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cà tím co lại nhiều khi nấu, nên cắt miếng to hơn kích cỡ bạn muốn.",
+      "zh": "茄子加热后会缩很多，切的时候块要比想要的大一些。"
+    },
+    {
+      "vi": "Phối xì dầu thường với xì dầu đen là đủ màu đẹp và vị đậm, không cần thắng đường.",
+      "zh": "生抽配老抽，颜色和味道就都有了，不用再炒糖色。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đảo cà tím liên tục khiến miếng cà nát và không xém mặt.",
+      "zh": "茄子一直翻炒，容易炒烂，表面也煎不出焦香。"
+    }
+  ],
+  "storage": {
+    "vi": "Cho phần thừa vào bát đậy kín để tủ lạnh, hâm lại bằng lò vi sóng hoặc hấp có nắp; hâm lại vẫn rất ngon.",
+    "zh": "吃不完盖好冷藏，用微波炉或者盖上盖子蒸热，回锅后味道一样好。"
+  },
+  "substitutions": [
+    {
+      "id": "eggplant",
+      "with": {
+        "vi": "Cà tím tròn hoặc loại cà tím khác",
+        "zh": "圆茄子或其他品种的茄子"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "homesick": 2,
+    "no_motivation": 1,
+    "sad": 1
+  },
+  "weather": [
+    "cool",
+    "humid",
+    "rainy"
+  ],
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Chinese Braised Eggplants",
+    "publisher": "China Sichuan Food (Elaine)",
+    "url": "https://www.chinasichuanfood.com/chinese-braised-eggplants/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "purple"
+  ]
+}

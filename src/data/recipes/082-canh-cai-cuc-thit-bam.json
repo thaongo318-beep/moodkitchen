@@ -1,0 +1,174 @@
+{
+  "id": "canh-cai-cuc-thit-bam",
+  "name": {
+    "vi": "Canh cải cúc thịt bằm tôm khô",
+    "zh": "茼蒿肉末虾皮汤"
+  },
+  "intlName": "Garland chrysanthemum soup with pork and dried shrimp",
+  "cuisine": "vn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Thịt bằm và tôm khô xào thơm với hành lá rồi nấu nước, cuối cùng thả cải cúc vào, canh ngọt nhẹ và thơm mùi cải.",
+    "zh": "肉末和虾皮先跟葱一起炒香，再加水煮汤，最后放入茼蒿，汤味清甜，带着茼蒿特有的香气。"
+  },
+  "prepMin": 15,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "garland_chrysanthemum",
+      "amount": 400,
+      "unit": "g",
+      "note": {
+        "vi": "nhặt bỏ phần già, cắt khúc",
+        "zh": "摘掉老叶老梗，切段"
+      }
+    },
+    {
+      "id": "ground_pork",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "dried_shrimp",
+      "amount": 20,
+      "unit": "g",
+      "note": {
+        "vi": "ngâm nước ấm cho mềm",
+        "zh": "用温水泡软"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "msg",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "nước sôi, lượng tùy độ nhiều canh",
+        "zh": "最好用开水，多少看想喝多少汤"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Nhặt bỏ phần già, dập của cải cúc, ngâm nước muối loãng, rửa sạch rồi cắt khúc. Ngâm tôm khô trong nước ấm cho mềm.",
+        "zh": "茼蒿摘掉老的和烂的部分，用淡盐水泡一下，洗净切段。虾皮用温水泡软。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Ướp thịt bằm với một ít hành lá, tiêu, muối và bột ngọt (nếu dùng).",
+        "zh": "肉末加少许葱花、胡椒粉、盐和味精（可不放）拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng chút dầu, phi thơm hành lá, cho thịt và tôm khô vào xào đều. Đổ nước (tốt nhất là nước sôi) vào, hớt bọt cho canh trong.",
+        "zh": "锅里放少许油，下葱花炒香，再放肉末和虾皮翻炒均匀。倒入水（最好是开水），撇去浮沫，汤会更清。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi nước sôi lại thì cho cải cúc vào. Canh sôi lần nữa thì nêm lại cho vừa, tắt bếp và múc ra tô.",
+        "zh": "汤再次烧开后放入茼蒿，再滚一下就调好味，关火盛出。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cho cải vào sau cùng và tắt bếp ngay khi sôi lại để cải còn xanh, không bị nhừ.",
+      "zh": "茼蒿最后放，汤一滚就关火，菜叶才能保持翠绿不软烂。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nêm nhiều muối từ đầu: tôm khô đã mặn sẵn nên canh dễ bị mặn.",
+      "zh": "一开始就放很多盐：虾皮本身有咸味，汤很容易变咸。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn trong bữa; canh dư để tủ lạnh tối đa 1 ngày, rau sẽ sẫm màu hơn.",
+    "zh": "最好当顿喝完；剩汤冷藏最多1天，茼蒿颜色会变深。"
+  },
+  "substitutions": [
+    {
+      "id": "garland_chrysanthemum",
+      "with": {
+        "vi": "Cải ngọt hoặc cải bó xôi",
+        "zh": "菜心或菠菜"
+      }
+    },
+    {
+      "id": "dried_shrimp",
+      "with": {
+        "vi": "Bỏ qua, tăng thêm thịt bằm",
+        "zh": "不放虾皮，多加点肉末"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "tired": 2,
+    "sad": 1,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "autumn",
+    "winter",
+    "spring"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "Canh Rau Cải Cúc",
+    "publisher": "Cookpad Vietnam (Rose Truong)",
+    "url": "https://cookpad.com/vn/cong-thuc/17109856",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "green"
+  ]
+}

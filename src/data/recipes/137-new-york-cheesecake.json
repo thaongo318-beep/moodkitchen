@@ -1,0 +1,211 @@
+{
+  "id": "new-york-cheesecake",
+  "name": {
+    "vi": "Bánh phô mai New York",
+    "zh": "纽约芝士蛋糕"
+  },
+  "intlName": "New York cheesecake",
+  "cuisine": "us",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "white",
+    "yellow",
+    "brown"
+  ],
+  "description": {
+    "vi": "Bánh phô mai nướng kiểu New York: đế bánh quy bơ giòn, nhân cream cheese đặc mịn thơm chanh vàng, phủ một lớp kem chua mát. Khuôn 23 cm, khoảng 12 phần.",
+    "zh": "经典纽约烤芝士蛋糕：黄油饼干底酥脆，奶油奶酪馅细腻扎实，带一点柠檬香，表面再抹一层清爽的酸奶油。23厘米模具，约12份。"
+  },
+  "prepMin": 20,
+  "cookMin": 70,
+  "restMin": 600,
+  "difficulty": "medium",
+  "servings": 12,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "butter",
+      "amount": 85,
+      "unit": "g",
+      "note": {
+        "vi": "đun chảy; thêm chút bơ để quét khuôn",
+        "zh": "化开；另备少许刷模具"
+      }
+    },
+    {
+      "id": "digestive_biscuits",
+      "amount": 140,
+      "unit": "g",
+      "note": {
+        "vi": "nghiền thành vụn mịn",
+        "zh": "碾成细碎"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 250,
+      "unit": "g",
+      "note": {
+        "vi": "đường vàng hạt mịn cho nhân; thêm 1 thìa canh cho đế và 1 thìa canh cho lớp phủ",
+        "zh": "细砂糖（原食谱用金砂糖），做馅用；饼干底和表层各另加1汤匙"
+      }
+    },
+    {
+      "id": "cream_cheese",
+      "amount": 900,
+      "unit": "g",
+      "note": {
+        "vi": "loại nguyên béo, để mềm ở nhiệt độ phòng",
+        "zh": "全脂的，提前回到室温软化"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "unit": "pinch"
+    },
+    {
+      "id": "vanilla",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "bào vỏ (khoảng 2 thìa cà phê) và lấy 3½ thìa cà phê nước cốt: 1½ cho nhân, 2 cho lớp phủ",
+        "zh": "擦出表皮屑（约2茶匙），挤3.5茶匙柠檬汁：1.5茶匙做馅，2茶匙做表层"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "3 quả to và 1 lòng đỏ",
+        "zh": "3个大鸡蛋，另加1个蛋黄"
+      }
+    },
+    {
+      "id": "sour_cream",
+      "amount": 426,
+      "unit": "ml",
+      "note": {
+        "vi": "200 ml cho nhân, phần còn lại cho lớp phủ (nguồn dùng hộp 284 ml và 142 ml)",
+        "zh": "200毫升做馅，其余做表层（原食谱用284毫升和142毫升各一盒）"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mixer",
+    "bowl",
+    "mold"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đặt giá nướng ở giữa, làm nóng lò 180°C (160°C nếu có quạt). Lót giấy nến đáy khuôn tháo đáy 23 cm. Trộn bơ chảy với vụn bánh quy và 1 thìa canh đường, ấn chặt xuống đáy khuôn, nướng 10 phút rồi để nguội trên giá.",
+        "zh": "烤架放中层，烤箱预热到180°C（热风160°C）。23厘米活底模底部铺油纸。化黄油和饼干碎、1汤匙糖拌匀，压实在模具底部，烤10分钟，取出放晾架上降温。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Tăng lò lên 240°C (200°C nếu có quạt). Đánh cream cheese ở tốc độ vừa thấp khoảng 2 phút cho mịn. Hạ tốc độ, cho từ từ 250 g đường, rồi bột mì và một nhúm muối; vét thành bát hai lần.",
+        "zh": "烤箱升温到240°C（热风200°C）。奶油奶酪中低速打约2分钟至顺滑。转低速，慢慢加入250克糖，再加面粉和一小撮盐；中途刮两次盆壁。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Đổi sang đầu đánh dạng lồng. Cho vani, vỏ chanh và 1½ thìa cà phê nước cốt chanh, rồi cho từng quả trứng và lòng đỏ, vét bát ít nhất hai lần. Cho 200 ml kem chua vào ở tốc độ thấp, đánh vừa quyện thì dừng: hỗn hợp mịn, nhẹ và hơi xốp.",
+        "zh": "换成球形打蛋头。加入香草精、柠檬皮屑和1.5茶匙柠檬汁，再逐个加入鸡蛋和蛋黄，至少刮两次盆壁。低速加入200毫升酸奶油，拌到刚好融合就停：面糊顺滑、轻盈、略带空气感。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Quét bơ chảy quanh thành khuôn, đặt khuôn lên khay. Đổ nhân vào, dùng dao dìm các cục vón xuống và vuốt phẳng mặt. Nướng 10 phút.",
+        "zh": "模具内壁刷一层化黄油，模具放在烤盘上。倒入芝士糊，用刀把结块按下去，抹平表面。烤10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Hạ lò xuống 110°C (90°C nếu có quạt), nướng thêm 25 phút đến khi lắc nhẹ khuôn thấy giữa bánh còn hơi rung. Tắt lò, để bánh nguội trong lò 2 tiếng: mở hé cửa nếu muốn giữa bánh mềm mịn hơn, đóng cửa nếu thích bánh khô hơn. Mặt bánh có thể nứt nhẹ.",
+        "zh": "烤箱降到110°C（热风90°C），再烤25分钟，轻晃模具时中间还会微微颤动。关掉烤箱，让蛋糕在烤箱里降温2小时：想要中心更绵软就打开烤箱门，想要口感干实一点就关着门。表面可能会有一点小裂纹。"
+      },
+      "timerSec": 1500
+    },
+    {
+      "text": {
+        "vi": "Trộn phần kem chua còn lại với 1 thìa canh đường và 2 thìa cà phê nước cốt chanh, phết kín mặt bánh đến tận mép. Đậy hờ bằng giấy bạc, để tủ lạnh ít nhất 8 tiếng hoặc qua đêm.",
+        "zh": "剩下的酸奶油加1汤匙糖和2茶匙柠檬汁拌匀，抹满蛋糕表面，一直抹到边缘。松松地盖上锡纸，冷藏至少8小时或过夜。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lướt dao quanh thành khuôn cho bánh tách ra, tháo vành khuôn, chuyển bánh sang đĩa và gỡ giấy nến.",
+        "zh": "用圆头刀沿模具内壁划一圈脱开，打开模具边圈，把蛋糕移到盘子上，小心撕掉油纸。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cream cheese phải mềm ở nhiệt độ phòng: để nguyên hộp ra ngoài khoảng 2 tiếng, vội thì cắt khối và để 1 tiếng.",
+      "zh": "奶油奶酪一定要回到室温：整盒放在外面约2小时；赶时间的话切块放1小时。"
+    },
+    {
+      "vi": "Máy đánh cầm tay cũng làm được, không nhất thiết cần máy để bàn.",
+      "zh": "用手持打蛋器也可以，不一定非要台式厨师机。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đánh chưa đủ thì nhân vón cục; đánh quá tay thì lọt nhiều khí, bánh chín không đều, rỗ và nứt.",
+      "zh": "搅打不够会有结块；打过头会混入太多空气，烤得不均匀，出现气孔和裂纹。"
+    }
+  ],
+  "storage": {
+    "vi": "Bánh cần để tủ lạnh ít nhất 8 tiếng trước khi ăn; nguồn không hướng dẫn bảo quản lâu hơn, nên đậy kín và giữ trong tủ lạnh.",
+    "zh": "吃之前至少要冷藏8小时；原食谱没有写更长的保存方法，记得密封冷藏。"
+  },
+  "substitutions": [
+    {
+      "id": "digestive_biscuits",
+      "with": {
+        "vi": "Bánh quy graham hoặc bánh quy bơ giòn khác",
+        "zh": "全麦饼干或其他黄油脆饼干"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 3,
+    "lonely": 1
+  },
+  "weather": [
+    "hot",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "source": {
+    "title": "New York cheesecake",
+    "publisher": "BBC Good Food Middle East",
+    "url": "https://bbcgoodfoodme.com/recipes/new-york-cheesecake",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "grilled-cheese",
+  "name": {
+    "vi": "Bánh mì kẹp phô mai áp chảo",
+    "zh": "烤芝士三明治"
+  },
+  "intlName": "Grilled cheese sandwich",
+  "cuisine": "us",
+  "dishType": "bread",
+  "description": {
+    "vi": "Hai lát bánh mì sourdough phết bơ, kẹp phô mai cheddar và mozzarella, áp chảo đến khi vỏ vàng giòn, nhân chảy kéo sợi.",
+    "zh": "两片抹了黄油的酸种面包，夹上切达和马苏里拉奶酪，用平底锅煎到外皮金黄酥脆、芝士融化拉丝。"
+  },
+  "prepMin": 5,
+  "cookMin": 7,
+  "difficulty": "easy",
+  "servings": 1,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "bread",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "lát bánh mì sourdough dày 1,3–1,5 cm",
+        "zh": "酸种面包片，约1.3到1.5厘米厚"
+      }
+    },
+    {
+      "id": "butter",
+      "amount": 30,
+      "unit": "g",
+      "note": {
+        "vi": "nguồn dùng bơ mặn; nếu dùng bơ lạt thì thêm một nhúm muối",
+        "zh": "原食谱用含盐黄油；用无盐黄油的话加一小撮盐"
+      }
+    },
+    {
+      "id": "cheddar",
+      "amount": 40,
+      "unit": "g",
+      "note": {
+        "vi": "cheddar lâu năm hoặc gruyère, tự bào",
+        "zh": "陈年切达或格吕耶尔奶酪，现擦成丝"
+      }
+    },
+    {
+      "id": "mozzarella",
+      "amount": 30,
+      "unit": "g",
+      "note": {
+        "vi": "tự bào",
+        "zh": "现擦成丝"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "grater",
+    "knife"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Phết bơ lên cả hai mặt của mỗi lát bánh.",
+        "zh": "每片面包两面都抹上黄油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng chảo đáy dày ở lửa vừa nhỏ, không cho thêm dầu hay bơ. Áp hai lát bánh vào chảo khoảng 1 phút cho hơi vàng.",
+        "zh": "厚底平底锅中小火烧热，不用另外放油或黄油。两片面包下锅煎约1分钟，稍微上色。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Lật một lát, rải cheddar rồi đến mozzarella, úp lát còn lại lên trên sao cho mặt đã áp chảo quay vào trong.",
+        "zh": "把其中一片翻面，先铺切达奶酪，再铺马苏里拉，盖上另一片，煎过的那面朝里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Áp chảo khoảng 3 phút, thỉnh thoảng dùng xẻng ấn nhẹ, đến khi mặt dưới vàng giòn đều. Nếu vàng quá nhanh, nhấc chảo ra cho bớt nóng rồi hạ lửa.",
+        "zh": "煎约3分钟，不时用锅铲轻轻压一压，直到底面均匀金黄酥脆。如果上色太快，把锅端开稍微降温，再调小火。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Lật bánh, áp thêm khoảng 3 phút đến khi mặt kia vàng và phô mai chảy. Cắt đôi, ăn nóng.",
+        "zh": "翻面再煎约3分钟，到另一面也金黄、芝士融化。对半切开，趁热吃。"
+      },
+      "timerSec": 180
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nên tự bào phô mai: phô mai bào sẵn có chất chống vón nên khó chảy hơn.",
+      "zh": "奶酪最好自己擦：现成的芝士碎加了防结块剂，不太容易化开。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Để lửa lớn: vỏ bánh cháy trong khi phô mai bên trong chưa kịp chảy.",
+      "zh": "火开太大：面包外皮已经焦了，里面的芝士还没化。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay khi còn nóng, để nguội vỏ bánh sẽ mềm.",
+    "zh": "趁热吃最好，放凉了面包皮会变软。"
+  },
+  "substitutions": [
+    {
+      "id": "bread",
+      "with": {
+        "vi": "Bánh mì sandwich thường, tránh loại quá mỏng hoặc quá xốp",
+        "zh": "普通吐司也行，但别选太薄或太松软的"
+      }
+    },
+    {
+      "id": "cheddar",
+      "with": {
+        "vi": "Phô mai lát",
+        "zh": "芝士片"
+      }
+    }
+  ],
+  "moods": {
+    "sad": 2,
+    "lonely": 2,
+    "tired": 2,
+    "no_motivation": 2,
+    "treat": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "My best Grilled Cheese Sandwich",
+    "publisher": "RecipeTin Eats (Nagi Maehashi)",
+    "url": "https://www.recipetineats.com/grilled-cheese-sandwich/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "yellow"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "tang-cu-li-ji",
+  "name": {
+    "vi": "Thăn heo chiên giòn sốt chua ngọt",
+    "zh": "糖醋里脊"
+  },
+  "intlName": "Sweet and sour pork (tangcu liji)",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thăn heo cắt thanh, nhúng bột chiên hai lần cho giòn rồi đảo nhanh với sốt tương cà chua ngọt. Món để tự thưởng khi có thêm chút thời gian.",
+    "zh": "里脊肉切条挂糊，复炸两遍外酥里嫩，再快速裹上番茄酱调的糖醋汁，酸甜可口。有空的时候做一盘犒劳自己。"
+  },
+  "prepMin": 20,
+  "cookMin": 20,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_lean",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "thăn heo, bỏ phần gân trắng; cắt thanh dày khoảng 1,5 cm",
+        "zh": "猪里脊，去掉白色筋膜，切成1.5厘米左右的粗条"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1.25,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa cà phê ướp thịt, 1/4 thìa cà phê cho sốt",
+        "zh": "1茶匙腌肉，1/4茶匙调汁"
+      }
+    },
+    {
+      "id": "white_pepper",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "hoặc bia",
+        "zh": "也可以用啤酒"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "4–5 lát đập dập để ướp; thêm 1 thìa cà phê gừng băm cho sốt",
+        "zh": "4到5片拍松腌肉用；另备1茶匙姜末调汁"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "cornstarch",
+      "amount": 50,
+      "unit": "g",
+      "note": {
+        "vi": "cho bột áo; thêm 1/2 thìa canh pha với 1 thìa canh nước để làm sánh sốt",
+        "zh": "挂糊用；另备1/2汤匙加1汤匙水调成水淀粉"
+      }
+    },
+    {
+      "id": "baking_powder",
+      "amount": 0.25,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "water",
+      "amount": 235,
+      "unit": "ml",
+      "note": {
+        "vi": "100 ml cho bột áo, 120 ml nước nóng ngâm hành gừng, 1 thìa canh pha bột bắp",
+        "zh": "100毫升调面糊，120毫升热水泡葱姜，1汤匙调水淀粉"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ để chiên ngập; thêm 1/2 thìa canh để xào sốt",
+        "zh": "炸肉用油适量；另备1/2汤匙炒糖醋汁"
+      }
+    },
+    {
+      "id": "ketchup",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "thêm 1/4 thìa cà phê để ướp thịt; có thể giảm bớt",
+        "zh": "另备1/4茶匙腌肉；觉得太甜可以减量"
+      }
+    },
+    {
+      "id": "rice_vinegar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "hoặc 1 thìa canh nước cốt chanh",
+        "zh": "或1汤匙柠檬汁"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "thái nhỏ, ngâm cùng gừng băm trong nước nóng",
+        "zh": "切葱花，和姜末一起泡在热水里"
+      }
+    },
+    {
+      "id": "sesame_seeds",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm hành và gừng băm vào 120 ml nước nóng. Pha riêng 1/2 thìa canh bột bắp với 1 thìa canh nước.",
+        "zh": "葱花和姜末用120毫升热水泡上，做成葱姜水。另取1/2汤匙淀粉加1汤匙水调成水淀粉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn thịt với muối, tiêu trắng, rượu, 1/4 thìa cà phê đường và gừng đập, để ít nhất 10 phút.",
+        "zh": "肉条加盐、白胡椒粉、料酒、1/4茶匙糖和拍松的姜片抓匀，腌至少10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Trộn bột mì, 50 g bột bắp, bột nở (nếu dùng) với 100 ml nước đến khi mịn, để bột nghỉ 10 phút. Cho thịt vào áo đều bột.",
+        "zh": "面粉、50克淀粉、泡打粉（可不放）和100毫升清水搅成没有颗粒的面糊，静置10分钟，再把肉条放进去裹匀。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Đun dầu đến khoảng 160°C (cắm đũa vào thấy sủi nhiều bọt nhỏ). Thả từng thanh thịt vào chiên đến khi hơi vàng thì vớt ra, đừng chiên lâu.",
+        "zh": "油烧到160度左右，插根筷子进去周围冒出很多细小气泡就行。肉条一根根下锅，炸到微微发黄就捞出，不要炸太久。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu nóng lên đến gần bốc khói (khoảng 200°C), thả thịt vào chiên lại 6–10 giây rồi vớt ngay.",
+        "zh": "把油温升到快冒烟（200度左右），肉条倒回锅里复炸6到10秒，马上捞出。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để lửa nhỏ nhất, cho 1/2 thìa canh dầu, tương cà và đường vào chảo sạch, đảo đến khi sủi bọt to. Đổ nước hành gừng vào, thêm giấm, muối và bát bột bắp, đun đến khi sốt sánh đặc.",
+        "zh": "锅洗净，开最小火，放1/2汤匙油、番茄酱和糖，炒到冒大泡。倒入葱姜水，加醋、盐和水淀粉，煮到汤汁浓稠。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho thịt vào đảo thật nhanh cho sốt bám đều, rắc mè rang rồi bày ra đĩa.",
+        "zh": "倒入炸好的肉条，快速翻匀让每根都裹上汁，撒上熟芝麻就可以出锅了。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Lần chiên đầu ở lửa vừa giúp thịt chín đều mà vẫn mọng; lần chiên lại ở dầu thật nóng làm vỏ giòn và bớt ngấm dầu.",
+      "zh": "第一遍油温低，肉熟得均匀又保住汁水；第二遍高温复炸，逼出多余的油，外皮更酥脆。"
+    },
+    {
+      "vi": "Dùng nước ngâm hành gừng thay cho hành gừng băm để sốt trong và mịn. Nhiều người thấy 4 thìa canh đường hơi ngọt, cứ nêm bớt theo khẩu vị.",
+      "zh": "用葱姜水代替葱姜末，糖醋汁更清爽。不少人觉得4汤匙糖偏甜，可以按口味少放。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Để thịt lâu trong sốt hoặc đảo quá lâu, lớp vỏ sẽ mềm mất giòn.",
+      "zh": "肉条在汁里泡太久或者翻炒太久，外皮就不脆了。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay khi vỏ còn giòn; phần thừa để tủ lạnh trong hộp kín và ăn trong 1 ngày.",
+    "zh": "趁外皮酥脆赶紧吃，剩下的密封冷藏，1天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "rice_vinegar",
+      "with": {
+        "vi": "Nước cốt chanh",
+        "zh": "柠檬汁"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "with": {
+        "vi": "Bia",
+        "zh": "啤酒"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "no_appetite": 2,
+    "homesick": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Sweet and Sour Pork–Tang Cu Li Ji",
+    "publisher": "China Sichuan Food (Elaine)",
+    "url": "https://www.chinasichuanfood.com/sweet-and-sour-pork/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "red",
+    "orange"
+  ]
+}

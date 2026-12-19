@@ -1,0 +1,167 @@
+{
+  "id": "su-su-xao-trung",
+  "name": {
+    "vi": "Su su xào trứng",
+    "zh": "佛手瓜炒鸡蛋"
+  },
+  "intlName": "Stir-fried chayote with eggs",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Su su thái mỏng xào tỏi, đậy nắp cho mềm rồi đập trứng vào đảo nhanh, món rau nhanh gọn cho bữa tối.",
+    "zh": "佛手瓜切薄片和蒜一起炒，盖盖焖软后打入鸡蛋快速翻炒，是晚饭时很快就能上桌的家常小炒。"
+  },
+  "prepMin": 5,
+  "cookMin": 5,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "chayote",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "gọt vỏ, bỏ hạt, thái mỏng",
+        "zh": "去皮去核，切薄片"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "garlic",
+      "unit": "to_taste",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste",
+      "note": {
+        "vi": "cắt khúc",
+        "zh": "切段"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "unit": "to_taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "unit": "to_taste"
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "một ít",
+        "zh": "少许"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái su su thật mỏng, xào cùng tỏi băm, thêm chút nước rồi đậy nắp.",
+        "zh": "佛手瓜切成薄片，和蒜末一起下锅翻炒，加一点水后盖上锅盖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Sau vài phút mở nắp, nêm gia vị cho vừa. Muốn su su giòn thì nấu ngắn, muốn mềm thì để lâu hơn.",
+        "zh": "焖几分钟后开盖，按口味调味。喜欢脆一点就少焖一会儿，喜欢软一点就多焖一会儿。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đập trứng vào cùng hành lá, đảo lửa lớn đến khi trứng chín.",
+        "zh": "打入鸡蛋，放葱段，大火翻炒到鸡蛋凝固熟透。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Ăn nóng với cơm, có thể chấm nước mắm tỏi ớt.",
+        "zh": "趁热配米饭吃，也可以蘸蒜辣鱼露。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thái su su càng mỏng thì càng nhanh chín và dễ thấm gia vị.",
+      "zh": "佛手瓜切得越薄，熟得越快，也更容易入味。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cho trứng vào khi su su còn nhiều nước: trứng bị nhão.",
+      "zh": "佛手瓜出水还多时就下蛋，鸡蛋会变得湿软不成块。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; đồ dư để tủ lạnh 1 ngày.",
+    "zh": "现炒现吃最好吃；吃不完可冷藏1天。"
+  },
+  "substitutions": [
+    {
+      "id": "chayote",
+      "with": {
+        "vi": "Bí xanh hoặc su hào",
+        "zh": "冬瓜或苤蓝"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "no_motivation": 2,
+    "homesick": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student",
+    "one_pot"
+  ],
+  "source": {
+    "title": "Su Su Xào Trứng Gà",
+    "publisher": "Cookpad Vietnam (Dory)",
+    "url": "https://cookpad.com/vn/cong-thuc/15529672",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "yellow"
+  ]
+}

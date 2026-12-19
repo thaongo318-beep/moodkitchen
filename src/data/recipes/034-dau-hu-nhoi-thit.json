@@ -1,0 +1,218 @@
+{
+  "id": "dau-hu-nhoi-thit",
+  "name": {
+    "vi": "Đậu hũ nhồi thịt sốt cà chua",
+    "zh": "越式番茄酿豆腐"
+  },
+  "intlName": "Vietnamese stuffed tofu in tomato sauce",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Đậu chiên khoét ruột, nhồi thịt băm tỏi, chiên giòn rồi om trong sốt cà chua mặn ngọt.",
+    "zh": "炸豆腐挖空，塞进蒜香肉馅煎脆，再放进咸甜的番茄酱汁里焖煮。"
+  },
+  "prepMin": 10,
+  "cookMin": 20,
+  "difficulty": "medium",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "fried_tofu",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "miếng đậu chiên",
+        "zh": "炸豆腐块"
+      }
+    },
+    {
+      "id": "ground_pork",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "thịt nạc xay",
+        "zh": "瘦肉末"
+      }
+    },
+    {
+      "id": "tomato",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái hạt lựu",
+        "zh": "切丁"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "nguồn ghi 1 củ tỏi, băm nhuyễn vào thịt",
+        "zh": "原文写一整头蒜，剁碎拌进肉馅"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "băm",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn ghi \"3 muỗng\" mà không nói loại muỗng; nên bắt đầu ít rồi nêm thêm",
+        "zh": "原文写“3勺”，没说是哪种勺，建议先少放再调整"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn ghi \"2 muỗng\"",
+        "zh": "原文写“2勺”"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 120,
+      "unit": "ml",
+      "note": {
+        "vi": "nửa chén",
+        "zh": "半碗"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste"
+    },
+    {
+      "id": "msg",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Xay hoặc băm thật nhuyễn thịt với tỏi, hạt nêm và chút tiêu.",
+        "zh": "把瘦肉和蒜、鸡精、少许胡椒粉一起绞碎或剁成细馅。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rửa nhanh đậu qua nước lạnh. Rạch một đường dọc mỗi miếng, dùng thìa nhỏ khoét bớt ruột (trộn phần ruột vào thịt), rồi nhồi 2–3 thìa nhân vào mỗi miếng. Đừng khoét sát vỏ kẻo đậu rách.",
+        "zh": "豆腐用冷水快速冲一下。每块顺长切一个口子，用小勺挖出一些豆腐（拌进肉馅里），再塞进2到3勺肉馅。不要挖得太靠近外皮，否则豆腐会破。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chiên đậu trong chảo dầu đến khi vàng giòn, gắp ra đĩa.",
+        "zh": "锅里热油，把酿豆腐煎到金黄酥脆，盛出备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dùng phần dầu còn lại phi thơm hành tím, cho cà chua vào xào nhừ. Thêm nước, nước mắm, đường (và bột ngọt nếu dùng), khuấy đều.",
+        "zh": "用锅里剩下的油把红葱头末炒香，放入番茄丁炒烂。加清水、鱼露、白糖（和味精），搅拌均匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho đậu vào, rưới sốt lên, đậy nắp om lửa vừa khoảng 10 phút.",
+        "zh": "放入酿豆腐，舀酱汁淋在上面，盖上锅盖中火焖约10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Tắt bếp, rắc hành lá và tiêu, ăn nóng với cơm.",
+        "zh": "关火，撒上葱花和胡椒粉，趁热配米饭。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Phần ruột đậu khoét ra trộn vào nhân giúp nhân mềm và không phí.",
+      "zh": "挖出来的豆腐拌进肉馅，肉馅更嫩，也不浪费。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nhồi nhân quá đầy, khi chiên nhân dễ bung ra.",
+      "zh": "馅塞得太满，煎的时候容易掉出来。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2 ngày, hâm lại trên bếp với chút nước.",
+    "zh": "密封冷藏可放2天，加少许水在灶上回热。"
+  },
+  "substitutions": [
+    {
+      "id": "fried_tofu",
+      "with": {
+        "vi": "Đậu phụ cứng, cắt miếng rồi chiên trước",
+        "zh": "老豆腐切块后先煎一下"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "sad": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Đậu hũ nhồi thịt",
+    "publisher": "Cookpad Vietnam (Lan Vy)",
+    "url": "https://cookpad.com/vn/cong-thuc/16340017",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "red",
+    "yellow"
+  ]
+}

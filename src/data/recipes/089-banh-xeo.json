@@ -1,0 +1,285 @@
+{
+  "id": "banh-xeo",
+  "name": {
+    "vi": "Bánh xèo tôm thịt",
+    "zh": "越南鲜虾猪肉煎饼"
+  },
+  "intlName": "Banh xeo (crispy Vietnamese crepes)",
+  "cuisine": "vn",
+  "dishType": "snack",
+  "description": {
+    "vi": "Bột gạo pha nước cốt dừa và nghệ đổ mỏng trong chảo cho giòn rụm, nhân tôm, thịt, hành tây và giá, cuốn rau sống chấm nước mắm chanh tỏi.",
+    "zh": "大米粉加椰浆和姜黄调成面糊，在锅里摊成薄薄一张煎到酥脆，夹上虾仁、猪肉、洋葱和豆芽，用生菜香草包着蘸青柠蒜蓉鱼露吃。"
+  },
+  "prepMin": 10,
+  "cookMin": 20,
+  "difficulty": "medium",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "rice_flour",
+      "amount": 120,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 3/4 chén",
+        "zh": "约3/4杯"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "turmeric",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "coconut_cream",
+      "amount": 60,
+      "unit": "ml",
+      "note": {
+        "vi": "nước cốt dừa đóng lon",
+        "zh": "罐装椰浆"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 300,
+      "unit": "ml",
+      "note": {
+        "vi": "240 ml cho bột, 60 ml cho nước chấm",
+        "zh": "240毫升调面糊，60毫升调蘸汁"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "củ nhỏ, thái mỏng",
+        "zh": "小个，切细丝"
+      }
+    },
+    {
+      "id": "pork_shoulder",
+      "amount": 115,
+      "unit": "g",
+      "note": {
+        "vi": "thái mỏng; thịt thăn hoặc ba chỉ cũng được",
+        "zh": "切薄片；用里脊或五花肉也行"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "củ nhỏ, thái mỏng",
+        "zh": "小个，切薄片"
+      }
+    },
+    {
+      "id": "shrimp",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "bóc vỏ, bỏ chỉ lưng",
+        "zh": "去壳去虾线"
+      }
+    },
+    {
+      "id": "bean_sprouts",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1,5 chén",
+        "zh": "约1.5杯"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 4,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa nhỏ cho thịt, 1 thìa canh cho nước chấm",
+        "zh": "1茶匙给猪肉调味，1汤匙调蘸汁"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    },
+    {
+      "id": "lime",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nước cốt",
+        "zh": "挤汁"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "băm thật nhỏ",
+        "zh": "切细末"
+      }
+    },
+    {
+      "id": "lettuce",
+      "unit": "to_taste"
+    },
+    {
+      "id": "mint_herbs",
+      "unit": "to_taste"
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đánh bột gạo, bột bắp, muối, bột nghệ với nước cốt dừa và 240 ml nước đến khi mịn, để sang một bên. Ngay trước khi đổ bánh mới trộn hành lá vào.",
+        "zh": "把大米粉、玉米淀粉、盐、姜黄粉和椰浆、240毫升清水搅成顺滑的面糊，放一边。葱花等到煎之前再拌进去。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha nước chấm: trộn nước cốt chanh, 60 ml nước, 1 thìa canh nước mắm và đường, nếm lại rồi cho tỏi băm vào.",
+        "zh": "调蘸汁：青柠汁、60毫升清水、1汤匙鱼露和白糖拌匀，尝一下调整，再放蒜末。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Làm nhân: chảo nóng có dầu, xào hành tây đến khi hết hăng nhưng còn hơi giòn, múc ra. Phi hành tím, trải thịt thành một lớp, nêm 1 thìa nhỏ nước mắm và tiêu, xào chín rồi múc ra. Áp chảo tôm chín hai mặt, nêm chút muối, múc ra; tôm to thì bổ đôi theo chiều dọc.",
+        "zh": "做馅：热锅放油，洋葱炒到没有生味但还略脆，盛出。下红葱头炒香，猪肉片铺成一层，加1茶匙鱼露和胡椒粉，炒熟盛出。再把虾两面煎熟，撒点盐盛出；虾大的话纵向切成两半。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lau sạch chảo, cho dầu, để lửa vừa đến vừa lớn. Khuấy đều bột rồi đổ khoảng 1/3 lượng bột vào chảo 30 cm, nghiêng chảo cho bột tráng mỏng; bột phải kêu xèo khi chạm chảo.",
+        "zh": "把锅擦干净，放油，开中火到中大火。面糊搅匀后，舀约三分之一倒进30厘米的锅里，转动锅让面糊铺成薄薄一层；面糊下锅时应该滋滋作响。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để bánh chín 2–3 phút đến khi đáy bắt đầu se. Rải khoảng nửa chén giá lên một nửa bánh, chờ 20–30 giây rồi xếp 1/3 phần hành tây, thịt và tôm lên cùng phía.",
+        "zh": "煎2到3分钟，等底部开始定型。在半边撒上约半杯豆芽，等20到30秒，再把三分之一的洋葱、猪肉和虾放在同一边。"
+      },
+      "timerSec": 150
+    },
+    {
+      "text": {
+        "vi": "Chiên thêm 2–3 phút cho giòn, thiếu dầu thì rưới thêm quanh mép, bánh vàng quá nhanh thì hạ lửa. Gấp nửa bánh trống lên phần nhân, cho ra đĩa. Lau chảo và làm tiếp với phần bột còn lại.",
+        "zh": "再煎2到3分钟到酥脆，油不够就沿锅边再淋一点，上色太快就调小火。把空着的半边折过来盖住馅料，盛到盘里。擦干净锅，用剩下的面糊照样再做两张。"
+      },
+      "timerSec": 150
+    },
+    {
+      "text": {
+        "vi": "Ăn ngay khi còn nóng, cuốn bánh với xà lách, rau thơm và chấm nước mắm.",
+        "zh": "趁热吃，用生菜和香草把煎饼包起来，蘸鱼露汁。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bột gạo hay lắng xuống đáy, nhớ khuấy đều trước mỗi lần đổ. Bột chuẩn chỉ hơi sệt hơn trứng đánh tan.",
+      "zh": "大米粉容易沉底，每次倒之前都要搅匀。面糊的稠度只比打散的蛋液稍稠一点就对了。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nóng ruột gập bánh sớm: mấy phút đầu bánh còn mềm, cần đủ thời gian mới giòn.",
+      "zh": "心急太早折起来：头几分钟饼还是软的，要给足时间才会脆。"
+    }
+  ],
+  "storage": {
+    "vi": "Bánh xèo ngon nhất khi ăn ngay, để lâu vỏ bánh sẽ mềm và mất độ giòn.",
+    "zh": "煎饼最好现做现吃，放久了饼皮会变软，不再酥脆。"
+  },
+  "substitutions": [
+    {
+      "id": "pork_shoulder",
+      "with": {
+        "vi": "Thịt thăn hoặc ba chỉ",
+        "zh": "猪里脊或五花肉"
+      }
+    },
+    {
+      "id": "lettuce",
+      "with": {
+        "vi": "Bánh tráng để cuốn thành gỏi cuốn",
+        "zh": "用越南米纸卷成春卷"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 3,
+    "treat": 2,
+    "try_new": 2,
+    "homesick": 2
+  },
+  "weather": [
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Vietnamese Crepe (Banh Xeo)",
+    "publisher": "Delightful Plate",
+    "url": "https://delightfulplate.com/crispy-vietnamese-crepe-banh-xeo/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "green"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "pi-dan-dou-fu",
+  "name": {
+    "vi": "Đậu phụ non trộn trứng bắc thảo",
+    "zh": "皮蛋豆腐"
+  },
+  "intlName": "Cold tofu with century egg",
+  "cuisine": "cn",
+  "dishType": "salad",
+  "description": {
+    "vi": "Đậu phụ non lạnh xếp cùng trứng bắc thảo, rưới sốt xì dầu, tương đậu cay, tỏi và hành; 5 phút, không cần bật bếp.",
+    "zh": "冰凉的嫩豆腐配上皮蛋，淋上生抽、豆瓣酱、蒜末和葱花调的料汁，5分钟搞定，完全不用开火。"
+  },
+  "prepMin": 5,
+  "cookMin": 0,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "doubanjiang",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ, chia hai phần",
+        "zh": "切末，分成两份"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "thái nhỏ, chia hai phần",
+        "zh": "切葱花，分成两份"
+      }
+    },
+    {
+      "id": "tofu",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "id": "century_egg",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1–2 quả, bóc vỏ, cắt múi cau",
+        "zh": "1到2个，剥壳切瓣"
+      }
+    },
+    {
+      "id": "cilantro",
+      "amount": 1,
+      "unit": "tbsp",
+      "optional": true,
+      "note": {
+        "vi": "thái nhỏ; hoặc lá húng quế",
+        "zh": "切碎；也可以用罗勒叶"
+      }
+    }
+  ],
+  "tools": [
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trong bát nhỏ, trộn xì dầu, tương đậu cay, dầu mè, đường cùng một nửa tỏi và một nửa hành.",
+        "zh": "小碗里放生抽、豆瓣酱、香油和白糖，再加一半蒜末和一半葱花，拌匀成料汁。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rạch lớp màng trên hộp đậu, dùng dao nhỏ lách quanh thành hộp rồi úp đậu ra đĩa. Cắt ngang thành lát dày khoảng 1,2 cm.",
+        "zh": "划开豆腐盒上的封膜，用小刀沿着盒边划一圈，把豆腐倒扣在盘子里，再横着切成1.2厘米左右厚的片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xếp trứng bắc thảo quanh đậu.",
+        "zh": "把皮蛋摆在豆腐周围。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rưới sốt lên đậu, rắc phần tỏi, hành còn lại và ngò nếu dùng; ra bàn trộn lên rồi ăn.",
+        "zh": "把料汁淋在豆腐上，撒上剩下的蒜末、葱花，喜欢的话再撒点香菜，上桌拌一拌就能吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng chỉ sạch hoặc chỉ nha khoa không sáp để cắt trứng bắc thảo cho gọn, không dính dao.",
+      "zh": "用干净的棉线或无蜡牙线切皮蛋，切面整齐，也不会粘刀。"
+    },
+    {
+      "vi": "Lần đầu ăn trứng bắc thảo thì thử 1 quả trước.",
+      "zh": "第一次吃皮蛋的话，先放一个试试。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Rưới sốt quá sớm, đậu ra nước làm sốt nhạt đi; nên rưới ngay trước khi ăn.",
+      "zh": "料汁淋得太早，豆腐出水会把味道冲淡，最好吃之前再淋。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay sau khi làm; đậu phụ chưa dùng hết giữ trong tủ lạnh.",
+    "zh": "做好后尽快吃完；没用完的豆腐放冰箱冷藏。"
+  },
+  "substitutions": [
+    {
+      "id": "tofu",
+      "with": {
+        "vi": "Đậu phụ cứng, ăn chắc bụng hơn",
+        "zh": "老豆腐，吃起来更顶饱"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 3,
+    "no_appetite": 2,
+    "tired": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "no_cook",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Spicy Cold Tofu: 5 Minute Recipe",
+    "publisher": "The Woks of Life (Sarah Leung)",
+    "url": "https://thewoksoflife.com/spicy-cold-tofu-liangban-dofu/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "black",
+    "brown"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "thit-kho-trung",
+  "name": {
+    "vi": "Thịt kho trứng",
+    "zh": "越南椰汁卤肉蛋"
+  },
+  "intlName": "Vietnamese braised pork and eggs",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Thịt ba chỉ và trứng kho với nước dừa, nước mắm và nước màu, món của ngày Tết và những bữa cơm nhà.",
+    "zh": "五花肉和鸡蛋用椰子水、鱼露和焦糖色慢慢卤煮，是越南春节和家常饭桌上的味道。"
+  },
+  "prepMin": 12,
+  "cookMin": 125,
+  "difficulty": "medium",
+  "servings": 5,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_belly",
+      "amount": 900,
+      "unit": "g",
+      "note": {
+        "vi": "nửa ba chỉ, nửa nạc vai",
+        "zh": "一半五花肉，一半梅花肉"
+      }
+    },
+    {
+      "id": "coconut_water",
+      "amount": 180,
+      "unit": "ml",
+      "note": {
+        "vi": "nước ngọt vị dừa; có thể thay bằng Coca hoặc 7-Up",
+        "zh": "椰子味汽水，也可以用可乐或雪碧代替"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "vừa ngập thịt",
+        "zh": "刚好没过肉"
+      }
+    },
+    {
+      "id": "caramel_sauce",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "chỉnh theo độ sẫm của nước màu",
+        "zh": "按焦糖色的深浅增减"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 8,
+      "unit": "piece",
+      "note": {
+        "vi": "luộc chín, bóc vỏ",
+        "zh": "煮熟去壳"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt 8 miếng to",
+        "zh": "切成8大块"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cắt thịt thành miếng vuông khoảng 4 cm. Chần thịt trong nồi nước sôi 1–2 phút, đổ ra rổ và rửa lại đến khi nước trong.",
+        "zh": "猪肉切成约4厘米的方块。放入开水中焯1到2分钟，捞出用清水冲洗到水变清。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Cho thịt trở lại nồi cùng nước dừa, nước mắm và muối, thêm nước lọc vừa ngập thịt.",
+        "zh": "把肉放回锅中，加入椰子水、鱼露和盐，再加清水刚好没过肉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi rồi hạ lửa thật nhỏ. Đậy nắp 40 phút đầu, sau đó mở nắp cho nước cạn bớt. Tổng thời gian kho 1,5–2 giờ, cứ 20 phút đảo một lần.",
+        "zh": "煮开后转最小火。前40分钟盖上锅盖，之后打开盖子让汤汁慢慢收浓。总共炖1.5到2小时，每20分钟翻动一次。"
+      },
+      "timerSec": 2400
+    },
+    {
+      "text": {
+        "vi": "Cho nước màu vào nồi thịt, khuấy đều để thịt lên màu nâu cánh gián.",
+        "zh": "把焦糖色酱倒入锅中拌匀，让肉上色成红褐色。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Luộc trứng: cho trứng vào nồi nước lạnh, đun sôi rồi tắt bếp, để yên 8 phút, ngâm nước nguội và bóc vỏ.",
+        "zh": "煮鸡蛋：鸡蛋冷水下锅，水开后关火，焖8分钟，再泡冷水后剥壳。"
+      },
+      "timerSec": 480
+    },
+    {
+      "text": {
+        "vi": "Khoảng 30–40 phút cuối, cho trứng và hành tây vào kho cùng. Kho đến khi nước còn khoảng một phần ba, nêm lại cho vừa (ăn với cơm sẽ thấy nhạt hơn).",
+        "zh": "在最后30到40分钟放入鸡蛋和洋葱一起炖。炖到汤汁剩下约三分之一，再调味（配米饭吃会觉得淡一些）。"
+      },
+      "timerSec": 2100
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Kho lửa liu riu thì thịt mềm mà không nát, nước kho trong hơn.",
+      "zh": "保持微微冒泡的小火，肉软而不烂，汤汁也更清亮。"
+    },
+    {
+      "vi": "Nước màu có bán sẵn ở cửa hàng đồ Việt; có thể tự thắng từ đường như món gà kho gừng.",
+      "zh": "焦糖色酱在越南食品店能买到，也可以像姜焖鸡那样用糖自己炒。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đun lửa to làm nước kho đục và thịt bị khô.",
+      "zh": "火太大，汤汁会变浑，肉也会发柴。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội, giữ tủ lạnh trong hộp kín 4–5 ngày; mỡ đông trên mặt có thể vớt bớt.",
+    "zh": "放凉后密封冷藏可保存4到5天，表面凝固的油脂可以撇掉一些。"
+  },
+  "substitutions": [
+    {
+      "id": "egg",
+      "with": {
+        "vi": "Trứng vịt luộc",
+        "zh": "熟鸭蛋"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "lonely": 2,
+    "treat": 2,
+    "sad": 1
+  },
+  "weather": [
+    "cold",
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "winter",
+    "spring"
+  ],
+  "traits": [
+    "leftovers",
+    "one_pot"
+  ],
+  "source": {
+    "title": "Thịt Kho – Vietnamese Braised Pork with Eggs",
+    "publisher": "Hungry Huy (Huy Vu)",
+    "url": "https://www.hungryhuy.com/how-to-make-thit-heo-kho-voi-trung-vietnamese-braised-pork-with-hard-boiled-eggs/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown",
+    "white"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "molten-lava-cake",
+  "name": {
+    "vi": "Bánh sô cô la núi lửa (lava cake)",
+    "zh": "熔岩巧克力蛋糕"
+  },
+  "intlName": "Molten chocolate lava cake",
+  "cuisine": "other",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Bánh ca cao nhỏ nướng trong khuôn cupcake, giữa là viên ganache ca cao đông đá, cắt ra thì sốt sô cô la chảy. Ganache làm trước một đêm.",
+    "zh": "用纸杯蛋糕模烤的小可可蛋糕，中间包一颗冻硬的可可甘纳许，切开巧克力酱就流出来。甘纳许要提前一晚做好冷冻。"
+  },
+  "prepMin": 30,
+  "cookMin": 18,
+  "restMin": 600,
+  "difficulty": "medium",
+  "servings": 12,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "butter",
+      "amount": 120,
+      "unit": "g",
+      "note": {
+        "vi": "45 g cho ganache, 75 g đun chảy để nguội cho cốt bánh",
+        "zh": "45克做甘纳许，75克融化放凉做蛋糕糊"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 60,
+      "unit": "g",
+      "note": {
+        "vi": "loại 30–40% béo",
+        "zh": "乳脂30%到40%"
+      }
+    },
+    {
+      "id": "cocoa_powder",
+      "amount": 85,
+      "unit": "g",
+      "note": {
+        "vi": "không đường; 25 g cho ganache, 60 g cho cốt bánh",
+        "zh": "无糖；25克做甘纳许，60克做蛋糕糊"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 195,
+      "unit": "g",
+      "note": {
+        "vi": "xay mịn; 35 g cho ganache, 160 g cho cốt bánh",
+        "zh": "细砂糖；35克做甘纳许，160克做蛋糕糊"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 7,
+      "unit": "ml",
+      "note": {
+        "vi": "2 ml cho ganache (tùy chọn), 5 ml cho cốt bánh",
+        "zh": "2毫升做甘纳许（可不加），5毫升做蛋糕糊"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "id": "baking_powder",
+      "amount": 8,
+      "unit": "g"
+    },
+    {
+      "id": "egg",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "để nhiệt độ phòng",
+        "zh": "室温"
+      }
+    },
+    {
+      "id": "yogurt",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "không đường, để nhiệt độ phòng",
+        "zh": "无糖，室温"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 150,
+      "unit": "ml",
+      "note": {
+        "vi": "không đường, để nhiệt độ phòng",
+        "zh": "无糖，室温"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "strainer",
+    "mold",
+    "oven"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm ganache: đun kem và 45 g bơ đến khi ấm và bơ tan, không để sôi. Rây 25 g ca cao và 35 g đường vào, khuấy mịn, thêm 2 ml vani nếu dùng, để nguội bớt.",
+        "zh": "做甘纳许：淡奶油和45克黄油一起加热到温热、黄油化开，不要煮开。筛入25克可可粉和35克白糖搅匀，喜欢可加2毫升香草精，稍微放凉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chia ganache thành 12 phần, mỗi phần 13–14 g, vo viên trên giấy nến (hoặc dùng khay đá, thìa). Cấp đông 10–12 tiếng cho cứng hẳn.",
+        "zh": "甘纳许分成12份，每份13到14克，在油纸上团成小球（也可以用冰格或勺子）。冷冻10到12小时，冻到完全变硬。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hôm sau, quét bơ và rắc bột vào 12 khuôn cupcake, gõ bỏ bột thừa. Làm nóng lò 190°C hai lửa trên dưới 10–15 phút.",
+        "zh": "第二天，12个纸杯蛋糕模刷黄油、撒一层面粉，再把多余的面粉磕掉。烤箱上下火190°C预热10到15分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Rây bột mì, 60 g ca cao, 160 g đường và bột nở vào một bát. Bát khác trộn bơ đã đun chảy để nguội, trứng, sữa chua, sữa và 5 ml vani.",
+        "zh": "面粉、60克可可粉、160克白糖和泡打粉一起筛进一个碗。另一个碗里把放凉的融化黄油、鸡蛋、酸奶、牛奶和5毫升香草精拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ phần ướt vào phần khô, trộn nhanh 15–25 giây, vừa quyện là dừng, còn hơi lợn cợn cũng được.",
+        "zh": "湿料倒进干料，快速翻拌15到25秒，刚混合就停，有点小疙瘩也没关系。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Múc bột vào khuôn khoảng 1/4–1/3, đặt một viên ganache đông đá vào giữa, phủ thêm bột cho kín viên ganache, không quá 4/5 khuôn.",
+        "zh": "面糊先装到模具的四分之一到三分之一，中间放一颗冻硬的甘纳许，再盖上面糊把它完全包住，最多装到五分之四满。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng ngay ở 190°C trong 10 phút, đến khi mép bánh khô, hơi chắc mà giữa vẫn mềm, ấn nhẹ thấy đàn hồi. Úp khuôn ra khay rộng, ăn khi còn ấm.",
+        "zh": "马上放进190°C烤箱烤10分钟，烤到边缘干、稍微定型，中间还软，轻按会回弹。把模具倒扣在大盘上脱模，趁热吃。"
+      },
+      "timerSec": 600
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Ăn một mình: nướng cả mẻ rồi giữ phần còn lại, khi ăn quay lò vi sóng 15–30 giây cho ấm và sốt chảy lại.",
+      "zh": "一个人吃：整批烤好留着，想吃时用微波炉加热15到30秒，里面的巧克力酱又会流出来。"
+    },
+    {
+      "vi": "Nướng thiếu một chút còn hơn quá lửa. Mặt nứt nhiều và nở nhanh thì giảm nhiệt; ruột khô thì rút ngắn thời gian.",
+      "zh": "宁可稍微欠一点也别烤过头。表面裂得厉害、涨得太快就调低温度；里面太干就缩短时间。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nướng quá lâu: bánh khô, ganache thấm vào ruột nên cắt ra không chảy.",
+      "zh": "烤太久，蛋糕发干，甘纳许被吸进去，切开就流不出来了。"
+    },
+    {
+      "vi": "Chỉ để ganache ngăn mát: viên vẫn mềm, phải cấp đông mới định hình được.",
+      "zh": "甘纳许只放冷藏，还是软的，必须冷冻才能成形。"
+    }
+  ],
+  "storage": {
+    "vi": "Bánh nướng xong để hộp kín dưới 20°C đến hôm sau hoặc tủ lạnh 1–2 ngày; viên ganache đông đá giữ được khoảng một tuần.",
+    "zh": "烤好的蛋糕密封，20°C以下可放到第二天，或冷藏1到2天；冻好的甘纳许球可冷冻保存约一周。"
+  },
+  "substitutions": [
+    {
+      "id": "vanilla",
+      "with": {
+        "vi": "10 ml rum, brandy hoặc Baileys (cho ganache)",
+        "zh": "10毫升朗姆酒、白兰地或百利甜酒（用于甘纳许）"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "sad": 3,
+    "lonely": 2,
+    "happy": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "leftovers"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "source": {
+    "title": "Molten Lava Cake (công thức mới)",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/molten-lava-cake-cong-thuc-moi/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

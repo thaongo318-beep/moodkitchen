@@ -1,0 +1,154 @@
+{
+  "id": "canh-bap-cai-thit-bam",
+  "name": {
+    "vi": "Canh bắp cải thịt băm",
+    "zh": "卷心菜肉末汤"
+  },
+  "intlName": "Cabbage soup with ground pork",
+  "cuisine": "vn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Bắp cải thái sợi nấu với thịt vai xay, nước canh ngọt tự nhiên từ rau, nấu một nồi là xong.",
+    "zh": "卷心菜切丝，和猪前腿肉末一起煮，汤里带着蔬菜本身的清甜，一锅搞定。"
+  },
+  "prepMin": 10,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "ground_pork",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "thịt vai xay",
+        "zh": "猪前腿肉末"
+      }
+    },
+    {
+      "id": "cabbage",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "nửa cái bắp cải nhỏ, thái sợi mỏng",
+        "zh": "半个小卷心菜，切细丝"
+      }
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste"
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste"
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "unit": "to_taste"
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ cho một nồi canh",
+        "zh": "够煮一锅汤的量"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái bắp cải thành sợi mỏng, rửa sạch và để ráo. Thái nhỏ hành lá và ngò.",
+        "zh": "卷心菜切成细丝，洗净沥干。小葱和香菜切碎。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho thịt xay vào nồi nước rồi đun sôi.",
+        "zh": "把肉末放进装好水的锅里，烧开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nước sôi thì cho bắp cải vào, nêm muối và hạt nêm. Khi bắp cải mềm, thêm hành ngò, rắc tiêu và tắt bếp.",
+        "zh": "水开后放入卷心菜丝，加盐和鸡精调味。卷心菜煮软后撒上葱花、香菜和胡椒粉，关火。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cho thịt vào nước lạnh rồi dùng đũa khuấy cho tơi để thịt không vón cục.",
+      "zh": "肉末下冷水后用筷子搅散，煮出来才不会结块。"
+    },
+    {
+      "vi": "Thịt mới sôi sẽ nổi bọt, vớt bớt bọt cho nước canh trong hơn.",
+      "zh": "烧开时会浮起浮沫，撇掉一些，汤会更清。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Thái bắp cải quá dày khiến rau lâu mềm mà thịt lại bị nấu quá lâu.",
+      "zh": "卷心菜切得太粗，要煮很久才软，肉也就煮老了。"
+    }
+  ],
+  "storage": {
+    "vi": "Để tủ lạnh trong nồi có nắp, dùng trong 1 ngày và đun sôi lại trước khi ăn.",
+    "zh": "连锅盖好冷藏，一天内吃完，吃前重新煮开。"
+  },
+  "substitutions": [
+    {
+      "id": "cabbage",
+      "with": {
+        "vi": "Cải thảo",
+        "zh": "大白菜"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "homesick": 2,
+    "no_appetite": 2,
+    "sad": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "Canh bắp cải nấu thịt vai heo xay",
+    "publisher": "Cookpad Vietnam (Annie Vo)",
+    "url": "https://cookpad.com/vn/cong-thuc/24810142",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "white"
+  ]
+}

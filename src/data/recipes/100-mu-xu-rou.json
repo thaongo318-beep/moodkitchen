@@ -1,0 +1,234 @@
+{
+  "id": "mu-xu-rou",
+  "name": {
+    "vi": "Thịt heo xào trứng và mộc nhĩ",
+    "zh": "木须肉"
+  },
+  "intlName": "Moo shu pork",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Món nhà quen thuộc ở miền Bắc Trung Quốc: trứng bác, thịt thăn thái mỏng, mộc nhĩ, kim châm và dưa leo xào nhanh, nêm nhẹ bằng xì dầu. Chưa tới hai mươi phút.",
+    "zh": "一道北方家常菜：炒得蓬松的鸡蛋、薄薄的里脊肉片、木耳、黄花菜和黄瓜片一起快炒，只用生抽和盐调味，清淡鲜香，二十分钟不到就能上桌。"
+  },
+  "prepMin": 8,
+  "cookMin": 8,
+  "restMin": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "pork_lean",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "thăn heo, thái mỏng ngược thớ",
+        "zh": "猪里脊，逆着纹路切薄片"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "oil",
+      "amount": 2.5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "chia ba lần: 1, 1 và 1/2 thìa canh",
+        "zh": "分三次用：1汤匙、1汤匙、1/2汤匙"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "3 quả vừa hoặc 2 quả to, đánh tan",
+        "zh": "3个中等大小或2个大的，打散"
+      }
+    },
+    {
+      "id": "wood_ear",
+      "amount": 5,
+      "unit": "g",
+      "note": {
+        "vi": "ngâm nở được khoảng 50 g, xé miếng nhỏ",
+        "zh": "泡发后约50克，撕成小朵"
+      }
+    },
+    {
+      "id": "dried_lily_flower",
+      "amount": 20,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "ngâm mềm, cắt đôi",
+        "zh": "泡软后从中间切断"
+      }
+    },
+    {
+      "id": "cucumber",
+      "amount": 80,
+      "unit": "g",
+      "note": {
+        "vi": "thái lát",
+        "zh": "切片"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "white_pepper",
+      "unit": "pinch"
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm mộc nhĩ trong nhiều nước ấm khoảng 10 phút, kim châm ngâm nước ấm khoảng 30 phút đến khi mềm và nhạt màu.",
+        "zh": "木耳用足量温水泡10分钟左右；黄花菜用温水泡30分钟左右，泡到变软、颜色变浅。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Thái thịt mỏng ngược thớ, trộn với rượu đến khi thịt thấm hết.",
+        "zh": "里脊肉逆纹切成薄片，加料酒抓匀，让肉片把料酒吃进去。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun 1 thìa canh dầu ở lửa lớn đến khi bốc khói, đổ trứng vào. Khi mép trứng chín, đẩy sang một bên cho phần trứng sống chảy vào giữa, rồi dùng xẻng cắt thành miếng vừa ăn và trút ra đĩa.",
+        "zh": "大火烧热炒锅，倒入1汤匙油烧到冒烟，倒入蛋液。边缘凝固后往一边推，让没熟的蛋液流到中间，再用锅铲划成小块，盛出备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho thêm 1 thìa canh dầu, xào thịt đến khi vừa chuyển màu trắng thì trút ra đĩa trứng, đừng xào lâu.",
+        "zh": "再放1汤匙油，下肉片滑炒，一变白就盛到鸡蛋盘里，别炒老了。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho nốt 1/2 thìa canh dầu, phi hành và gừng khoảng 20 giây, thêm mộc nhĩ và kim châm xào 30 giây, rồi cho dưa leo vào.",
+        "zh": "放入剩下的1/2汤匙油，下葱花和姜末炒20秒左右，加入木耳和黄花菜翻炒30秒，再放黄瓜片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi dưa leo bắt đầu mềm, trút trứng và thịt trở lại, nêm xì dầu, muối và tiêu trắng, đảo thêm 10 giây rồi bày ra ăn ngay.",
+        "zh": "黄瓜片稍微变软后，倒回鸡蛋和肉片，加生抽、盐和白胡椒粉，再翻炒10秒就出锅，趁热吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Để thịt trong ngăn đá 1–2 tiếng cho hơi cứng sẽ dễ thái mỏng.",
+      "zh": "里脊肉冷冻1到2小时，半冻状态下更容易切薄。"
+    },
+    {
+      "vi": "Ăn với cơm, chan lên mì hoặc cuộn trong bánh bột mì mỏng (xuân bính) đều hợp.",
+      "zh": "配米饭、浇在面条上，或者卷春饼吃都很合适。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào thịt quá lâu ở lần đầu làm thịt dai; vừa đổi màu là vớt ra.",
+      "zh": "肉片第一次下锅炒太久会变柴，一变色就要盛出来。"
+    },
+    {
+      "vi": "Không được ăn mộc nhĩ sống; ngâm xong phải xào chín.",
+      "zh": "木耳不能生吃，泡发后一定要炒熟。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; phần thừa cho hộp kín để tủ lạnh, ăn trong 1 ngày.",
+    "zh": "现炒现吃最好，剩下的密封冷藏，第二天吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "dried_lily_flower",
+      "with": {
+        "vi": "Măng thái lát, hoặc bỏ qua",
+        "zh": "笋片，或者干脆不放"
+      }
+    },
+    {
+      "id": "cucumber",
+      "with": {
+        "vi": "Cải bó xôi, cà rốt, cải thìa hoặc rau diếp thân",
+        "zh": "菠菜、胡萝卜、小油菜或莴笋"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "homesick": 2,
+    "lonely": 2,
+    "no_motivation": 1
+  },
+  "weather": [
+    "cool",
+    "humid",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "beginner"
+  ],
+  "source": {
+    "title": "Moo Shu Pork, the Original Recipe (木樨肉)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/moo-shu-pork/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "green",
+    "black"
+  ]
+}

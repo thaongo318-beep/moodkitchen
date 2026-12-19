@@ -1,0 +1,296 @@
+{
+  "id": "suan-la-tang",
+  "name": {
+    "vi": "Súp chua cay kiểu Trung Hoa",
+    "zh": "酸辣汤"
+  },
+  "intlName": "Hot and sour soup",
+  "cuisine": "cn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Súp sánh nhẹ với nấm hương, mộc nhĩ, kim châm, đậu phụ, thịt thái sợi và trứng; vị chua của giấm đen, cay của tiêu trắng. Nóng hổi cho ngày lạnh.",
+    "zh": "汤汁微稠，里面有香菇、木耳、黄花菜、豆腐、肉丝和蛋花，香醋的酸配上白胡椒的辣，天冷时喝一碗从里暖到外。"
+  },
+  "prepMin": 15,
+  "cookMin": 15,
+  "restMin": 30,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "dried_shiitake",
+      "amount": 4,
+      "unit": "piece"
+    },
+    {
+      "id": "wood_ear",
+      "amount": 4,
+      "unit": "tbsp",
+      "note": {
+        "vi": "khoảng 1/4 cốc mộc nhĩ khô",
+        "zh": "干木耳约1/4杯"
+      }
+    },
+    {
+      "id": "dried_lily_flower",
+      "unit": "piece",
+      "note": {
+        "vi": "một nắm",
+        "zh": "一小把"
+      }
+    },
+    {
+      "id": "pork_lean",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "thăn heo, thái sợi mỏng",
+        "zh": "猪里脊，切细丝"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 0.5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "amount": 1.25,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1/4 thìa cà phê ướp thịt, 1 thìa cà phê nêm súp",
+        "zh": "1/4茶匙腌肉，1茶匙给汤调味"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 3.5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "1/2 thìa canh ướp thịt, 3 thìa canh pha với 60 ml nước",
+        "zh": "1/2汤匙腌肉，3汤匙加60毫升水调成水淀粉"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 2,
+      "unit": "tsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ, để riêng phần trắng và phần xanh",
+        "zh": "切葱花，葱白葱绿分开放"
+      }
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "giấm đen Trấn Giang",
+        "zh": "镇江香醋"
+      }
+    },
+    {
+      "id": "white_pepper",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "dùng 1/2 thìa cà phê nếu muốn ít cay",
+        "zh": "怕辣就用1/2茶匙"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "amount": 960,
+      "unit": "ml"
+    },
+    {
+      "id": "water",
+      "amount": 540,
+      "unit": "ml",
+      "note": {
+        "vi": "480 ml nước ngâm kim châm, 60 ml để pha bột bắp; nước ngâm nấm tính riêng",
+        "zh": "480毫升泡黄花菜的水，60毫升调水淀粉；泡发用的水另算"
+      }
+    },
+    {
+      "id": "firm_tofu",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "nửa bìa, cắt hạt lựu",
+        "zh": "半块，切小丁"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "đánh tan",
+        "zh": "打散"
+      }
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "hoặc dầu ớt",
+        "zh": "也可以换成红油"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa qua nấm hương, mộc nhĩ và kim châm. Ngâm mỗi loại trong 480 ml nước ấm ở ba bát riêng 30 phút đến 1 tiếng cho mềm. Giữ lại 480 ml nước ngâm kim châm.",
+        "zh": "香菇、木耳和黄花菜用清水冲一下，分别放进三个碗里，各加480毫升温水泡30分钟到1小时，泡软为止。泡黄花菜的水留480毫升备用。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Bỏ chân nấm hương, thái sợi. Cắt bỏ đầu cứng của kim châm rồi chẻ đôi. Bỏ gốc mộc nhĩ, cắt miếng vừa ăn.",
+        "zh": "香菇去蒂切丝；黄花菜掐掉硬头，再撕成两半；木耳去掉硬根，切成小块。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn thịt với rượu, 1/4 thìa cà phê muối và 1/2 thìa canh bột bắp, để 10–15 phút. Trong lúc đó khuấy giấm với tiêu trắng trong bát nhỏ cho tan đều.",
+        "zh": "肉丝加料酒、1/4茶匙盐和1/2汤匙淀粉抓匀，腌10到15分钟。同时把香醋和白胡椒粉放进小碗里搅匀。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Cho nước dùng gà, nước ngâm kim châm, gừng và phần hành trắng vào nồi, đun lửa vừa lớn. Thả mộc nhĩ, nấm hương, kim châm và đậu phụ vào. Khi súp lăn tăn thì nêm xì dầu, hạ lửa vừa nhỏ.",
+        "zh": "锅里倒入鸡汤和泡黄花菜的水，加姜末和葱白，中大火加热，放入木耳、香菇、黄花菜和豆腐丁。汤微微沸腾后加生抽，转中小火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha 3 thìa canh bột bắp với 60 ml nước. Vừa khuấy súp vừa rót từ từ nước bột vào đến khi súp sánh lại.",
+        "zh": "3汤匙淀粉加60毫升水调匀，一边搅动汤一边慢慢淋入水淀粉，勾成薄芡。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thả thịt vào, khuấy vài lượt cho các sợi thịt không dính vào nhau.",
+        "zh": "下入腌好的肉丝，用筷子搅几下，把肉丝拨散。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vừa khuấy súp bằng đũa vừa rót trứng thật chậm cho thành dải. Để yên 20 giây cho trứng đông rồi khuấy nhẹ tách dải.",
+        "zh": "一边用筷子搅汤，一边慢慢淋入蛋液，让它形成蛋花。静置20秒等蛋花定型，再轻轻搅散。"
+      },
+      "timerSec": 20
+    },
+    {
+      "text": {
+        "vi": "Tắt bếp, cho bát giấm tiêu vào, nêm muối vừa ăn. Rắc hành lá, rưới dầu mè, khuấy một lượt rồi múc ra ăn nóng.",
+        "zh": "关火，倒入调好的醋和胡椒粉，加盐调味。撒上葱绿，淋上香油，再搅一下就可以盛出，趁热喝。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cho giấm và tiêu sau cùng khi đã tắt bếp; nấu lâu giấm mất vị chua và tiêu trắng bị đắng.",
+      "zh": "醋和白胡椒粉要关火后再放，煮久了醋就不酸了，白胡椒也会发苦。"
+    },
+    {
+      "vi": "Có thời gian thì ngâm đồ khô bằng nước lạnh 1–2 tiếng, giữ được nhiều mùi thơm hơn; tránh dùng nước quá nóng.",
+      "zh": "时间充裕的话用冷水泡1到2小时，干货的香味保留得更多；不要用开水或太烫的水泡。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ cả bát bột bắp một lần sẽ bị vón cục; rót từ từ và khuấy đều tay.",
+      "zh": "水淀粉一下子全倒进去会结块，要慢慢淋，同时不停搅动。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội, cho hộp kín giữ tủ lạnh 2 ngày, hâm lại nhỏ lửa và nêm thêm giấm nếu cần.",
+    "zh": "放凉后密封冷藏2天，小火回热，觉得不够酸可以再补点醋。"
+  },
+  "substitutions": [
+    {
+      "id": "pork_lean",
+      "with": {
+        "vi": "Ức gà thái sợi",
+        "zh": "鸡胸肉丝"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "with": {
+        "vi": "960 ml nước với 1 thìa cà phê hạt nêm gà, giảm bớt muối",
+        "zh": "960毫升清水加1茶匙鸡精，少放点盐"
+      }
+    },
+    {
+      "id": "dried_shiitake",
+      "with": {
+        "vi": "225 g nấm tươi, thay nước ngâm bằng thêm 480 ml nước dùng gà",
+        "zh": "225克鲜蘑菇，泡发水换成多加480毫升鸡汤"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "no_appetite": 3,
+    "sad": 2,
+    "irritated": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter",
+    "spring"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Authentic Hot and Sour Soup (酸辣汤)",
+    "publisher": "Omnivore's Cookbook (Maggie Zhu)",
+    "url": "https://omnivorescookbook.com/authentic-hot-and-sour-soup/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "yellow",
+    "black"
+  ]
+}

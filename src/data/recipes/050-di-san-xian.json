@@ -1,0 +1,241 @@
+{
+  "id": "di-san-xian",
+  "name": {
+    "vi": "Cà tím, khoai tây, ớt chuông xào kiểu Đông Bắc",
+    "zh": "地三鲜"
+  },
+  "intlName": "Di san xian",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Món chay vùng Đông Bắc Trung Quốc: cà tím, khoai tây và ớt chuông chiên sơ cho vàng mặt rồi đảo với sốt tỏi xì dầu bóng sánh.",
+    "zh": "东北家常菜：茄子、土豆、甜椒先煎到表面微焦，再裹上一层蒜香酱汁，油亮下饭。"
+  },
+  "prepMin": 2,
+  "cookMin": 15,
+  "restMin": 5,
+  "difficulty": "medium",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "eggplant",
+      "amount": 170,
+      "unit": "g",
+      "note": {
+        "vi": "1 quả cà tím dài; cắt xéo kiểu xoay thành miếng to vừa ăn",
+        "zh": "1根长茄子，滚刀切成稍大的块"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "pinch",
+      "note": {
+        "vi": "khoảng 1/8 thìa cà phê, để ướp cà tím",
+        "zh": "约1/8茶匙，腌茄子用"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "1 thìa canh áo cà tím, 1 thìa canh cho bát sốt",
+        "zh": "1汤匙裹茄子，1汤匙调碗汁"
+      }
+    },
+    {
+      "id": "potato",
+      "amount": 250,
+      "unit": "g",
+      "note": {
+        "vi": "1 củ vừa, gọt vỏ, cắt cỡ giống cà tím",
+        "zh": "中等大小1个，去皮，切成和茄子差不多大的块"
+      }
+    },
+    {
+      "id": "bell_pepper",
+      "amount": 170,
+      "unit": "g",
+      "note": {
+        "vi": "1 quả, màu nào cũng được; cắt miếng",
+        "zh": "1个，颜色不限，切块"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 0.5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "white_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "oil",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cà tím cắt xéo kiểu xoay thành miếng to vừa ăn, rắc muối, để 5 phút rồi áo đều 1 thìa canh bột bắp. Khoai tây gọt vỏ, cắt cùng cỡ với cà tím; ớt chuông cắt miếng.",
+        "zh": "茄子滚刀切成稍大的块，撒盐腌5分钟，再均匀裹上1汤匙淀粉。土豆去皮，切成和茄子差不多大小的块，甜椒切块。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Pha bát sốt: xì dầu, xì dầu đen, rượu, 1 thìa canh bột bắp, tiêu trắng, đường và 5 thìa canh nước, khuấy đều.",
+        "zh": "调碗汁：生抽、老抽、料酒、1汤匙淀粉、白胡椒粉、白糖和5汤匙清水搅匀备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu trong chảo, chiên khoai tây ở lửa vừa, lật vài lần cho các mặt vàng nhẹ. Vớt ra giấy thấm dầu.",
+        "zh": "锅里倒油烧热，中火煎土豆块，多翻几次，煎到每一面都微微金黄，捞出放在厨房纸上吸油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chiên ớt chuông đến khi vỏ hơi phồng rộp, vớt ra để ráo.",
+        "zh": "接着下甜椒，煎到表皮起皱起泡，捞出沥油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Tăng lửa lớn, chiên cà tím đến khi hơi vàng và giòn mặt, vớt ra.",
+        "zh": "转大火下茄子，煎到表面微黄酥脆，盛出。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ bớt dầu, chỉ chừa một lớp mỏng dưới chảo. Để lửa nhỏ, phi tỏi và hành lá đến thơm.",
+        "zh": "把锅里大部分油倒出来，只留薄薄一层，小火放入蒜末和葱花炒香。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khuấy lại bát sốt, đổ vào chảo và đảo ngay vì sốt sánh lại rất nhanh. Cho hết rau củ đã chiên vào, đảo cho sốt bám đều rồi ăn nóng với cơm.",
+        "zh": "碗汁再搅一下倒进锅里，马上推匀，因为芡汁很快就会变稠。倒入煎好的蔬菜，翻拌到每块都裹上亮亮的酱汁，配米饭趁热吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Chiên áp chảo với ít dầu thay vì chiên ngập vẫn cho kết quả tốt mà tốn ít dầu hơn nhiều.",
+      "zh": "用少量油半煎半炸就够了，比过油省油得多，效果也很好。"
+    },
+    {
+      "vi": "Nên chọn khoai tây bở nhiều bột; cắt ba loại rau củ cùng cỡ để chín đều.",
+      "zh": "土豆选口感偏面的品种；三样菜切成差不多大小，才能熟得均匀。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ sốt khi lửa còn to dễ bị vón cục; để lửa nhỏ và đảo liên tục, sánh quá nhanh thì nhấc chảo khỏi bếp.",
+      "zh": "倒碗汁时火太大容易结块，要用小火并不停推动；变稠太快就把锅端离火。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi vừa xào xong; để lâu cà tím sẽ mềm và mất độ giòn mặt.",
+    "zh": "刚出锅最好吃，放久了茄子会变软，表皮也不脆了。"
+  },
+  "substitutions": [
+    {
+      "id": "dark_soy_sauce",
+      "with": {
+        "vi": "Bỏ qua, chỉ dùng xì dầu thường",
+        "zh": "没有的话只用生抽也可以"
+      }
+    },
+    {
+      "id": "eggplant",
+      "with": {
+        "vi": "Cà tím quả dài loại thường, chọn quả non, ít hạt",
+        "zh": "普通长茄子，挑嫩一点、籽少的"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 2,
+    "try_new": 2,
+    "happy": 1,
+    "treat": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Di San Xian (Stir Fried Eggplant, Potato and Pepper, 地三鲜)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/di-san-xian/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "purple",
+    "yellow"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "tomato-egg-soup",
+  "name": {
+    "vi": "Canh trứng cà chua kiểu Trung Hoa",
+    "zh": "西红柿鸡蛋汤"
+  },
+  "intlName": "Tomato egg drop soup",
+  "cuisine": "cn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Canh cà chua chua nhẹ với những dải trứng mỏng như mây, nấu khoảng 15 phút.",
+    "zh": "西红柿汤底微酸，蛋花又薄又嫩，十几分钟就能做好。"
+  },
+  "prepMin": 7,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomato",
+      "amount": 280,
+      "unit": "g",
+      "note": {
+        "vi": "cắt miếng nhỏ",
+        "zh": "切小块"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "amount": 240,
+      "unit": "ml"
+    },
+    {
+      "id": "water",
+      "amount": 480,
+      "unit": "ml"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "white_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "egg",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "đánh tan",
+        "zh": "打散"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 1.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "pha với 2 thìa canh nước",
+        "zh": "用2汤匙清水调开"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    },
+    {
+      "id": "cilantro",
+      "amount": 2,
+      "unit": "tbsp",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun dầu trong nồi ở lửa vừa, cho cà chua vào xào vài phút đến khi mềm và ra nước.",
+        "zh": "锅中放油中火加热，下西红柿翻炒几分钟，炒到变软出汁。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Đổ nước dùng và nước vào, đun sôi rồi để lăn tăn vài phút. Nêm xì dầu, dầu mè, tiêu trắng và muối.",
+        "zh": "加入鸡汤和清水，煮开后小火煮几分钟。加生抽、香油、白胡椒粉和盐调味。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Khuấy lại bát bột bắp rồi đổ vào nồi, khuấy đều đến khi canh hơi sánh.",
+        "zh": "把水淀粉再搅一下倒进锅里，边倒边搅，让汤稍微变稠。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vừa khuấy canh theo một chiều vừa rót trứng thành dòng thật mảnh. Tắt bếp ngay khi trứng đông thành dải.",
+        "zh": "一边顺着一个方向搅动汤，一边把蛋液细细地倒进去。蛋花一凝固就关火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rắc hành lá và ngò, múc ra ăn nóng.",
+        "zh": "撒上葱花和香菜，趁热盛出。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Canh có độ sánh nhẹ thì trứng mới nổi thành dải mỏng đẹp.",
+      "zh": "汤稍微勾芡后，蛋花才会漂成薄薄的一片片。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ trứng một lần quá nhanh sẽ thành cục to thay vì dải mỏng.",
+      "zh": "蛋液一下子倒太快，会结成大块，而不是细蛋花。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; để lâu trứng sẽ dai.",
+    "zh": "现做现喝最好，放久了蛋花会变老。"
+  },
+  "substitutions": [
+    {
+      "id": "chicken_stock",
+      "with": {
+        "vi": "Nước lọc và chút hạt nêm",
+        "zh": "清水加少许鸡精"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "no_appetite": 2,
+    "homesick": 1,
+    "lonely": 2,
+    "no_motivation": 2
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "Tomato Egg Drop Soup",
+    "publisher": "The Woks of Life (Judy Leung)",
+    "url": "https://thewoksoflife.com/tomato-egg-drop-soup/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "red",
+    "yellow"
+  ]
+}

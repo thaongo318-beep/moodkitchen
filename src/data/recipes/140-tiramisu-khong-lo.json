@@ -1,0 +1,242 @@
+{
+  "id": "tiramisu-khong-lo",
+  "name": {
+    "vi": "Tiramisu không cần lò",
+    "zh": "免烤提拉米苏"
+  },
+  "intlName": "Tiramisu",
+  "cuisine": "it",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Bánh quy Savoiardi nhúng nhanh cà phê rum, xen lớp kem phô mai trộn sốt trứng nấu chín, phủ kem tươi và bột ca cao. Không cần lò, không cần máy đánh trứng.",
+    "zh": "手指饼干快速蘸一下朗姆咖啡液，和奶油奶酪蛋黄酱交替铺层，顶上抹淡奶油、筛可可粉。蛋黄酱是煮熟的，不用烤箱，也不用电动打蛋器。"
+  },
+  "prepMin": 30,
+  "cookMin": 10,
+  "restMin": 480,
+  "difficulty": "medium",
+  "servings": 6,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "chỉ lấy lòng đỏ, trứng to",
+        "zh": "只用蛋黄，选大个的"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 50,
+      "unit": "g",
+      "scale": "taste",
+      "note": {
+        "vi": "trang gốc ghi 50 g; các bước dùng 30 g cho lòng đỏ và 3–5 g cho cà phê",
+        "zh": "原文写50克；步骤里蛋黄用30克，咖啡液用3到5克"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 200,
+      "unit": "ml",
+      "note": {
+        "vi": "loại 30–40% béo; 60 ml nấu sốt, 140 ml đánh bông phủ mặt",
+        "zh": "乳脂30%到40%；60毫升煮蛋黄酱，140毫升打发抹面"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 30,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa tươi không đường",
+        "zh": "无糖牛奶"
+      }
+    },
+    {
+      "id": "milk_powder",
+      "amount": 10,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "id": "instant_coffee",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "water",
+      "amount": 80,
+      "unit": "ml",
+      "note": {
+        "vi": "nước sôi để pha cà phê",
+        "zh": "冲咖啡用的开水"
+      }
+    },
+    {
+      "id": "rum",
+      "amount": 20,
+      "unit": "ml",
+      "scale": "taste",
+      "note": {
+        "vi": "10 ml cho vào cà phê, 5–10 ml cho vào kem (tùy thích)",
+        "zh": "10毫升加进咖啡液，另5到10毫升可加进奶酪糊"
+      }
+    },
+    {
+      "id": "cream_cheese",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "vanilla",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "loại lỏng, tự nhiên; trang gốc không ghi lượng",
+        "zh": "用天然液体香草精；原文没写用量"
+      }
+    },
+    {
+      "id": "ladyfingers",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "đủ lót 2 lớp hộp 600–650 ml",
+        "zh": "够在600到650毫升的容器里铺两层"
+      }
+    },
+    {
+      "id": "cocoa_powder",
+      "unit": "to_taste",
+      "note": {
+        "vi": "rắc mặt khi ăn",
+        "zh": "吃前筛在表面"
+      }
+    }
+  ],
+  "tools": [
+    "bowl",
+    "pot",
+    "strainer",
+    "mold"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đánh 2 lòng đỏ với 30 g đường đến khi hỗn hợp bông mịn và ngả màu vàng nhạt.",
+        "zh": "2个蛋黄加30克白糖搅打，打到蓬松细腻、颜色变成浅黄。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khuấy vào 60 ml kem tươi và 30 ml sữa, rồi thêm sữa bột và trộn đều.",
+        "zh": "倒入60毫升淡奶油和30毫升牛奶拌匀，再加入奶粉搅匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lọc hỗn hợp vào nồi, nấu lửa vừa và khuấy liên tục đến khi sánh lại: sốt bám mặt sau thìa, quẹt ngón tay qua thấy rãnh rõ là được. Nhấc ra, để nguội hẳn.",
+        "zh": "过筛倒进小锅，中火加热并不停搅拌，煮到变稠：能挂在勺背上，用手指一划留下清楚的痕迹就好。离火，放到完全凉透。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha 2 gói cà phê với 80 ml nước sôi, thêm 3–5 g đường cho bớt đắng và 10 ml rum, khuấy đều, giữ ấm.",
+        "zh": "2包速溶咖啡用80毫升开水冲开，加3到5克白糖减少苦味，再加10毫升朗姆酒拌匀，保持温热。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh cream cheese đến khi mềm mịn. Cho sốt trứng đã nguội vào từng thìa một, trộn đều rồi mới thêm thìa tiếp. Thích thì thêm 5–10 ml rum và vài giọt vani.",
+        "zh": "奶油奶酪搅打到顺滑。把凉透的蛋黄酱一勺一勺加进去，每加一勺都拌匀再加下一勺。喜欢的话再加5到10毫升朗姆酒和几滴香草精。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nhúng từng chiếc bánh quy thật nhanh vào cà phê, mỗi mặt chừng một giây, xếp một lớp kín đáy hộp 600–650 ml. Phết một nửa phần kem phô mai lên, rồi lặp lại một lớp bánh và phần kem còn lại. Cho vào tủ lạnh.",
+        "zh": "手指饼干逐根在咖啡液里快速蘸一下，每面大约一秒，在600到650毫升的容器底部铺满一层。抹上一半奶酪糊，再铺一层饼干，抹上剩下的奶酪糊，放进冰箱。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh 140 ml kem tươi còn lại bằng phới tay đến khi bông cứng, bắt hoặc phết lên mặt bánh.",
+        "zh": "剩下的140毫升淡奶油用手动打蛋器打到硬性发泡，挤花或抹在表面。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để tủ lạnh ít nhất 8 tiếng. Rắc bột ca cao ngay trước khi ăn.",
+        "zh": "冷藏至少8小时。吃之前再筛上可可粉。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Muốn đúng kiểu Ý cổ điển thì thay cream cheese bằng mascarpone. Không dùng phô mai con bò cười hay kem topping thay cho cream cheese và kem tươi.",
+      "zh": "想做经典意式口味，可以把奶油奶酪换成马斯卡彭。不要用三角奶酪或植脂奶油代替奶油奶酪和淡奶油。"
+    },
+    {
+      "vi": "Ăn một mình thì chia đôi toàn bộ nguyên liệu (1 lòng đỏ) và dùng hộp khoảng 300 ml.",
+      "zh": "一个人吃可以全部材料减半（1个蛋黄），用300毫升左右的容器。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Ngâm bánh quy quá lâu trong cà phê: bánh nhũn và bánh bị sũng nước.",
+      "zh": "饼干在咖啡液里泡太久，会变得软烂，整盒提拉米苏都水汪汪的。"
+    },
+    {
+      "vi": "Đổ hết sốt trứng vào cream cheese một lần: phô mai bị vón cục.",
+      "zh": "一次把蛋黄酱全倒进奶油奶酪里，奶酪会结块。"
+    }
+  ],
+  "storage": {
+    "vi": "Đậy kín, giữ tủ lạnh và ăn trong vòng 2 ngày.",
+    "zh": "密封冷藏，2天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "cream_cheese",
+      "with": {
+        "vi": "Mascarpone (kiểu cổ điển)",
+        "zh": "马斯卡彭奶酪（经典做法）"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "sad": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "fridge_only",
+    "leftovers"
+  ],
+  "colors": [
+    "brown",
+    "white"
+  ],
+  "source": {
+    "title": "Cách làm TIRAMISU – KHÔNG LÒ, KHÔNG MÁY ĐÁNH TRỨNG, KHÔNG CÂN ĐIỆN TỬ ;)",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/cach-lam-tiramisu-khong-lo-khong-may-danh-trung-khong-can-dien-tu/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

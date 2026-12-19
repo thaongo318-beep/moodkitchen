@@ -1,0 +1,175 @@
+{
+  "id": "hong-shao-rou",
+  "name": {
+    "vi": "Thịt ba chỉ kho kiểu Thượng Hải",
+    "zh": "红烧肉"
+  },
+  "intlName": "Hong shao rou (Shanghai red braised pork belly)",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thịt ba chỉ có bì thắng đường rồi om với rượu và xì dầu đến khi mềm, nước sốt bóng sánh bám quanh từng miếng. Món cuối tuần, nấu một nồi ăn được vài bữa.",
+    "zh": "带皮五花肉先炒糖色，再加料酒和酱油小火慢炖，炖到软糯入味，汤汁红亮浓稠，裹在每块肉上。周末炖一锅，能吃好几顿。"
+  },
+  "prepMin": 15,
+  "cookMin": 60,
+  "difficulty": "medium",
+  "servings": 8,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_belly",
+      "amount": 680,
+      "unit": "g",
+      "note": {
+        "vi": "loại có bì, nhiều nạc; cắt miếng dày khoảng 2 cm",
+        "zh": "选偏瘦的带皮五花肉，切成2厘米左右的厚块"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "rock_sugar",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "hoặc đường cát",
+        "zh": "也可以用白砂糖"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "amount": 480,
+      "unit": "ml",
+      "note": {
+        "vi": "480–720 ml, gần ngập thịt",
+        "zh": "480到720毫升，差不多没过肉"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho thịt vào nồi, đổ nước ngập, đun sôi rồi luộc khoảng 1 phút đến khi thịt chuyển màu trắng đục. Vớt ra rửa sạch, đổ nước đi và rửa nồi.",
+        "zh": "五花肉放进锅里，加水没过，大火烧开后再煮1分钟左右，煮到肉变色。捞出冲洗干净，倒掉焯肉的水，把锅刷干净。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Để lửa nhỏ, cho dầu và đường phèn vào nồi, khuấy đến khi đường tan. Cho thịt vào, tăng lửa vừa, đảo đến khi thịt hơi vàng.",
+        "zh": "小火，锅里放油和冰糖，慢慢把糖熬化。下五花肉，转中火翻炒，炒到表面微微上色。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hạ lửa nhỏ, đổ rượu vào, đun khoảng 2 phút. Thêm xì dầu, xì dầu đen và nước.",
+        "zh": "转小火，沿锅边淋入料酒，煮2分钟左右。再加生抽、老抽和清水。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Đậy nắp, om ở lửa vừa 45–60 phút đến khi xiên đũa vào thịt thấy mềm. Cứ 5–10 phút mở ra đảo một lần cho khỏi cháy đáy; cạn quá thì thêm nước.",
+        "zh": "盖上锅盖，中火炖45分钟到1个小时，筷子能轻松扎透就好了。每隔5到10分钟翻动一下，防止粘锅；汤汁太少就补点水。"
+      },
+      "timerSec": 2700
+    },
+    {
+      "text": {
+        "vi": "Thịt đã mềm mà nồi còn nhiều nước thì mở nắp, tăng lửa lớn, đảo liên tục đến khi sốt sánh lại, bóng đều quanh miếng thịt.",
+        "zh": "肉炖软后如果汤汁还多，就开盖转大火，不停翻炒收汁，收到汤汁浓稠发亮、裹满肉块即可。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nồi dày đáy ít bay hơi, nên chỉ cần khoảng 480 ml nước; nồi mỏng thì cho nhiều hơn.",
+      "zh": "厚底锅水分蒸发慢，加480毫升左右的水就够；锅比较薄就多加一些。"
+    },
+    {
+      "vi": "Phần bì giúp nước sốt sánh và bóng; xì dầu đen là thứ tạo màu đỏ nâu cho món.",
+      "zh": "带皮的五花肉炖出来汤汁更黏更亮；红亮的颜色主要靠老抽。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Om mà không đảo thường xuyên, đường và xì dầu dễ cháy dính đáy nồi.",
+      "zh": "炖的时候不常翻动，糖和酱油很容易粘锅烧糊。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội, cho vào hộp kín giữ tủ lạnh 3 ngày, hâm lại trên bếp với chút nước.",
+    "zh": "放凉后装进密封盒冷藏，3天内吃完，回锅时加一点水小火热透。"
+  },
+  "substitutions": [
+    {
+      "id": "rock_sugar",
+      "with": {
+        "vi": "Đường cát trắng",
+        "zh": "白砂糖"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "with": {
+        "vi": "Rượu sherry khô dùng nấu ăn",
+        "zh": "干雪莉酒"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "treat": 3,
+    "sad": 2,
+    "lonely": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Shanghai-Style Braised Pork Belly (Hong Shao Rou)",
+    "publisher": "The Woks of Life (Judy Leung)",
+    "url": "https://thewoksoflife.com/shanghai-style-braised-pork-belly/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "ten-mon-khong-dau",
+  "name": {
+    "vi": "Tên món bằng tiếng Việt",
+    "zh": "中文菜名"
+  },
+  "intlName": "English name (không bắt buộc)",
+  "aliases": [
+    "tên gọi khác 1",
+    "别名"
+  ],
+  "keywords": [
+    "từ khoá tìm kiếm",
+    "关键词"
+  ],
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Một hai câu giới thiệu món.",
+    "zh": "一两句话介绍这道菜。"
+  },
+  "prepMin": 10,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "tomato",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "cắt múi",
+        "zh": "切块"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Bước 1 bằng tiếng Việt.",
+        "zh": "第一步。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Bước 2: nấu 5 phút.",
+        "zh": "第二步：煮5分钟。"
+      },
+      "timerSec": 300
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Mẹo nấu.",
+      "zh": "小窍门。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Lỗi hay gặp.",
+      "zh": "常见错误。"
+    }
+  ],
+  "storage": {
+    "vi": "Cách bảo quản.",
+    "zh": "保存方法。"
+  },
+  "substitutions": [
+    {
+      "id": "scallion",
+      "with": {
+        "vi": "Hẹ",
+        "zh": "韭菜"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 3,
+    "homesick": 2
+  },
+  "weather": [
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo"
+  ],
+  "colors": [
+    "red",
+    "yellow"
+  ],
+  "photo": {
+    "file": "ten-mon-khong-dau.jpg",
+    "author": "Tên người chụp",
+    "license": "CC BY 4.0",
+    "url": "https://link-trang-anh"
+  },
+  "source": {
+    "title": "Tên bài viết gốc",
+    "publisher": "Tên trang web",
+    "url": "https://link-cong-thuc-goc",
+    "checkedOn": "2026-12-20"
+  },
+  "verification": "checked"
+}

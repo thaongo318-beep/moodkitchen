@@ -1,0 +1,210 @@
+{
+  "id": "gyudon",
+  "name": {
+    "vi": "Cơm bò kiểu Nhật (gyudon)",
+    "zh": "日式牛肉盖饭"
+  },
+  "intlName": "Gyudon (Japanese beef rice bowl)",
+  "cuisine": "jp",
+  "dishType": "rice",
+  "description": {
+    "vi": "Thịt bò thái mỏng và hành tây om nhanh trong nước dùng dashi mặn ngọt, chan lên bát cơm nóng. Chỉ 20 phút là có một bát cơm đầy đặn.",
+    "zh": "薄切牛肉和洋葱在咸甜的日式高汤里快煮几分钟，盖在热腾腾的米饭上。20分钟就能吃上一大碗。"
+  },
+  "prepMin": 5,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "beef",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "thái thật mỏng, nên chọn phần có vân mỡ như thăn lưng (ribeye), cắt miếng dài khoảng 7–8 cm",
+        "zh": "切薄片，最好选带雪花的部位如肋眼，切成7到8厘米长"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 113,
+      "unit": "g",
+      "note": {
+        "vi": "½ củ, thái lát mỏng",
+        "zh": "半个，切细丝"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt xéo",
+        "zh": "斜切"
+      }
+    },
+    {
+      "id": "dashi",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "sake",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "mirin",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cooked_rice",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "cơm gạo Nhật, khoảng 250 g mỗi bát",
+        "zh": "日本米饭，每碗约250克"
+      }
+    },
+    {
+      "id": "beni_shoga",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "để rắc lên trên",
+        "zh": "点缀用"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái mỏng hành tây, cắt xéo hành lá. Để thịt bò vào ngăn đá khoảng 10 phút cho dễ thái, rồi cắt miếng dài khoảng 7–8 cm.",
+        "zh": "洋葱切细丝，小葱斜切。牛肉放进冷冻室约10分钟更好切，然后切成7到8厘米长的片。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Khi chưa bật bếp, cho dashi, sake, mirin, xì dầu và đường vào chảo lớn, khuấy đến khi tan đường.",
+        "zh": "先不开火，把日式高汤、清酒、味醂、生抽和白糖倒进大平底锅，搅拌到糖化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Tách rời các lát hành tây, rải đều trong nước sốt. Trải từng lát bò lên phủ kín lớp hành.",
+        "zh": "把洋葱丝抖散铺在汤汁里，再把牛肉片一片片摊开，盖在洋葱上。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy nắp, bật lửa vừa. Khi sôi thì hạ nhỏ lửa, om có nắp 3–4 phút, thỉnh thoảng mở ra vớt bọt và mỡ.",
+        "zh": "盖上锅盖，开中火。煮开后转小火，盖盖煮3到4分钟，中途掀盖撇去浮沫和油脂。"
+      },
+      "timerSec": 210
+    },
+    {
+      "text": {
+        "vi": "Rắc hành lá lên, đậy nắp đun thêm 1 phút.",
+        "zh": "撒上小葱，再盖盖煮1分钟。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Xới cơm ra bát lớn, chan chút nước sốt, xếp bò và hành lên trên, thêm sốt nếu thích và rắc gừng đỏ.",
+        "zh": "米饭盛进大碗，先浇一点汤汁，再铺上牛肉和洋葱，喜欢的话多浇些汁，最后放上红姜丝。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thái hành thật mỏng để hành nhanh mềm và ngọt.",
+      "zh": "洋葱切得越细，越快变软变甜。"
+    },
+    {
+      "vi": "Không có sake thì dùng rượu nấu ăn khác hoặc nước lọc.",
+      "zh": "没有清酒，可以用其他料酒或清水代替。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Om bò quá lâu: thịt bò dai. Thịt vừa hết màu hồng là được.",
+      "zh": "牛肉煮太久会变柴，刚好不见粉红色就可以了。"
+    }
+  ],
+  "storage": {
+    "vi": "Phần bò và nước sốt giữ hộp kín trong tủ lạnh 2–3 ngày; hâm nhẹ trong nồi cùng nước sốt.",
+    "zh": "牛肉连汤汁密封冷藏2到3天，吃时连汁一起用小锅慢慢加热。"
+  },
+  "substitutions": [
+    {
+      "id": "beef",
+      "with": {
+        "vi": "Thịt bò thái lát mỏng loại dùng cho lẩu",
+        "zh": "火锅用的肥牛片"
+      }
+    },
+    {
+      "id": "mirin",
+      "with": {
+        "vi": "2 thìa canh sake hoặc nước cộng 2 thìa cà phê đường",
+        "zh": "2汤匙清酒或清水，加2茶匙白糖"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 3,
+    "homesick": 2,
+    "lonely": 2,
+    "no_motivation": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo"
+  ],
+  "source": {
+    "title": "Gyudon (Japanese Beef Rice Bowl) (Video) 牛丼",
+    "publisher": "Just One Cookbook (Namiko Hirasawa Chen)",
+    "url": "https://www.justonecookbook.com/gyudon/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "white"
+  ]
+}

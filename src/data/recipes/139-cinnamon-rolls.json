@@ -1,0 +1,265 @@
+{
+  "id": "cinnamon-rolls",
+  "name": {
+    "vi": "Bánh cuộn quế (cinnamon roll)",
+    "zh": "肉桂卷"
+  },
+  "intlName": "Cinnamon rolls",
+  "cuisine": "us",
+  "dishType": "bread",
+  "group": "baking",
+  "colors": [
+    "brown",
+    "white"
+  ],
+  "description": {
+    "vi": "Bánh mì men mềm cuộn bơ, đường nâu và quế, nướng vàng rồi phết kem cream cheese lúc còn ấm. Có thể cuộn từ tối, để tủ lạnh qua đêm và sáng ra nướng. Mẻ 12 chiếc.",
+    "zh": "松软的酵母面团卷上黄油、红糖和肉桂，烤到金黄后趁热抹上奶油奶酪糖霜。可以前一晚卷好冷藏，第二天早上再烤。一份12个。"
+  },
+  "prepMin": 30,
+  "cookMin": 25,
+  "restMin": 150,
+  "difficulty": "medium",
+  "servings": 12,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "milk",
+      "amount": 240,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa nguyên kem, làm ấm khoảng 43°C",
+        "zh": "全脂牛奶，加热到约43°C"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 133,
+      "unit": "g",
+      "note": {
+        "vi": "chia làm hai: 2 thìa canh để kích men, phần còn lại (100 g) cho vào bột",
+        "zh": "分两次用：2汤匙用来活化酵母，其余（100克）加进面团"
+      }
+    },
+    {
+      "id": "yeast",
+      "amount": 14,
+      "unit": "g",
+      "note": {
+        "vi": "men khô hoặc men instant, khoảng 1½ thìa canh",
+        "zh": "干酵母或即发干酵母，约1.5汤匙"
+      }
+    },
+    {
+      "id": "butter",
+      "amount": 226,
+      "unit": "g",
+      "note": {
+        "vi": "bơ lạt để mềm: 113 g cho bột, 113 g cho nhân",
+        "zh": "无盐黄油，软化：113克做面团，113克做内馅"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 563,
+      "unit": "g",
+      "note": {
+        "vi": "bột mì đa dụng hoặc bột bánh mì; chuẩn bị thêm một ít",
+        "zh": "中筋面粉或高筋面粉；另多备一点"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "loại to, để ở nhiệt độ phòng",
+        "zh": "大个的，回到室温"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tsp",
+      "note": {
+        "vi": "để tráng bát ủ bột",
+        "zh": "抹发酵盆用"
+      }
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 133,
+      "unit": "g",
+      "note": {
+        "vi": "đường nâu nhạt hoặc đậm, nén chặt khi đong",
+        "zh": "浅色或深色红糖，压实量取"
+      }
+    },
+    {
+      "id": "cinnamon",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "quế bột",
+        "zh": "肉桂粉"
+      }
+    },
+    {
+      "id": "cream_cheese",
+      "amount": 113,
+      "unit": "g",
+      "note": {
+        "vi": "loại nguyên béo dạng khối, để mềm",
+        "zh": "全脂块状奶油奶酪，软化"
+      }
+    },
+    {
+      "id": "powdered_sugar",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "amount": 15,
+      "unit": "ml",
+      "note": {
+        "vi": "hoặc sữa tươi",
+        "zh": "也可以用牛奶"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "tools": [
+    "oven",
+    "bowl",
+    "mold",
+    "knife"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Kích men: trong âu lớn (hoặc âu máy trộn), khuấy sữa ấm với 2 thìa canh đường và men, để yên 5–10 phút đến khi sủi bọt.",
+        "zh": "活化酵母：在大盆（或厨师机的搅拌盆）里把温牛奶、2汤匙糖和酵母搅匀，静置5到10分钟，直到表面起泡。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Cho phần đường còn lại và 113 g bơ vào trộn cho bơ vỡ ra. Thêm khoảng 125 g bột, trứng và muối, trộn chậm 30 giây, vét thành âu rồi cho hết phần bột còn lại, trộn khoảng 2 phút đến khi bột tách khỏi thành âu. Bột sẽ mềm; quá dính thì thêm từng thìa canh bột, khô quá thì thêm từng thìa cà phê sữa.",
+        "zh": "加入剩下的糖和113克黄油，搅到黄油散开。再加约125克面粉、鸡蛋和盐，慢速搅30秒，刮一下盆壁，加入其余面粉，搅约2分钟到面团离开盆壁。面团会比较软；太粘就一次加1汤匙面粉，太干就一次加1茶匙牛奶。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nhồi 5 phút bằng máy (móc nhồi, tốc độ thấp) hoặc bằng tay trên mặt bàn rắc chút bột, đến khi bột mịn, đàn hồi và kéo được màng mỏng. Không dùng máy đánh trứng cầm tay vì bột sẽ quấn vào que.",
+        "zh": "用厨师机（换钩子、低速）或在撒了薄粉的台面上手揉5分钟，揉到面团光滑有弹性、能拉出薄膜。不要用手持打蛋器，面团会缠在打蛋头上。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Tráng dầu vào âu, cho bột vào lật cho áo dầu, đậy kín và ủ ở nhiệt độ phòng 1,5–2 tiếng đến khi nở gấp đôi.",
+        "zh": "盆里抹油，放入面团翻一下让表面沾油，盖好在室温发酵1.5到2小时，直到体积变成两倍大。"
+      },
+      "timerSec": 5400
+    },
+    {
+      "text": {
+        "vi": "Tráng bơ hoặc lót giấy khay 23×33 cm. Đấm xẹp bột, cán thành hình chữ nhật 30×45 cm (bột co lại thì đậy và để nghỉ 10 phút). Phết 113 g bơ mềm lên, rắc đều hỗn hợp đường nâu trộn quế.",
+        "zh": "23×33厘米的烤盘抹油或铺纸。面团按压排气，擀成30×45厘米的长方形（如果一直回缩，就盖上松弛10分钟）。抹上113克软化黄油，再均匀撒上红糖和肉桂粉的混合物。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cuộn chặt theo chiều dài thành thanh 45 cm, dùng dao thật sắc cắt 12 khoanh dày khoảng 4 cm, xếp vào khay.",
+        "zh": "沿长边卷紧成45厘米的长条，用很锋利的刀切成12段，每段约4厘米厚，摆进烤盘。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy kín, ủ lần hai khoảng 1 tiếng đến khi bánh phồng. (Làm qua đêm: cuộn xong đậy kín để tủ lạnh 8–12 tiếng, tuyệt đối không quá 16 tiếng; sáng ra để ngoài 1–2 tiếng cho nở rồi nướng.)",
+        "zh": "盖好进行二次发酵约1小时，直到面卷鼓起来。（过夜做法：卷好后盖严冷藏8到12小时，最多不要超过16小时；第二天早上拿出来室温发酵1到2小时再烤。）"
+      },
+      "timerSec": 3600
+    },
+    {
+      "text": {
+        "vi": "Làm nóng lò 177°C (350°F). Nướng 25–28 phút đến khi bánh vàng nhẹ, giữa chừng xoay khay; mặt vàng nhanh quá thì đậy hờ giấy bạc. Để nguội trên giá khoảng 10 phút.",
+        "zh": "烤箱预热到177°C（350°F）。烤25到28分钟，烤到表面浅金黄，中途把烤盘转个方向；上色太快就松松地盖一张锡纸。出炉放晾架上约10分钟。"
+      },
+      "timerSec": 1500
+    },
+    {
+      "text": {
+        "vi": "Làm kem phủ: đánh cream cheese cho mịn, cho đường bột, kem (hoặc sữa) và vani, đánh tốc độ thấp 30 giây rồi tốc độ cao 1 phút. Phết lên bánh còn ấm và ăn ngay.",
+        "zh": "做糖霜：奶油奶酪打至顺滑，加糖粉、淡奶油（或牛奶）和香草精，低速打30秒再高速打1分钟。抹在温热的肉桂卷上，马上开吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Ở một mình thì cấp đông bớt: cuộn và cắt xong, cấp đông trước lần ủ thứ hai (được 3 tháng); khi muốn ăn, rã đông qua đêm trong tủ lạnh, ủ ngoài 1,5–2 tiếng rồi nướng.",
+      "zh": "一个人吃可以先冻一部分：卷好切段后，在二次发酵前冷冻（可放3个月）；想吃时前一晚移到冷藏解冻，室温发酵1.5到2小时后再烤。"
+    },
+    {
+      "vi": "Nên dùng sữa nguyên kem; không dùng sữa tách béo hoàn toàn.",
+      "zh": "最好用全脂牛奶，不要用脱脂牛奶。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Ủ bột lạnh qua đêm quá 16 tiếng: men hoạt động quá lâu, bánh dễ bị xẹp và chua.",
+      "zh": "冷藏过夜超过16小时：酵母发酵过度，面卷容易塌，还会发酸。"
+    }
+  ],
+  "storage": {
+    "vi": "Đậy kín để ở nhiệt độ phòng tối đa 2 ngày hoặc trong tủ lạnh tối đa 5 ngày; bánh đã nướng cũng cấp đông được.",
+    "zh": "盖好室温可放2天，冷藏最多5天；烤好的肉桂卷也可以冷冻。"
+  },
+  "substitutions": [
+    {
+      "id": "brown_sugar",
+      "with": {
+        "vi": "Đường cát trắng (nguồn cho phép)",
+        "zh": "白砂糖（原食谱说可以）"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "lonely": 2,
+    "sad": 2,
+    "homesick": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Homemade Overnight Cinnamon Rolls",
+    "publisher": "Sally's Baking Addiction",
+    "url": "https://sallysbakingaddiction.com/overnight-cinnamon-rolls/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

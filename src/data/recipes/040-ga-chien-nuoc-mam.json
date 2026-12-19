@@ -1,0 +1,209 @@
+{
+  "id": "ga-chien-nuoc-mam",
+  "name": {
+    "vi": "Đùi gà chiên nước mắm",
+    "zh": "越式鱼露炸鸡腿"
+  },
+  "intlName": "Vietnamese fish sauce fried chicken legs",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Đùi gà góc tư chần gừng, ướp rồi chiên vàng giòn, sau cùng đảo với sốt nước mắm tỏi mặn ngọt bóng đẹp.",
+    "zh": "整只鸡全腿先用姜水焯过，腌好后炸到金黄酥脆，最后裹上咸甜油亮的蒜香鱼露汁。"
+  },
+  "prepMin": 10,
+  "cookMin": 20,
+  "restMin": 30,
+  "difficulty": "medium",
+  "servings": 5,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_leg",
+      "amount": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "ginger",
+      "amount": 50,
+      "unit": "g",
+      "note": {
+        "vi": "đập dập, dùng để chần gà",
+        "zh": "拍碎，焯鸡腿用"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "4–5 tép, đập dập",
+        "zh": "4到5瓣，拍碎"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "để ướp; thêm 1 thìa canh muối hạt để chần gà",
+        "zh": "腌肉用；另备1汤匙粗盐焯鸡用"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 4,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa cà phê để ướp, 1 thìa canh cho nước sốt",
+        "zh": "1茶匙腌肉，1汤匙调酱汁"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chili_powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "msg",
+      "amount": 0.5,
+      "unit": "tsp",
+      "optional": true,
+      "note": {
+        "vi": "khoảng ⅓ thìa cà phê để ướp, một chút cho nước sốt",
+        "zh": "约⅓茶匙腌肉，少许调酱汁"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "2 thìa canh để ướp (bài gốc dùng mỡ gà), 1 thìa canh phi tỏi và đủ dầu để chiên",
+        "zh": "2汤匙腌肉（原食谱用鸡油），1汤匙炸蒜，另备足够炸鸡的油"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa gà, nhặt sạch lông còn sót. Đun sôi nước với 1 thìa canh muối hạt và gừng đập dập, cho gà vào chần 5–10 phút rồi vớt ra, để thật ráo.",
+        "zh": "鸡腿洗净，拔掉残留的细毛。锅里加水、1汤匙粗盐和拍碎的姜烧开，放入鸡腿焯5到10分钟，捞出彻底沥干。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Ướp gà với 1 thìa cà phê muối, ớt bột (nếu thích), 1 thìa cà phê dầu hào và một chút bột ngọt, bóp đều. Thêm 2 thìa canh mỡ gà hoặc dầu ăn, bóp lại, đậy kín và ướp 30 phút.",
+        "zh": "鸡腿加1茶匙盐、辣椒粉（可不放）、1茶匙蚝油和少许味精，抓匀。再加2汤匙鸡油或食用油抓一遍，盖好腌30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Pha nước sốt: 1 thìa canh đường, 1 thìa canh dầu hào, 3 thìa canh nước mắm và chút bột ngọt (nếu dùng), khuấy tan.",
+        "zh": "调酱汁：1汤匙白糖、1汤匙蚝油、3汤匙鱼露，再加少许味精（可不放），搅拌到化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu và chiên gà. Miếng nhỏ chiên một lần là chín; miếng to thì chiên, vớt ra một lúc rồi chiên lại đến khi vàng đều. Vớt gà ra để ráo dầu.",
+        "zh": "热油炸鸡腿。小块炸一次就熟；大块先炸一遍捞出稍放，再回锅炸到金黄。捞出沥油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phi tỏi đập dập với 1 thìa canh dầu đến thơm rồi vớt tỏi ra. Đổ nước sốt vào dầu tỏi, khi sốt sủi lăn tăn thì cho gà vào, đảo đều ở lửa nhỏ đến khi gà bóng sốt rồi tắt bếp.",
+        "zh": "1汤匙油下拍碎的蒜炸香，把蒜捞出。把酱汁倒进蒜油里，冒小泡时放入鸡腿，小火翻匀，让每块都裹上亮亮的酱汁后关火。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Gà phải thật ráo trước khi vào chảo dầu nóng để dầu không bắn.",
+      "zh": "鸡腿下热油前一定要沥干，免得溅油烫伤。"
+    },
+    {
+      "vi": "Lượng sốt trong bài là cho 1 kg gà; nấu ít gà hơn thì giảm sốt theo tỉ lệ.",
+      "zh": "酱汁的量是按1公斤鸡腿配的，鸡腿少就按比例减量。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Chiên miếng to ở lửa quá lớn: da cháy mà bên trong chưa chín.",
+      "zh": "大块鸡腿用大火炸，外皮焦了里面还没熟。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2–3 ngày, hâm lại bằng chảo hoặc lò để da bớt mềm.",
+    "zh": "密封冷藏可放2到3天，用平底锅或烤箱回热，外皮不容易回软。"
+  },
+  "substitutions": [
+    {
+      "id": "chicken_leg",
+      "with": {
+        "vi": "Cánh gà hoặc đùi gà chặt miếng",
+        "zh": "鸡翅或切块的鸡腿"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "with": {
+        "vi": "Bỏ qua, tăng chút đường và nước mắm",
+        "zh": "不放，稍微多加点白糖和鱼露"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "homesick": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "rainy",
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Đùi gà góc tư chiên nước mắm",
+    "publisher": "Cookpad Vietnam (Hường Lê)",
+    "url": "https://cookpad.com/vn/cong-thuc/16945721",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "yellow"
+  ]
+}

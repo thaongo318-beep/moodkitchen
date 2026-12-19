@@ -1,0 +1,27 @@
+{
+  "name": "moodkitchen",
+  "private": true,
+  "version": "1.1.0",
+  "description": "MoodKitchen - gợi ý món ăn theo tâm trạng, song ngữ Việt - Trung",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node scripts/check-data.mjs",
+    "test": "node scripts/test-search.mjs",
+    "offline": "vite build && node scripts/make-offline.mjs"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "5.3.1",
+    "@fontsource/lora": "5.3.1",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "vite": "8.4.4"
+  }
+}

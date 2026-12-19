@@ -1,0 +1,77 @@
+{
+  "weather": [
+    {
+      "id": "hot",
+      "label": {
+        "vi": "Trời nóng",
+        "zh": "炎热"
+      },
+      "reason": {
+        "vi": "Thanh mát cho ngày nóng",
+        "zh": "清爽，适合炎热天气"
+      }
+    },
+    {
+      "id": "cold",
+      "label": {
+        "vi": "Trời lạnh",
+        "zh": "寒冷"
+      },
+      "reason": {
+        "vi": "Ấm bụng cho ngày lạnh",
+        "zh": "天冷吃了暖身"
+      }
+    },
+    {
+      "id": "rainy",
+      "label": {
+        "vi": "Trời mưa",
+        "zh": "下雨"
+      },
+      "reason": {
+        "vi": "Nóng hổi cho ngày mưa",
+        "zh": "下雨天来一份热乎的"
+      }
+    },
+    {
+      "id": "cool",
+      "label": {
+        "vi": "Trời mát",
+        "zh": "凉爽"
+      },
+      "reason": {
+        "vi": "Hợp ngày mát trời",
+        "zh": "适合凉爽的天气"
+      }
+    },
+    {
+      "id": "humid",
+      "label": {
+        "vi": "Trời ẩm",
+        "zh": "潮湿"
+      },
+      "reason": {
+        "vi": "Nhẹ nhàng, dễ ăn khi trời ẩm",
+        "zh": "清淡爽口，适合潮湿天气"
+      }
+    }
+  ],
+  "seasons": {
+    "spring": {
+      "vi": "mùa xuân",
+      "zh": "春季"
+    },
+    "summer": {
+      "vi": "mùa hè",
+      "zh": "夏季"
+    },
+    "autumn": {
+      "vi": "mùa thu",
+      "zh": "秋季"
+    },
+    "winter": {
+      "vi": "mùa đông",
+      "zh": "冬季"
+    }
+  }
+}

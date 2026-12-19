@@ -1,0 +1,176 @@
+{
+  "id": "pai-huang-gua",
+  "name": {
+    "vi": "Dưa leo đập trộn tỏi",
+    "zh": "拍黄瓜"
+  },
+  "intlName": "Smashed cucumber salad",
+  "cuisine": "cn",
+  "dishType": "salad",
+  "description": {
+    "vi": "Dưa leo đập dập rồi trộn tỏi, xì dầu, giấm đen và dầu ớt; giòn mát, không cần bật bếp.",
+    "zh": "黄瓜拍碎后拌上蒜末、生抽、陈醋和红油，清脆爽口，不用开火。"
+  },
+  "prepMin": 3,
+  "cookMin": 0,
+  "restMin": 12,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "cucumber",
+      "amount": 350,
+      "unit": "g",
+      "note": {
+        "vi": "1 quả to hoặc 2 quả nhỏ",
+        "zh": "1根大的或2根小的"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "unit": "pinch"
+    },
+    {
+      "id": "chili_oil",
+      "unit": "to_taste"
+    },
+    {
+      "id": "sichuan_pepper_oil",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đặt dưa leo lên thớt, dùng mặt dao, cán bột hoặc chày đập mạnh, tốt nhất một lần là nứt, rồi cắt thành khúc vừa ăn.",
+        "zh": "黄瓜放在案板上，用刀面、擀面杖或者肉锤用力一拍，最好一下就拍裂，再切成小段。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho dưa vào bát, rắc muối đều, để khoảng 10 phút rồi chắt bỏ nước. Vội thì bỏ qua bước này, chỉ cần thêm 1/8 thìa cà phê muối lúc trộn.",
+        "zh": "放进碗里均匀撒上盐，腌10分钟左右，倒掉渗出来的水。赶时间可以跳过这一步，拌的时候多加1/8茶匙盐就行。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Thêm xì dầu, giấm đen, dầu mè, đường, tỏi băm, dầu ớt và dầu hoa tiêu nếu dùng, trộn đều.",
+        "zh": "加入生抽、陈醋、香油、白糖、蒜末和红油，喜欢麻味的再加点花椒油，拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Ăn ngay, hoặc để khoảng 2 phút cho thấm.",
+        "zh": "可以马上吃，也可以放两分钟，让黄瓜更入味。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cho dưa leo vào túi nilon rồi mới đập để nước không văng khắp nơi.",
+      "zh": "把黄瓜装进保鲜袋里再拍，汁水不会溅得到处都是。"
+    },
+    {
+      "vi": "Chọn dưa leo thật tươi, chắc quả thì món giòn hơn.",
+      "zh": "挑新鲜硬实的黄瓜，拌出来更脆。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Trộn xong để quá lâu, dưa leo sẽ mất độ giòn.",
+      "zh": "拌好后放太久，黄瓜就不脆了。"
+    }
+  ],
+  "storage": {
+    "vi": "Muốn chuẩn bị trước thì để riêng dưa leo và nước trộn trong tủ lạnh, sắp ăn mới trộn.",
+    "zh": "想提前准备的话，黄瓜和调料汁分开冷藏，吃之前再拌。"
+  },
+  "substitutions": [
+    {
+      "id": "black_vinegar",
+      "with": {
+        "vi": "Nước cốt chanh (cho bản không gluten)",
+        "zh": "鲜柠檬汁（做无麸质版本时）"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "with": {
+        "vi": "Xì dầu không gluten",
+        "zh": "无麸质酱油"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 3,
+    "irritated": 2,
+    "no_motivation": 2,
+    "tired": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "no_cook",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Smashed Cucumber Salad (拍黄瓜)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/smashed-cucumber/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "red"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "tau-hu-tran-chau-duong-den",
+  "name": {
+    "vi": "Tàu hũ trân châu đường đen",
+    "zh": "黑糖珍珠豆花"
+  },
+  "intlName": "Soy milk pudding with brown sugar tapioca pearls",
+  "cuisine": "vn",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Pudding sữa đậu nành tự làm, thêm sữa tươi và kem cho béo, đông mềm rung rinh, úp ra đĩa rồi phủ trân châu đen ngào đường nâu.",
+    "zh": "自制豆浆加牛奶和淡奶油做成的布丁，软嫩会晃，倒扣在盘子上，再铺满黑糖拌过的珍珠。"
+  },
+  "prepMin": 30,
+  "cookMin": 40,
+  "restMin": 970,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "soybeans",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "water",
+      "amount": 2700,
+      "unit": "ml",
+      "note": {
+        "vi": "1,2 lít xay đậu, 1,5 lít luộc trân châu",
+        "zh": "1.2升打豆浆，1.5升煮珍珠"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 220,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa tươi",
+        "zh": "鲜牛奶"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "gelatin",
+      "amount": 15,
+      "unit": "g",
+      "note": {
+        "vi": "15–18 g; càng nhiều bánh càng chắc",
+        "zh": "15到18克，越多越凝固"
+      }
+    },
+    {
+      "id": "black_tapioca_pearls",
+      "amount": 150,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 70,
+      "unit": "g",
+      "scale": "taste",
+      "note": {
+        "vi": "đường nâu Hàn Quốc",
+        "zh": "韩国黑糖"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "strainer",
+    "mold"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thả đậu nành vào chậu nhiều nước, vớt bỏ hạt nổi, nhặt hạt sâu lép rồi rửa sạch. Ngâm với lượng nước gấp 3 lần đậu trong 8–10 tiếng đến khi hạt nở gấp 2–2,5 lần, rồi rửa lại.",
+        "zh": "黄豆倒进装满水的盆里，捞掉浮起来的豆子，挑出虫蛀干瘪的，洗净。加三倍于豆子的水泡8到10小时，泡到涨大2到2.5倍，再冲洗一遍。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xay đậu với 1,2 lít nước (có thể xay với khoảng 700 ml trước, lọc xong mới đổ nốt 500 ml). Lọc qua vải, vắt kiệt rồi lọc lại qua rây một lần nữa.",
+        "zh": "黄豆加1.2升水打成浆（也可以先用约700毫升水打，滤完再把剩下的500毫升加进去）。用纱布过滤挤干，再过一次筛。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sữa đậu ở lửa vừa lớn, không đậy nắp, vừa đun vừa khuấy, hớt sạch bọt. Khi sôi hạ nhỏ lửa, đun liu riu thêm 15 phút.",
+        "zh": "豆浆中大火不盖盖加热，边煮边搅，撇净浮沫。煮开后转小火再微滚15分钟。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Ngâm gelatin vào nước lạnh cho mềm. Lấy 400 ml sữa đậu trộn với sữa tươi và kem, đun lửa vừa đến khi mép nồi sủi lăn tăn nhưng chưa sôi. Vắt ráo gelatin, cho vào khuấy nhanh đến khi tan hết rồi nhấc nồi ra.",
+        "zh": "吉利丁用冷水泡软。取400毫升豆浆，和牛奶、淡奶油混合，中火加热到锅边冒小泡但还没开。挤干吉利丁放进去，快速搅到完全化开，离火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để hỗn hợp nguội bớt rồi rót vào cốc, hớt bọt cho mặt mịn. Để ngăn mát ít nhất 8 tiếng đến khi đông hẳn.",
+        "zh": "稍微放凉后倒进杯子，撇掉气泡让表面光滑。放冷藏至少8小时，直到完全凝固。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi 1,5 lít nước, thả 150 g trân châu, khuấy ở lửa lớn đến khi trân châu nổi lên. Hạ nhỏ lửa đun thêm 20 phút, thỉnh thoảng khuấy cho khỏi dính đáy.",
+        "zh": "1.5升水烧开，放入150克珍珠，大火搅动到珍珠浮起。转小火再煮20分钟，不时搅一下以免粘底。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Tắt bếp, đậy nắp ủ 10 phút. Đổ ra rây cho ráo, không cần tráng lại. Trộn trân châu với đường nâu và để nguội hẳn ở nhiệt độ phòng.",
+        "zh": "关火盖上盖焖10分钟。倒进滤网沥干，不用过水。趁热拌入黑糖，在室温下完全放凉。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Nhúng cốc pudding vào nước sôi 2–3 giây cho thành cốc tách ra, úp ngược ra đĩa, phủ trân châu lên và ăn ngay.",
+        "zh": "把布丁杯在开水里浸2到3秒，让杯壁脱开，倒扣在盘子上，铺上珍珠就可以吃了。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bài gốc cho phép dùng sữa đậu nành làm sẵn: khi đó bỏ qua khâu ngâm, xay, nấu đậu, chỉ cần 400 ml sữa đậu, rất tiện cho người ở một mình.",
+      "zh": "原文说可以直接用现成的豆浆：省掉泡豆、打浆、煮浆，只要400毫升豆浆，一个人做很省事。"
+    },
+    {
+      "vi": "Phần sữa đậu nấu dư không dùng vào bánh có thể uống luôn. Dùng cốc có đáy lõm thì úp ra trân châu sẽ nằm gọn trên mặt.",
+      "zh": "多出来的熟豆浆可以直接喝。用杯底内凹的杯子，倒扣后珍珠能稳稳地堆在顶上。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Ngâm đậu quá lâu làm đậu bị chua; đun sữa đậu mà đậy nắp hoặc không khuấy thì dễ trào và cháy đáy.",
+      "zh": "黄豆泡太久会发酸；煮豆浆盖着盖或不搅拌，容易溢锅、糊底。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ pudding trong ngăn mát và ăn trong 2 ngày; trân châu nên nấu và ăn trong ngày.",
+    "zh": "布丁冷藏保存，2天内吃完；珍珠最好当天煮当天吃。"
+  },
+  "substitutions": [
+    {
+      "id": "cream",
+      "with": {
+        "vi": "Nước cốt dừa",
+        "zh": "椰浆"
+      }
+    },
+    {
+      "id": "soybeans",
+      "with": {
+        "vi": "400 ml sữa đậu nành làm sẵn",
+        "zh": "400毫升现成豆浆"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "sad": 2,
+    "lonely": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "fridge_only"
+  ],
+  "colors": [
+    "white",
+    "brown",
+    "black"
+  ],
+  "source": {
+    "title": "[VIDEO] Cách làm TÀU HŨ TRÂN CHÂU ĐƯỜNG ĐEN",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/video-cach-lam-tau-hu-tran-chau-duong-den/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

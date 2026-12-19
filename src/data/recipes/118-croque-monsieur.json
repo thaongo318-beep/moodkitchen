@@ -1,0 +1,223 @@
+{
+  "id": "croque-monsieur",
+  "name": {
+    "vi": "Bánh mì nướng giăm bông phô mai (croque monsieur)",
+    "zh": "法式火腿芝士烤三明治"
+  },
+  "intlName": "Croque monsieur",
+  "cuisine": "fr",
+  "dishType": "bread",
+  "description": {
+    "vi": "Bánh mì kẹp giăm bông, phô mai Gruyère và sốt béchamel mù tạt, phủ thêm sốt và phô mai rồi nướng vàng. Món làm cuối tuần để tự thưởng.",
+    "zh": "面包夹上火腿、格吕耶尔奶酪和芥末白酱，表面再抹一层白酱、撒满奶酪，烤到金黄。适合周末犒劳自己。"
+  },
+  "prepMin": 20,
+  "cookMin": 30,
+  "difficulty": "medium",
+  "servings": 2,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "bread",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "bánh mì sourdough trắng hoặc bánh mì vỏ giòn, thái lát",
+        "zh": "白色酸面包或硬皮白面包，切片"
+      }
+    },
+    {
+      "id": "butter",
+      "amount": 40,
+      "unit": "g",
+      "note": {
+        "vi": "20 g đun chảy để quét bánh, 20 g làm sốt",
+        "zh": "20克化开刷面包，20克做白酱"
+      }
+    },
+    {
+      "id": "dijon_mustard",
+      "amount": 3,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa phết bánh, 1 thìa đầy cho sốt, 1 thìa trộn mayonnaise",
+        "zh": "1茶匙抹面包，1满茶匙放白酱，1茶匙拌蛋黄酱"
+      }
+    },
+    {
+      "id": "gruyere",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "bào sợi",
+        "zh": "擦丝"
+      }
+    },
+    {
+      "id": "ham",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "lát mỏng",
+        "zh": "薄片"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 125,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "amount": 125,
+      "unit": "ml"
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "đập dập",
+        "zh": "拍碎"
+      }
+    },
+    {
+      "id": "bay_leaf",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 củ nhỏ, thái nhỏ",
+        "zh": "1个小的，切碎"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "nutmeg",
+      "amount": 1,
+      "unit": "pinch",
+      "scale": "taste",
+      "note": {
+        "vi": "bào tươi",
+        "zh": "现磨"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "mayonnaise",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "tools": [
+    "pot",
+    "oven",
+    "bowl",
+    "grater",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho sữa, kem tươi, tỏi, lá nguyệt quế và hành vào nồi nhỏ, đun lửa vừa đến khi gần sôi. Tắt bếp, để ngấm 10 phút rồi lọc bỏ cái.",
+        "zh": "小锅里放牛奶、淡奶油、大蒜、香叶和洋葱，中火加热到快要沸腾。关火焖10分钟，再过滤掉渣。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Làm sốt béchamel: đun chảy 20 g bơ trong nồi khác, cho bột mì vào đảo nhẹ đến khi dậy mùi bánh quy. Đổ từ từ phần sữa ấm vào, vừa đổ vừa đánh, đun sôi nhẹ và khuấy thường xuyên. Nêm 1 thìa đầy mù tạt, chút nhục đậu khấu, muối tiêu. Sốt phải đặc và mịn.",
+        "zh": "做白酱：另一个锅里化开20克黄油，加入面粉小火翻炒到闻起来像饼干的香味。一边搅打一边慢慢倒入温热的奶液，小火煮开并经常搅拌。加1满茶匙芥末酱、少许肉豆蔻、盐和胡椒。白酱要浓稠顺滑。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Quét bơ chảy lên một mặt bánh mì, xếp lên khay mặt có bơ ngửa lên, nướng dưới vỉ nhiệt trên (grill) đến khi vàng. Lấy khay ra và làm nóng lò ở 220°C (200°C nếu lò có quạt).",
+        "zh": "面包片一面刷上化好的黄油，刷油面朝上放在烤盘上，用烤箱上火烤到金黄。取出烤盘，烤箱预热到220°C（热风模式200°C）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lật bánh lại. Phết một lớp mỏng mù tạt, rồi một lớp sốt béchamel lên mỗi lát, rắc phô mai, đặt một lát giăm bông. Úp thành bánh kẹp, phết một lớp sốt mỏng lên mặt trên và rắc thêm phô mai.",
+        "zh": "面包翻面，每片抹一层薄薄的芥末酱，再抹一层白酱，撒上奶酪，放一片火腿。两两合成三明治，顶面再薄薄抹一层白酱，撒上奶酪。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng 10–15 phút đến khi mặt bánh vàng. Trộn mù tạt với mayonnaise để chấm kèm.",
+        "zh": "放进烤箱烤10到15分钟，到表面金黄。把芥末酱和蛋黄酱拌匀，配着蘸吃。"
+      },
+      "timerSec": 720
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Ngâm sữa với hành, tỏi, lá nguyệt quế 10 phút giúp sốt thơm và đậm vị hơn.",
+      "zh": "牛奶和洋葱、大蒜、香叶一起焖10分钟，白酱会更香更有味道。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Phết quá nhiều sốt lên mặt trên: bánh bị ỉu, không giòn.",
+      "zh": "顶面白酱抹得太厚：面包会变软，不脆。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay lúc vừa nướng; nguồn không ghi cách bảo quản phần thừa.",
+    "zh": "刚出炉时最好吃；原食谱没有写剩下的怎么保存。"
+  },
+  "substitutions": [
+    {
+      "id": "gruyere",
+      "with": {
+        "vi": "Phô mai Emmental hoặc cheddar",
+        "zh": "埃曼塔奶酪或切达奶酪"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "lonely": 1,
+    "sad": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter",
+    "spring"
+  ],
+  "traits": [],
+  "source": {
+    "title": "The perfect croque monsieur",
+    "publisher": "BBC Good Food Middle East (Emma Freud)",
+    "url": "https://www.bbcgoodfoodme.com/recipes/perfect-croque-monsieur/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "brown"
+  ]
+}

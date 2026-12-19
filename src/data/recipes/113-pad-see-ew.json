@@ -1,0 +1,231 @@
+{
+  "id": "pad-see-ew",
+  "name": {
+    "vi": "Phở xào xì dầu kiểu Thái (pad see ew)",
+    "zh": "泰式酱油炒河粉"
+  },
+  "intlName": "Pad see ew (Thai soy sauce stir-fried noodles)",
+  "cuisine": "th",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Bánh phở bản to xào lửa lớn với gà, trứng và cải làn, áo sốt xì dầu đen mặn ngọt, mép sợi hơi xém thơm. Mỗi lần xào một phần nên rất hợp nấu cho mình.",
+    "zh": "宽河粉和鸡肉、鸡蛋、芥蓝一起大火快炒，裹上咸甜的老抽酱汁，边缘带点焦香。一次只炒一份，正适合做给自己吃。"
+  },
+  "prepMin": 20,
+  "cookMin": 10,
+  "difficulty": "medium",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "wide_rice_noodles",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "chia 2 phần, mỗi phần 225 g",
+        "zh": "分成2份，每份225克"
+      }
+    },
+    {
+      "id": "chicken_thigh",
+      "amount": 170,
+      "unit": "g",
+      "note": {
+        "vi": "thái lát mỏng; có thể thay bằng heo, bò, tôm hoặc đậu phụ",
+        "zh": "切薄片，也可以换成猪肉、牛肉、虾或豆腐"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa ướp thịt, 1 thìa cho sốt",
+        "zh": "1汤匙腌肉，1汤匙调酱汁"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 3.5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "3–4 thìa canh",
+        "zh": "3到4汤匙"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "gai_lan",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "4–6 cây; thân thái xéo, lá cắt khúc",
+        "zh": "4到6根；茎斜切，叶子切段"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 4,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "white_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "seasoning_sauce",
+      "amount": 1.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "xì dầu đen Thái hoặc Trung Quốc",
+        "zh": "泰式黑酱油或老抽"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ướp thịt với 1 thìa canh xì dầu, rồi trộn thêm khoảng 2 thìa cà phê dầu cho các lát thịt dễ tách. Pha sốt từ 1 thìa canh xì dầu, dầu hào, nước mắm, nước tương nêm và xì dầu đen, chia làm 2 phần. Chia bánh phở làm 2 phần.",
+        "zh": "肉片加1汤匙生抽抓匀，再拌入约2茶匙油，下锅时更容易散开。用1汤匙生抽、蚝油、鱼露、调味酱油和老抽调成酱汁，分成2份。河粉也分成2份。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng 1 thìa canh dầu trong chảo ở lửa lớn, xào thịt vừa chín tới rồi gắp ra.",
+        "zh": "炒锅倒1汤匙油，大火烧热，下肉片炒到刚熟，盛出。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xào từng phần một: lau sạch chảo, cho 1½ thìa canh dầu và tỏi, phi ở lửa vừa lớn đến khi tỏi vừa ngả vàng. Đập 1 quả trứng vào, làm vỡ lòng đỏ, để trứng chín một nửa rồi đảo nhanh.",
+        "zh": "一次只炒一份：把锅擦干净，加1.5汤匙油和蒜末，中大火炒到蒜刚开始变黄。打入1个鸡蛋，戳破蛋黄，等蛋液凝固一半再快速炒散。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho cải làn vào đảo 10–15 giây. Thêm 1 phần bánh phở, 1 phần sốt và 2 thìa cà phê đường, vặn lửa lớn và đảo nhẹ cho đều.",
+        "zh": "放入芥蓝翻炒10到15秒。加入一份河粉、一份酱汁和2茶匙糖，开大火轻轻翻拌均匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dàn mỏng bánh phở khắp chảo, để yên 15–30 giây cho sợi xém, lật mặt và làm lại. Lật thêm vài lần nếu thích xém nhiều.",
+        "zh": "把河粉在锅里摊开，静置15到30秒让它焦一点，翻面再来一次。喜欢更焦香可以多翻几次。"
+      },
+      "timerSec": 30
+    },
+    {
+      "text": {
+        "vi": "Cho một nửa phần thịt vào (bỏ lại nước thịt), đảo nhanh, tắt bếp, rắc tiêu trắng và bày ra đĩa. Lau chảo rồi xào phần thứ hai.",
+        "zh": "放回一半炒好的肉（别把肉汁倒进去），快速翻匀后关火，撒白胡椒装盘。把锅擦干净，再炒第二份。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng thao tác lật và hất thay vì khuấy để sợi phở không bị nát.",
+      "zh": "用翻和颠的方式，别用铲子来回搅，河粉才不会碎。"
+    },
+    {
+      "vi": "Bánh phở để tủ lạnh bị cứng, dính: quay lò vi sóng từng đợt 1 phút rồi tách nhẹ.",
+      "zh": "冷藏过的河粉会变硬粘连，用微波炉每次加热1分钟，再轻轻剥开。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào cả hai phần cùng lúc: chảo quá đầy, sợi bị hấp hơi, nhão và không xém được.",
+      "zh": "两份一起炒：锅里太挤，河粉被闷得软烂，炒不出焦香。"
+    }
+  ],
+  "storage": {
+    "vi": "Món này ngon nhất khi ăn ngay; nếu còn thừa, giữ hộp kín và ăn hết trong 1 ngày.",
+    "zh": "这道菜现炒现吃最好；有剩的话密封保存，一天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "gai_lan",
+      "with": {
+        "vi": "Bông cải xanh hoặc bông cải baby",
+        "zh": "西兰花或西兰苔"
+      }
+    },
+    {
+      "id": "seasoning_sauce",
+      "with": {
+        "vi": "Xì dầu thường",
+        "zh": "普通生抽"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 2,
+    "try_new": 2,
+    "happy": 2,
+    "stressed": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Pad See Ew ผัดซีอิ้ว",
+    "publisher": "Hot Thai Kitchen (Pailin Chongchitnant)",
+    "url": "https://hot-thai-kitchen.com/pad-see-ew-new/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "green"
+  ]
+}

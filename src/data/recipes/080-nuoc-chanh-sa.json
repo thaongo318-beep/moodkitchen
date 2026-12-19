@@ -1,0 +1,164 @@
+{
+  "id": "nuoc-chanh-sa",
+  "name": {
+    "vi": "Nước chanh sả gừng",
+    "zh": "越式香茅姜汁青柠水"
+  },
+  "intlName": "Vietnamese lemongrass ginger limeade",
+  "cuisine": "vn",
+  "dishType": "drink",
+  "description": {
+    "vi": "Nấu sả và gừng với đường phèn thành nước cốt để sẵn trong tủ lạnh, khi uống chỉ cần vắt chanh, thêm đá.",
+    "zh": "香茅和生姜加冰糖煮成糖浆，放冰箱备着，想喝时挤点青柠汁、加冰块就行，清香解渴。"
+  },
+  "prepMin": 10,
+  "cookMin": 15,
+  "restMin": 60,
+  "difficulty": "easy",
+  "servings": 8,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "lemongrass",
+      "amount": 10,
+      "unit": "piece",
+      "note": {
+        "vi": "bóc lớp ngoài, đập dập, cắt khúc khoảng 7 cm",
+        "zh": "剥掉外层老皮，拍扁，切成约7厘米长的段"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 70,
+      "unit": "g",
+      "note": {
+        "vi": "thái lát mỏng; nguồn ghi 70–100 g",
+        "zh": "切薄片；原食谱写70到100克"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 2000,
+      "unit": "ml"
+    },
+    {
+      "id": "rock_sugar",
+      "amount": 150,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "unit": "pinch",
+      "optional": true
+    },
+    {
+      "id": "lime",
+      "unit": "to_taste",
+      "note": {
+        "vi": "vắt lấy nước khi uống",
+        "zh": "喝的时候现挤汁"
+      }
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste"
+    },
+    {
+      "id": "mint_herbs",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "lá bạc hà để trang trí",
+        "zh": "薄荷叶，装饰用"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board",
+    "jar"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Bóc lớp vỏ ngoài của sả, rửa sạch, đập dập và cắt khúc khoảng 7 cm. Gừng thái lát mỏng.",
+        "zh": "香茅剥去外层老皮，洗净拍扁，切成约7厘米的段。生姜切薄片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho đường phèn vào nước, thêm một nhúm muối nhỏ nếu thích, cho sả vào đun liu riu khoảng 10 phút.",
+        "zh": "冰糖放进水里，喜欢的话加一小撮盐，放入香茅，小火煮约10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Thêm gừng, đun sôi lại rồi tắt bếp, đậy nắp để nguội hẳn. Rót vào chai, cất tủ lạnh.",
+        "zh": "加入姜片，再次煮开后关火，盖上盖子放到完全凉透，装瓶冷藏。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi uống, rót nước cốt ra ly, vắt chanh tươi vào, nêm chua ngọt theo khẩu vị rồi thêm đá và vài lá bạc hà.",
+        "zh": "喝的时候倒一杯糖浆，挤入新鲜青柠汁，按口味调好酸甜，再加冰块和几片薄荷叶。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Chỉ vắt chanh lúc uống; chanh để lâu trong nước nấu dễ bị đắng.",
+      "zh": "青柠汁要喝时再挤，提前放进糖浆里久了容易发苦。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Không đập dập sả: nước nấu ít thơm.",
+      "zh": "香茅没拍扁就下锅，煮出来香味很淡。"
+    }
+  ],
+  "storage": {
+    "vi": "Nước cốt sả gừng để trong chai kín ở tủ lạnh khoảng 3–4 ngày.",
+    "zh": "香茅姜汁糖浆装密封瓶冷藏，可放3到4天。"
+  },
+  "substitutions": [
+    {
+      "id": "rock_sugar",
+      "with": {
+        "vi": "Đường cát hoặc mật ong",
+        "zh": "白砂糖或蜂蜜"
+      }
+    }
+  ],
+  "moods": {
+    "irritated": 2,
+    "happy": 2,
+    "tired": 1,
+    "no_appetite": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "beginner",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Nước Chanh Sả",
+    "publisher": "Cookpad Vietnam (Rose Truong)",
+    "url": "https://cookpad.com/vn/cong-thuc/15940333",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow"
+  ]
+}

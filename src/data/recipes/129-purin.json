@@ -1,0 +1,193 @@
+{
+  "id": "purin",
+  "name": {
+    "vi": "Pudding kiểu Nhật (purin)",
+    "zh": "日式布丁"
+  },
+  "intlName": "Purin (Japanese custard pudding)",
+  "cuisine": "jp",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Pudding trứng sữa kiểu Nhật nướng cách thủy ở nhiệt thấp, mịn và hơi rung khi lắc, phủ caramel đắng nhẹ, úp ra đĩa ăn lạnh.",
+    "zh": "低温水浴烤的日式鸡蛋牛奶布丁，细滑微微颤动，顶上是微苦的焦糖，倒扣在盘里冰着吃。"
+  },
+  "prepMin": 15,
+  "cookMin": 45,
+  "restMin": 120,
+  "difficulty": "medium",
+  "servings": 5,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "sugar",
+      "amount": 140,
+      "unit": "g",
+      "note": {
+        "vi": "70 g nấu caramel, 70 g cho vào trứng; dùng đường cát trắng",
+        "zh": "70克熬焦糖，70克加进蛋液；用白砂糖"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "1 thìa nước thường và 1 thìa nước nóng cho caramel; thêm nước nóng để nướng cách thủy",
+        "zh": "焦糖用1汤匙常温水和1汤匙热水；另备热水做水浴"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 400,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa nguyên kem",
+        "zh": "全脂牛奶"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "vanilla",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "trứng lớn, khoảng 50 g một quả không vỏ",
+        "zh": "大号鸡蛋，去壳每个约50克"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mold",
+    "pot",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 150°C (lò có quạt giảm 15°C). Đun sẵn khoảng 750–1000 ml nước nóng.",
+        "zh": "烤箱预热150°C（热风烤箱降15°C）。烧好约750到1000毫升热水备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho 70 g đường và 1 thìa canh nước vào nồi dày đáy, lửa vừa nhỏ, để đường tan, không khuấy. Tăng lửa vừa đến vừa lớn, lắc nồi đến khi đường màu hổ phách và bốc khói thì nhấc ra.",
+        "zh": "厚底小锅里放70克糖和1汤匙水，中小火让糖化开，不要搅。再调到中火或中大火，晃动锅子，熬到琥珀色、开始冒烟就离火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cẩn thận đổ 1 thìa canh nước nóng vào (caramel sẽ bắn), lắc đều rồi rót ngay vào đáy các khuôn thành lớp dày khoảng 3 mm.",
+        "zh": "小心倒入1汤匙热水（会溅），晃匀后马上倒进各个模具底部，约3毫米厚。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sữa, kem và vani ở lửa vừa nhỏ đến khi mép nồi sủi bọt nhỏ thì tắt bếp. Đánh tan trứng với 70 g đường. Vừa đánh vừa rót từ từ 1/3 sữa nóng vào trứng, rồi rót nốt phần còn lại.",
+        "zh": "牛奶、淡奶油和香草精中小火加热到锅边冒小泡就关火。鸡蛋加70克糖打散。一边搅一边慢慢倒入三分之一热奶，再把剩下的倒进去。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lọc hỗn hợp qua rây, chia đều vào khuôn (5 khuôn 220 ml hoặc 6 khuôn 150 ml) và làm vỡ bọt trên mặt.",
+        "zh": "蛋奶液过筛，平均倒进模具（5个220毫升或6个150毫升），戳破表面的气泡。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xếp khuôn vào khay sâu ít nhất 5 cm, đặt khay lên khay nướng, rót nước nóng đến khoảng nửa chiều cao khuôn. Nướng 150°C trong 35–45 phút; khuôn sứ hoặc khuôn lớn cần 45–60 phút.",
+        "zh": "模具放进至少5厘米深的烤盘，烤盘再放在烤架托盘上，倒热水到模具一半高。150°C烤35到45分钟；陶瓷模具或大模具要45到60分钟。"
+      },
+      "timerSec": 2400
+    },
+    {
+      "text": {
+        "vi": "Nghiêng khuôn: mặt bánh rung nhẹ nhưng không còn chảy như chất lỏng là được. Lấy ra khỏi nước, để nguội hẳn trên giá, đậy lại và để tủ lạnh 2–3 tiếng.",
+        "zh": "倾斜模具：表面轻轻晃动但不再像液体一样流动就好了。从水里取出，在晾架上完全放凉，盖好冷藏2到3小时。"
+      },
+      "timerSec": 7200
+    },
+    {
+      "text": {
+        "vi": "Lấy dao lùa quanh thành khuôn, úp đĩa lên rồi lật ngược để bánh rơi ra; cũng có thể ăn ngay trong khuôn.",
+        "zh": "用小刀沿模具边划一圈，扣上盘子翻过来脱模；也可以直接在杯子里吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Không có lò: xếp khuôn vào nồi nước sôi ngập nửa khuôn, bọc khăn quanh nắp, đậy kín, lửa nhỏ 10 phút rồi tắt bếp ủ thêm 10 phút, như bài gốc hướng dẫn.",
+      "zh": "没有烤箱：照原文把模具放进水深到一半的开水锅里，锅盖包毛巾盖紧，小火10分钟，关火再焖10分钟。"
+    },
+    {
+      "vi": "Làm sẵn trong khuôn nhỏ, mỗi tối lấy một hũ ra ăn rất tiện cho người ở một mình.",
+      "zh": "分装在小模具里，每晚拿一杯出来吃，一个人住很方便。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nướng nhiệt quá cao hoặc quá lâu: bánh rỗ lỗ nhỏ li ti, không còn mịn.",
+      "zh": "温度太高或烤太久：布丁出现细密的小孔，不再细滑。"
+    },
+    {
+      "vi": "Khuấy caramel bằng thìa: đường dễ kết tinh lại thành hạt.",
+      "zh": "用勺子搅焦糖：糖容易返砂结晶。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguyên trong khuôn, giữ tủ lạnh 3–4 ngày, chỉ úp ra khi ăn; không cấp đông được.",
+    "zh": "连模具冷藏3到4天，吃之前再脱模；不能冷冻。"
+  },
+  "substitutions": [
+    {
+      "id": "cream",
+      "with": {
+        "vi": "Thêm 100 ml sữa nguyên kem",
+        "zh": "换成等量全脂牛奶"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "sad": 2,
+    "lonely": 2
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "leftovers"
+  ],
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "source": {
+    "title": "Purin (Japanese Custard Pudding) プリン",
+    "publisher": "Just One Cookbook",
+    "url": "https://www.justonecookbook.com/custard-pudding/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

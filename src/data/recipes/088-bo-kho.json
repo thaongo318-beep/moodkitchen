@@ -1,0 +1,296 @@
+{
+  "id": "bo-kho",
+  "name": {
+    "vi": "Bò kho",
+    "zh": "越式炖牛肉"
+  },
+  "intlName": "Bo kho (Vietnamese beef stew)",
+  "cuisine": "vn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Bò ướp bột cà ri, tỏi, hành tím rồi kho liu riu với sả, gừng, cà chua cô đặc, nước dừa, quế và hoa hồi đến mềm, ăn với bánh mì, cơm hoặc bún.",
+    "zh": "牛肉用咖喱粉、大蒜和红葱头腌过，再和香茅、生姜、番茄膏、椰子水、桂皮、八角一起小火炖到软烂，配法棍、米饭或米线都好吃。"
+  },
+  "prepMin": 30,
+  "cookMin": 130,
+  "restMin": 30,
+  "difficulty": "medium",
+  "servings": 5,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "beef_chuck",
+      "amount": 1360,
+      "unit": "g",
+      "note": {
+        "vi": "lọc bớt mỡ, cắt khối 2,5–4 cm",
+        "zh": "去掉多余肥油，切成2.5到4厘米的块"
+      }
+    },
+    {
+      "id": "curry_powder",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "nguồn dùng bột cà ri đỏ",
+        "zh": "原文用红咖喱粉"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste",
+      "optional": true
+    },
+    {
+      "id": "msg",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "carrot",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 3 củ, gọt vỏ, cắt khối cỡ miếng thịt",
+        "zh": "约3根，去皮，切成和牛肉差不多大的块"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cây to, cắt khúc 10 cm, đập dập",
+        "zh": "粗的，切成10厘米长段，拍扁"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "khúc dài 5 cm, thái lát dày, đập dập",
+        "zh": "约5厘米长一块，切厚片，拍一下"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "hoặc dầu điều",
+        "zh": "也可以用胭脂树籽油"
+      }
+    },
+    {
+      "id": "tomato_paste",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "coconut_water",
+      "amount": 355,
+      "unit": "ml",
+      "note": {
+        "vi": "nguồn dùng 1 lon soda dừa hoặc nước dừa",
+        "zh": "原文用一罐椰子汽水或椰子水"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 1200,
+      "unit": "ml"
+    },
+    {
+      "id": "cinnamon",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 thanh quế",
+        "zh": "一根桂皮"
+      }
+    },
+    {
+      "id": "star_anise",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "thai_basil",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Lọc bớt mỡ, cắt bò thành khối 2,5–4 cm. Gọt cà rốt, cắt khối cỡ tương tự. Bỏ phần lá sả, cắt khúc 10 cm và đập dập. Gừng thái lát dày, đập nhẹ.",
+        "zh": "牛肉去掉多余肥油，切成2.5到4厘米的块。胡萝卜去皮，切成差不多大小。香茅去掉叶子部分，切成10厘米长段并拍扁。生姜切厚片，轻轻拍一下。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Ướp bò với bột cà ri, muối, đường, hạt nêm, bột ngọt, tỏi và hành tím ít nhất 30 phút, để tủ lạnh qua đêm càng thấm.",
+        "zh": "牛肉加咖喱粉、盐、白糖、鸡精、味精、蒜末和红葱头末拌匀，腌至少30分钟，冷藏腌一夜更入味。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Đun dầu trong nồi có nắp ở lửa vừa lớn, cho bò vào xào khoảng 5 phút cho săn vàng các mặt. Gạt thịt sang một bên, cho sả và gừng vào phi khoảng 1 phút.",
+        "zh": "带盖的锅里中大火烧热油，放入牛肉煎炒约5分钟，各面都上色。把肉拨到一边，放入香茅和姜片炒约1分钟。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho cà chua cô đặc vào đảo đều, đổ nước dừa và nước lọc vào. Đậy nắp, kho lửa nhỏ 1 tiếng 30 phút.",
+        "zh": "加入番茄膏翻炒均匀，倒入椰子水和清水。盖上锅盖，小火炖1个半小时。"
+      },
+      "timerSec": 5400
+    },
+    {
+      "text": {
+        "vi": "Thêm cà rốt, quế và hoa hồi, đậy nắp ninh liu riu thêm khoảng 30 phút đến khi cà rốt mềm. Nước cạn quá thì châm thêm chút nước. Vớt bỏ sả, gừng, quế và hoa hồi.",
+        "zh": "加入胡萝卜、桂皮和八角，盖上锅盖小火再炖约30分钟，炖到胡萝卜变软。汤汁收得太多就补点水。最后把香茅、姜片、桂皮和八角捞出来。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Nêm lại với nước mắm và xì dầu. Rắc ngò hoặc húng quế, ăn với bánh mì nướng, cơm hoặc bún. Ăn với bún thì thêm nước sôi cho loãng rồi nêm lại.",
+        "zh": "用鱼露和生抽调味。撒上香菜或九层塔，配烤法棍、米饭或米线。配米线吃的话，加点开水把汤调稀，再补点味。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Có thể thay cà rốt bằng củ cải trắng; muốn thêm khoai tây thì cho vào khoảng 10 phút cuối để khoai không nát.",
+      "zh": "胡萝卜可以换成白萝卜；想加土豆的话，最后10分钟左右再放，免得煮烂。"
+    },
+    {
+      "vi": "Muốn nước kho sánh hơn, khuấy 1 thìa canh bột bắp với 2 thìa canh nước lạnh rồi đổ vào, hoặc thêm cà chua cô đặc.",
+      "zh": "想让汤汁浓一些，把1汤匙玉米淀粉和2汤匙冷水调匀倒进去，或者多加点番茄膏。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Kho lửa lớn cho nhanh: nước cạn mà thịt vẫn dai. Giữ lửa nhỏ và châm nước khi cần.",
+      "zh": "想快就开大火炖：汤汁烧干了，牛肉还是嚼不动。保持小火，需要时补水。"
+    }
+  ],
+  "storage": {
+    "vi": "Bò kho để nguội chia hộp cấp đông được, hâm sôi lại trước khi ăn.",
+    "zh": "晾凉后分装冷冻没问题，吃前重新煮开即可。"
+  },
+  "substitutions": [
+    {
+      "id": "coconut_water",
+      "with": {
+        "vi": "Thêm 360 ml nước lọc",
+        "zh": "多加360毫升清水"
+      }
+    },
+    {
+      "id": "curry_powder",
+      "with": {
+        "vi": "Bột cà ri vàng thêm chút ớt bột hoặc paprika",
+        "zh": "黄咖喱粉加一点辣椒粉或红椒粉"
+      }
+    },
+    {
+      "id": "beef_chuck",
+      "with": {
+        "vi": "Bắp bò không xương",
+        "zh": "去骨牛腱"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "homesick": 3,
+    "lonely": 2,
+    "sad": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Vietnamese Beef Stew (Bò Kho)",
+    "publisher": "Vicky Pham",
+    "url": "https://vickypham.com/blog/vietnamese-beef-stew-bo-kho/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "orange",
+    "brown"
+  ]
+}

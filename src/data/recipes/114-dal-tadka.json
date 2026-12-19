@@ -1,0 +1,310 @@
+{
+  "id": "dal-tadka",
+  "name": {
+    "vi": "Đậu nấu kiểu Ấn (dal tadka)",
+    "zh": "印度香料豆糊（达尔）"
+  },
+  "intlName": "Dal tadka",
+  "cuisine": "in",
+  "dishType": "curry",
+  "description": {
+    "vi": "Đậu toor nấu nhừ, trộn cùng hành, cà chua và gia vị Ấn, cuối cùng rưới một muỗng bơ ghee phi tỏi, thì là và ớt khô nóng xèo xèo. Ăn với cơm hoặc bánh mì dẹt.",
+    "zh": "木豆煮到软烂，拌进洋葱、番茄和印度香料，最后浇上一勺用酥油爆香的蒜、孜然和干辣椒，滋滋作响。配米饭或印度薄饼吃。"
+  },
+  "prepMin": 10,
+  "cookMin": 30,
+  "restMin": 30,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "toor_dal",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "vo kỹ ít nhất 4 lần",
+        "zh": "至少淘洗4遍"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 720,
+      "unit": "ml",
+      "note": {
+        "vi": "để ngâm và nấu đậu; thêm khoảng 180 ml nước nóng nếu cần",
+        "zh": "泡豆和煮豆用；需要时再加约180毫升热水"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "1½–2 thìa canh",
+        "zh": "1.5到2汤匙"
+      }
+    },
+    {
+      "id": "cumin_seeds",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "½ thìa cà phê để xào, ½–¾ thìa cà phê để phi dầu",
+        "zh": "半茶匙炒料用，半茶匙到3/4茶匙炝油用"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 2.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "băm nhỏ: 1 thìa cà phê để xào, ½–1 thìa canh để phi dầu",
+        "zh": "切碎：1茶匙炒料用，半汤匙到1汤匙炝油用"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "khoảng 2,5 cm, băm nhỏ",
+        "zh": "约2.5厘米一块，切碎"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "cỡ vừa, băm nhỏ",
+        "zh": "中等大小，切碎"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "ớt xanh, thái nhỏ",
+        "zh": "青辣椒，切碎"
+      }
+    },
+    {
+      "id": "tomato",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cỡ vừa, bỏ hạt, băm nhỏ",
+        "zh": "中等大小，去籽切碎"
+      }
+    },
+    {
+      "id": "turmeric",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "chili_powder",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "½–¾ thìa cà phê để xào, ⅓ thìa cà phê để phi dầu",
+        "zh": "半茶匙到3/4茶匙炒料用，1/3茶匙炝油用"
+      }
+    },
+    {
+      "id": "garam_masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "kasuri_methi",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cilantro",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "thái nhỏ, thêm chút để rắc",
+        "zh": "切碎，再留一点点缀"
+      }
+    },
+    {
+      "id": "lime",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "nguồn dùng chanh vàng, vắt khi ăn",
+        "zh": "原食谱用黄柠檬，吃时挤汁"
+      }
+    },
+    {
+      "id": "ghee",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried_chili",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "hing",
+      "amount": 1,
+      "unit": "pinch",
+      "note": {
+        "vi": "⅛ thìa cà phê",
+        "zh": "1/8茶匙"
+      }
+    },
+    {
+      "id": "mustard_seeds",
+      "amount": 0.25,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "curry_leaves",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "thấm khô",
+        "zh": "擦干"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Vo đậu ít nhất 4 lần, chà nhẹ đến khi nước trong. Ngâm đậu trong 720 ml nước nóng ít nhất 30 phút.",
+        "zh": "豆子淘洗至少4遍，用手轻搓，直到水变清。用720毫升热水浸泡至少30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Đun sôi mạnh đậu cùng nước ngâm, rồi hạ lửa vừa, nấu không đậy nắp 20–30 phút đến khi đậu nhừ. Hớt bọt; nếu cạn nước thì thêm nước nóng.",
+        "zh": "豆子连同泡豆水大火煮开，转中火敞口煮20到30分钟，直到豆子软烂。撇去浮沫，水快干时加热水。"
+      },
+      "timerSec": 1500
+    },
+    {
+      "text": {
+        "vi": "Trong lúc nấu đậu: đun nóng dầu, cho ½ thìa cà phê hạt cumin vào phi đến khi nổ lách tách. Thêm gừng, tỏi xào thơm (đừng để vàng), rồi cho hành và ớt xanh xào đến khi hành trong.",
+        "zh": "煮豆的同时：锅里热油，下半茶匙孜然粒炒到噼啪作响。加姜末、蒜末炒香（别炒黄），再下洋葱和青辣椒炒到洋葱变透明。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hạ lửa, cho bột nghệ, ớt bột và garam masala vào khuấy đều. Thêm cà chua và 1 thìa cà phê muối, xào đến khi cà chua mềm.",
+        "zh": "转小火，加姜黄粉、辣椒粉和印度什香粉拌匀。放入番茄和1茶匙盐，炒到番茄变软。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dằm nhẹ đậu, vẫn để lại chút hạt. Đổ hỗn hợp hành cà chua vào nồi đậu, thêm nước nóng nếu đặc quá, đun liu riu 6–7 phút. Vò lá methi khô vào, thêm ngò rí, nêm lại muối rồi tắt bếp.",
+        "zh": "把豆子稍微压碎，留一些颗粒感。倒入炒好的洋葱番茄，太稠就加点热水，小火煮6到7分钟。把干葫芦巴叶在掌心搓碎撒进去，加香菜，尝一下咸淡后关火。"
+      },
+      "timerSec": 390
+    },
+    {
+      "text": {
+        "vi": "Phi dầu: đun chảy bơ ghee trong chảo nhỏ ở lửa vừa, cho phần cumin còn lại (và hạt mù tạt nếu có) vào phi lửa nhỏ đến khi nổ và thơm. Thêm ớt khô, tỏi, lá cà ri, đảo vừa thơm thì cho bột a ngùy và ớt bột, nhấc khỏi bếp ngay.",
+        "zh": "炝油：小锅中火化开酥油，放剩下的孜然粒（和芥菜籽，如有），小火炒到噼啪作响、出香味。加干辣椒、蒜末和咖喱叶，炒香后放阿魏粉和辣椒粉，马上离火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rưới dầu gia vị nóng lên nồi đậu, rắc ngò rí và vắt chanh khi ăn.",
+        "zh": "把热香料油浇在豆糊上，撒香菜，吃的时候挤点柠檬汁。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Không bắt buộc nồi áp suất; nồi thường chỉ lâu hơn một chút.",
+      "zh": "不一定要用高压锅，普通锅只是多花点时间。"
+    },
+    {
+      "vi": "Đậu để nguội sẽ đặc lại; khi hâm thêm nước nóng cho vừa độ sệt.",
+      "zh": "豆糊放凉会变稠，加热时加点热水调到合适的稀稠度。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Phi tỏi đến vàng sẫm: tỏi sẽ đắng.",
+      "zh": "蒜炒到发黄发焦，会发苦。"
+    }
+  ],
+  "storage": {
+    "vi": "Nguồn không ghi cách bảo quản; nên để nguội, đậy kín cho vào tủ lạnh và ăn trong 1–2 ngày.",
+    "zh": "原食谱没写保存方法；建议放凉后密封冷藏，一两天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "ghee",
+      "with": {
+        "vi": "Dầu ăn chịu nhiệt (món chay hoàn toàn)",
+        "zh": "耐高温的食用油（做纯素版）"
+      }
+    },
+    {
+      "id": "tomato",
+      "with": {
+        "vi": "Cà chua hộp đã gọt vỏ hoặc cắt hạt lựu",
+        "zh": "去皮或切丁的番茄罐头"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 1,
+    "lonely": 2,
+    "sad": 2,
+    "tired": 1,
+    "try_new": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Dal Tadka Recipe",
+    "publisher": "Swasthi's Recipes (Swasthi Shreekanth)",
+    "url": "https://www.indianhealthyrecipes.com/dal-tadka/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "orange"
+  ]
+}

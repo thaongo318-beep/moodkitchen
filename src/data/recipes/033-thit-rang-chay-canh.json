@@ -1,0 +1,200 @@
+{
+  "id": "thit-rang-chay-canh",
+  "name": {
+    "vi": "Thịt rang cháy cạnh",
+    "zh": "越式焦香炒五花肉"
+  },
+  "intlName": "Vietnamese caramelized pork belly",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thịt ba chỉ rang cho ra mỡ, xém cạnh rồi đảo với nước mắm, đường và hành, món đưa cơm của bữa cơm Bắc.",
+    "zh": "五花肉煸出油脂、边缘焦香，再和鱼露、白糖、洋葱一起翻炒，是越南北方家常的下饭菜。"
+  },
+  "prepMin": 5,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "pork_belly",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "loại có cả nạc và mỡ",
+        "zh": "肥瘦相间"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "băm",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái múi",
+        "zh": "切块"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt khúc",
+        "zh": "切段"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "garlic_powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "msg",
+      "amount": 0.33,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "3–4 thìa cà phê",
+        "zh": "3到4茶匙"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.33,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "chỉ một lớp mỏng",
+        "zh": "薄薄一层即可"
+      }
+    },
+    {
+      "id": "chili",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa thịt, thái miếng vừa ăn, ướp với muối, bột tỏi và bột ngọt (nếu dùng).",
+        "zh": "五花肉洗净切成适口的片，加盐、蒜粉和味精（可不放）腌一下。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Tráng một lớp dầu thật mỏng, cho thịt vào đảo sơ cho ra mỡ. Đậy nắp, để lửa vừa nhỏ khoảng 5 phút đến khi một mặt vàng, rồi lật cho vàng mặt còn lại.",
+        "zh": "锅里抹薄薄一层油，放入五花肉稍微翻炒出油。盖上锅盖，中小火煎约5分钟到一面金黄，再翻面把另一面煎黄。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Nếu ra nhiều mỡ thì múc bớt. Cho tỏi và hành tây vào phi thơm, nêm nước mắm, đường và tiêu, đảo cho thịt thấm.",
+        "zh": "如果出油太多就舀掉一些。下蒜末和洋葱炒香，加鱼露、白糖和胡椒粉，翻炒让肉入味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thả hành lá vào, đảo nhanh rồi tắt bếp. Thích cay thì thêm ớt thái lát.",
+        "zh": "放入葱段快速翻炒后关火。喜欢辣可以加辣椒片。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thái thịt mỏng vừa phải để cạnh dễ xém vàng.",
+      "zh": "肉片切得薄一点，边缘更容易煎得焦香。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cho nước mắm và đường quá sớm khi thịt chưa vàng, thịt sẽ bị ra nước và không xém cạnh.",
+      "zh": "肉还没煎黄就加鱼露和糖，肉会出水，煎不出焦边。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2–3 ngày, rang lại trên chảo.",
+    "zh": "密封冷藏可放2到3天，回锅炒一下即可。"
+  },
+  "substitutions": [
+    {
+      "id": "garlic_powder",
+      "with": {
+        "vi": "Thêm 1 tép tỏi băm",
+        "zh": "多放1瓣蒜末"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "tired": 1,
+    "no_motivation": 1,
+    "treat": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student",
+    "one_pot"
+  ],
+  "source": {
+    "title": "Thịt Heo Rang Cháy Cạnh",
+    "publisher": "Cookpad Vietnam (Dory)",
+    "url": "https://cookpad.com/vn/cong-thuc/16486651",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown"
+  ]
+}

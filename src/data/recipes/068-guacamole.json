@@ -1,0 +1,186 @@
+{
+  "id": "guacamole",
+  "name": {
+    "vi": "Sốt bơ Mexico (guacamole)",
+    "zh": "牛油果酱"
+  },
+  "intlName": "Guacamole",
+  "cuisine": "mx",
+  "dishType": "snack",
+  "description": {
+    "vi": "Bơ chín dầm thô với hành tím, cà chua, ngò, ớt jalapeño và nước cốt chanh, chấm cùng bánh snack ngô. Không cần bật bếp.",
+    "zh": "熟牛油果粗粗压碎，拌上红洋葱、番茄、香菜、墨西哥青辣椒和青柠汁，配玉米片蘸着吃，完全不用开火。"
+  },
+  "prepMin": 25,
+  "cookMin": 0,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "avocado",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "chín, bổ đôi",
+        "zh": "熟透的，对半切开"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 0.25,
+      "unit": "piece",
+      "note": {
+        "vi": "hành tây tím, băm nhỏ",
+        "zh": "红洋葱，切碎"
+      }
+    },
+    {
+      "id": "tomato",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "chín, thái nhỏ",
+        "zh": "熟番茄，切碎"
+      }
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "note": {
+        "vi": "vài nhánh, thái nhỏ",
+        "zh": "几根，切碎"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 2,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "ớt jalapeño xanh, băm nhỏ",
+        "zh": "墨西哥青辣椒，切碎"
+      }
+    },
+    {
+      "id": "lime",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "vắt lấy nước",
+        "zh": "挤汁"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "pinch",
+      "scale": "taste",
+      "note": {
+        "vi": "muối biển",
+        "zh": "海盐"
+      }
+    },
+    {
+      "id": "tortilla_chips",
+      "unit": "to_taste",
+      "note": {
+        "vi": "để chấm",
+        "zh": "蘸着吃"
+      }
+    }
+  ],
+  "tools": [
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Băm nhỏ riêng hành, cà chua, ngò và ớt. Trộn hành, cà chua và ngò với một nhúm muối; để ớt riêng.",
+        "zh": "洋葱、番茄、香菜和辣椒分别切碎。洋葱、番茄和香菜加一小撮盐拌匀，辣椒先放一边。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nạo thịt bơ vào bát, dùng nĩa dầm thô, giữ lại những miếng nhỏ chứ không nghiền mịn.",
+        "zh": "把牛油果肉挖进碗里，用叉子粗粗压碎，留一些小块，不要压成泥。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nhẹ tay trộn nước cốt chanh và hỗn hợp hành, cà chua vào bơ.",
+        "zh": "轻轻拌入青柠汁和洋葱番茄碎。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thêm ớt theo độ cay mong muốn, nêm thêm muối nếu cần. Ăn cùng bánh snack ngô.",
+        "zh": "按自己能吃的辣度加辣椒，需要的话再加点盐。配玉米片吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Mỗi quả jalapeño cay một khác, nên cho từ từ và nếm dần.",
+      "zh": "每个墨西哥青辣椒辣度都不一样，最好一点点加，边加边尝。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nghiền bơ quá mịn: mất đi độ thô vốn có của món.",
+      "zh": "牛油果压得太细：就没了牛油果酱该有的颗粒感。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi làm xong ăn ngay, vì bơ để lâu sẽ bị thâm.",
+    "zh": "最好现做现吃，牛油果放久了会氧化变黑。"
+  },
+  "substitutions": [
+    {
+      "id": "chili",
+      "with": {
+        "vi": "Ớt sừng xanh ít cay",
+        "zh": "不太辣的青尖椒"
+      }
+    },
+    {
+      "id": "tortilla_chips",
+      "with": {
+        "vi": "Bánh mì nướng giòn hoặc rau củ cắt que",
+        "zh": "烤脆的面包片或蔬菜条"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "try_new": 2,
+    "no_motivation": 2,
+    "no_appetite": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "no_cook",
+    "beginner"
+  ],
+  "source": {
+    "title": "Classic guacamole",
+    "publisher": "Good Food Middle East (Edson Diaz-Fuentes)",
+    "url": "https://www.bbcgoodfoodme.com/recipes/classic-guacamole",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "yellow"
+  ]
+}

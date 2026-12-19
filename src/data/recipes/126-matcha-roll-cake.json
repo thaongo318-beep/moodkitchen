@@ -1,0 +1,194 @@
+{
+  "id": "matcha-roll-cake",
+  "name": {
+    "vi": "Bánh cuộn trà xanh matcha",
+    "zh": "抹茶奶油卷"
+  },
+  "intlName": "Matcha Swiss roll",
+  "cuisine": "jp",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Cốt bánh bông lan matcha mỏng, mềm ẩm, cuộn với kem tươi matcha đánh bông. Thái lát thấy vòng xoắn xanh trắng đẹp mắt.",
+    "zh": "抹茶海绵蛋糕片薄而湿润，卷上打发的抹茶奶油，切开就是一圈圈绿白相间的漩涡。"
+  },
+  "prepMin": 90,
+  "cookMin": 12,
+  "restMin": 150,
+  "difficulty": "hard",
+  "servings": 8,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "trứng lớn, khoảng 50 g một quả không vỏ",
+        "zh": "大号鸡蛋，去壳每个约50克"
+      }
+    },
+    {
+      "id": "cake_flour",
+      "amount": 90,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 3/4 cup",
+        "zh": "约四分之三杯"
+      }
+    },
+    {
+      "id": "baking_powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "matcha",
+      "amount": 16,
+      "unit": "g",
+      "note": {
+        "vi": "12 g cho cốt bánh, 4 g cho kem",
+        "zh": "蛋糕体12克，奶油4克"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 120,
+      "unit": "g",
+      "note": {
+        "vi": "100 g cho cốt bánh (chia đôi), 1½ thìa canh cho kem",
+        "zh": "蛋糕体100克（分两半用），奶油用1.5汤匙"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 30,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa nguyên kem, hâm ấm",
+        "zh": "全脂牛奶，加热到温热"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 180,
+      "unit": "ml",
+      "note": {
+        "vi": "để lạnh",
+        "zh": "冷藏过的"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mold",
+    "mixer",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 190°C (lò có quạt giảm 15°C). Lót giấy nến khay 38 × 25 cm. Tách trứng: lòng trắng để tủ lạnh, lòng đỏ để nhiệt độ phòng.",
+        "zh": "烤箱预热190°C（热风烤箱降15°C）。38×25厘米的烤盘铺油纸。分离鸡蛋：蛋白放冰箱，蛋黄放室温。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rây chung bột mì, bột nở và 12 g matcha ba lần cho matcha không vón.",
+        "zh": "低筋面粉、泡打粉和12克抹茶一起过筛三次，防止抹茶结块。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh lòng đỏ với 50 g đường đến khi hỗn hợp nở gấp đôi, nhạt màu và chảy thành dải. Đánh lòng trắng lạnh đến khi sủi bọt, rắc dần 50 g đường còn lại, đánh đến bông cứng bóng mượt.",
+        "zh": "蛋黄加50克糖搅打到体积翻倍、颜色变浅、能划出纹路。冰蛋白打到起泡，分次加入剩下的50克糖，打到坚挺有光泽的硬性发泡。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn 1/3 lòng trắng vào lòng đỏ, rồi đổ hỗn hợp lòng đỏ vào phần lòng trắng còn lại, trộn nhẹ. Cho bột khô vào trộn vừa hết vệt bột, sau cùng trộn sữa ấm vào.",
+        "zh": "先把三分之一蛋白霜拌进蛋黄糊，再把蛋黄糊倒回剩下的蛋白霜里轻轻翻拌。加入粉类拌到看不见干粉，最后拌入温牛奶。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dàn đều bột ra khay, gõ nhẹ cho vỡ bọt khí. Nướng 10–12 phút đến khi tăm xiên ra sạch và mặt bánh đàn hồi; lấy ra thả khay xuống bàn một lần cho bánh khỏi co.",
+        "zh": "面糊在烤盘里抹平，轻震出气泡。烤10到12分钟，牙签插入拔出干净、表面有弹性即可；出炉后把烤盘往台面上震一下，防止回缩。"
+      },
+      "timerSec": 720
+    },
+    {
+      "text": {
+        "vi": "Khi bánh còn nóng, lật ra tờ giấy nến khác, bóc giấy lót, lật lại cho mặt nâu lên trên và cắt xéo khoảng 1,3 cm ở một đầu. Cuộn bánh cùng giấy từ đầu còn lại, đặt mối nối xuống dưới trên giá, phủ khăn để nguội khoảng 30 phút.",
+        "zh": "趁热把蛋糕倒扣在另一张油纸上，撕掉底部油纸，再翻回上色面朝上，把一头斜切掉约1.3厘米。从另一头连着油纸卷起来，接口朝下放在晾架上，盖上毛巾放凉约30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Đánh kem tươi với 1½ thìa canh đường và 4 g matcha đến khi kem chắc, phết được. Mở cuộn bánh, phết kem chừa mép 1,3 cm, phần cuối phết mỏng hơn.",
+        "zh": "淡奶油加1.5汤匙糖和4克抹茶打发到能抹开的硬度。展开蛋糕卷，抹上奶油，四周留1.3厘米，收尾那端抹薄一点。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cuộn chặt lại, mối nối ở dưới, bọc giấy nến xoắn hai đầu và để tủ lạnh ít nhất 2 tiếng. Cắt bỏ 1,3 cm mỗi đầu rồi thái lát.",
+        "zh": "重新卷紧，接口朝下，用油纸包好两头拧紧，冷藏至少2小时。切掉两头各1.3厘米，再切片。"
+      },
+      "timerSec": 7200
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bột khô và sữa cho vào sau cùng, trộn vừa đủ là dừng; trộn quá tay bánh sẽ chai.",
+      "zh": "粉类和牛奶最后加，拌匀就停手；拌过头蛋糕会发实。"
+    },
+    {
+      "vi": "Ở một mình thì cắt khoanh vừa ăn, phần còn lại bọc kín để tủ lạnh ăn dần trong 3 ngày.",
+      "zh": "一个人吃就切一块，剩下的包好冷藏，3天内慢慢吃。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nướng quá lâu: bánh khô và nứt khi cuộn.",
+      "zh": "烤过头：蛋糕发干，一卷就裂。"
+    }
+  ],
+  "storage": {
+    "vi": "Bọc lại bằng màng bọc thực phẩm, để tủ lạnh tối đa 3 ngày.",
+    "zh": "用保鲜膜包好冷藏，最多放3天。"
+  },
+  "substitutions": [],
+  "moods": {
+    "treat": 3,
+    "happy": 3,
+    "try_new": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "hot",
+    "cool",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "colors": [
+    "green",
+    "white"
+  ],
+  "source": {
+    "title": "Matcha Swiss Roll (Roll Cake) 抹茶ロールケーキ",
+    "publisher": "Just One Cookbook",
+    "url": "https://www.justonecookbook.com/matcha-swiss-roll/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

@@ -1,0 +1,216 @@
+{
+  "id": "suon-xao-chua-ngot",
+  "name": {
+    "vi": "Sườn xào chua ngọt",
+    "zh": "越式糖醋排骨"
+  },
+  "intlName": "Vietnamese sweet and sour pork ribs",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Sườn non chiên vàng rồi rim với nước mắm, đường, chanh và tương ớt đến khi sốt sệt bám đều.",
+    "zh": "猪小排先炸至金黄，再用鱼露、白糖、青柠汁和辣椒酱收汁，酱汁浓稠挂满排骨。"
+  },
+  "prepMin": 15,
+  "cookMin": 45,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_ribs",
+      "amount": 800,
+      "unit": "g",
+      "note": {
+        "vi": "chặt miếng vừa ăn",
+        "zh": "剁成适口小块"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "lime",
+      "amount": 5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nước cốt",
+        "zh": "挤汁"
+      }
+    },
+    {
+      "id": "chili_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "shallot",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "tapioca_starch",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ để chiên sườn",
+        "zh": "足够煎炸排骨的量"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste",
+      "note": {
+        "vi": "để rửa sườn",
+        "zh": "用来清洗排骨"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa sườn với nước muối loãng, chần trong nước sôi khoảng 4 phút, xả lại nước sạch và để thật ráo.",
+        "zh": "排骨用淡盐水洗净，放进开水里焯约4分钟，再用清水冲洗，彻底沥干。"
+      },
+      "timerSec": 240
+    },
+    {
+      "text": {
+        "vi": "Pha sốt: khuấy đường, nước mắm, nước, nước cốt chanh và tương ớt đến khi đường tan.",
+        "zh": "调酱汁：把白糖、鱼露、清水、青柠汁和辣椒酱搅拌到糖完全化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn sườn với hạt nêm và bột năng cho áo đều.",
+        "zh": "排骨加入鸡精和木薯淀粉，抓匀让每块都裹上一层。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu ở lửa vừa lớn, chiên sườn đến khi vàng đều hai mặt rồi vớt ra để ráo dầu.",
+        "zh": "中大火热油，把排骨煎炸到两面金黄，捞出沥油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chắt bớt dầu, chỉ để lại khoảng 2 thìa canh. Phi thơm hành tím và tỏi, đổ sốt vào đun sôi.",
+        "zh": "把锅里的油倒出，只留约2汤匙。下红葱头末和蒜末炒香，倒入酱汁煮开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho sườn vào, hạ lửa vừa, đảo đều đến khi sốt sệt lại và bám vào sườn. Gần cuối đảo liên tục để sốt không cháy. Ăn với cơm nóng.",
+        "zh": "放入排骨，转中火翻炒，直到酱汁变稠裹在排骨上。快收汁时要不停翻动，以免糊锅。配热米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Sườn phải ráo nước trước khi chiên để dầu không bắn.",
+      "zh": "排骨下锅前一定要沥干，免得溅油。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Rời bếp khi đang rim: đường trong sốt cháy rất nhanh.",
+      "zh": "收汁时离开灶台，酱汁里的糖很快就会烧糊。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2–3 ngày, hâm lại bằng chảo.",
+    "zh": "密封冷藏可放2到3天，用锅回热。"
+  },
+  "substitutions": [
+    {
+      "id": "tapioca_starch",
+      "with": {
+        "vi": "Bột bắp",
+        "zh": "玉米淀粉"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "with": {
+        "vi": "Một chút muối",
+        "zh": "少许盐"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "treat": 2,
+    "happy": 2,
+    "sad": 1
+  },
+  "weather": [
+    "rainy",
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Sườn xào chua ngọt",
+    "publisher": "Cookpad Vietnam (Kim Dung)",
+    "url": "https://cookpad.com/vn/cong-thuc/16885496",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "red"
+  ]
+}

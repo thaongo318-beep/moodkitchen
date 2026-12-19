@@ -1,0 +1,149 @@
+{
+  "id": "banana-pancakes",
+  "name": {
+    "vi": "Bánh pancake chuối",
+    "zh": "香蕉松饼"
+  },
+  "intlName": "Banana pancakes",
+  "cuisine": "other",
+  "dishType": "snack",
+  "description": {
+    "vi": "Bánh nhỏ chỉ từ chuối chín và trứng, không cần bột mì, làm xong trong 15 phút.",
+    "zh": "只用熟香蕉和鸡蛋做的小松饼，不用面粉，15分钟就能做好。"
+  },
+  "prepMin": 7,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "banana",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "quả to, chín",
+        "zh": "大个，熟透"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "baking_powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "cinnamon",
+      "amount": 0.25,
+      "unit": "tsp",
+      "optional": true,
+      "note": {
+        "vi": "quế bột",
+        "zh": "肉桂粉"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "một lớp thật mỏng",
+        "zh": "薄薄一层"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Dầm nhuyễn chuối trong bát, đập trứng vào, thêm bột nở và quế rồi khuấy thật đều.",
+        "zh": "香蕉在碗里压成泥，打入鸡蛋，加泡打粉和肉桂粉搅拌均匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng chảo chống dính ở lửa vừa, tráng một lớp dầu thật mỏng.",
+        "zh": "不粘锅中火烧热，抹一层很薄的油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Múc mỗi lần khoảng 1 thìa canh bột vào chảo, chiên 1–2 phút đến khi mặt dưới vàng và mặt trên nổi bọt thì lật, chiên thêm khoảng 1 phút.",
+        "zh": "每次舀约1汤匙面糊下锅，煎1到2分钟，底面金黄、表面冒小泡时翻面，再煎约1分钟。"
+      },
+      "timerSec": 150
+    },
+    {
+      "text": {
+        "vi": "Làm tiếp đến hết bột, được khoảng 10 chiếc nhỏ. Ăn với trái cây hoặc sữa chua.",
+        "zh": "重复直到面糊用完，大约能做10个小松饼。可配水果或酸奶。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Chuối càng chín bánh càng ngọt, không cần thêm đường.",
+      "zh": "香蕉越熟松饼越甜，不用另外加糖。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ bánh quá to sẽ khó lật vì bột không có bột mì.",
+      "zh": "面糊里没有面粉，饼摊太大会很难翻面。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; thừa thì giữ tủ lạnh 1 ngày.",
+    "zh": "现做现吃最好，剩下的冷藏1天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "cinnamon",
+      "with": {
+        "vi": "Bỏ qua",
+        "zh": "不放"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 2,
+    "happy": 2,
+    "tired": 1,
+    "no_motivation": 1,
+    "sad": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Banana pancakes",
+    "publisher": "World Cancer Research Fund (Sarah Drabble)",
+    "url": "https://www.wcrf.org/living-well/eating-well/recipes/banana-pancakes",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown",
+    "yellow"
+  ]
+}

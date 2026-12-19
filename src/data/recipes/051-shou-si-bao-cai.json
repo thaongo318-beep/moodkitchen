@@ -1,0 +1,198 @@
+{
+  "id": "shou-si-bao-cai",
+  "name": {
+    "vi": "Bắp cải xé tay xào ớt khô",
+    "zh": "手撕包菜"
+  },
+  "intlName": "Hand-torn cabbage stir-fry",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Bắp cải xé bằng tay, xào thật nhanh với hoa tiêu, gừng tỏi và ớt khô, thêm chút giấm cho vị chua nhẹ; vài phút là có món.",
+    "zh": "包菜用手撕成小片，和花椒、姜蒜、干辣椒一起大火快炒，最后点一点醋，酸辣脆爽，几分钟就能上桌。"
+  },
+  "prepMin": 5,
+  "cookMin": 2,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sichuan_pepper",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguyên hạt",
+        "zh": "整粒"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát",
+        "zh": "切片"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "3 lát",
+        "zh": "3片"
+      }
+    },
+    {
+      "id": "dried_chili",
+      "amount": 6,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "hoặc ớt tươi",
+        "zh": "也可以用鲜辣椒"
+      }
+    },
+    {
+      "id": "cabbage",
+      "amount": 250,
+      "unit": "g",
+      "note": {
+        "vi": "xé miếng nhỏ, bỏ cuống cứng",
+        "zh": "撕成小片，去掉硬梗"
+      }
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "unit": "pinch"
+    },
+    {
+      "id": "sugar",
+      "unit": "pinch"
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Xé bắp cải thành miếng nhỏ, bỏ phần cuống cứng. Bày sẵn mọi nguyên liệu cạnh bếp vì món này xào rất nhanh.",
+        "zh": "包菜用手撕成小片，把硬梗去掉。所有材料都放在手边，因为炒起来非常快。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho dầu và hoa tiêu vào chảo nguội, bật lửa lớn, đun đến khi dậy mùi thơm nhưng không để cháy, rồi vớt hoa tiêu ra.",
+        "zh": "冷锅倒油，放入花椒，开大火加热到出香味，别炸糊，然后把花椒捞出来。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phi nhanh gừng, tỏi và ớt khô trong dầu, rồi cho bắp cải vào xào.",
+        "zh": "下姜片、蒜片和干辣椒快速爆香，接着放入包菜翻炒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi bắp cải vừa mềm, nêm xì dầu đen, xì dầu, giấm đen, muối và đường.",
+        "zh": "包菜炒软后，加入老抽、生抽、陈醋、盐和白糖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đảo thêm khoảng 20 giây rồi múc ra ăn nóng.",
+        "zh": "再翻炒约20秒，趁热出锅。"
+      },
+      "timerSec": 20
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Xé bằng tay giúp dễ bỏ cuống cứng, lá lại không dính vào nhau khi xào.",
+      "zh": "用手撕更容易去掉硬梗，叶片炒的时候也不会粘成一团。"
+    },
+    {
+      "vi": "Bắp cải dẹt là loại hợp nhất; bắp cải trái tim (đầu nhọn) cũng dùng được.",
+      "zh": "最好用扁圆的平包菜，尖头包菜也不错。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào quá lâu làm bắp cải ra nước và mềm nhũn.",
+      "zh": "炒太久包菜会出水，变得软塌塌的。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay sau khi xào để rau còn giòn.",
+    "zh": "最好现炒现吃，才能保持脆爽。"
+  },
+  "substitutions": [
+    {
+      "id": "dried_chili",
+      "with": {
+        "vi": "Ớt tươi",
+        "zh": "鲜辣椒"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 2,
+    "tired": 2,
+    "no_motivation": 2,
+    "irritated": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Chinese cabbage stir-fry, two ways (手撕包菜)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/chinese-cabbage-stir-fry/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "red"
+  ]
+}

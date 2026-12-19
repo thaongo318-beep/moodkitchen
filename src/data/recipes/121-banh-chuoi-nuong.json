@@ -1,0 +1,201 @@
+{
+  "id": "banh-chuoi-nuong",
+  "name": {
+    "vi": "Bánh chuối nướng",
+    "zh": "越南烤香蕉蛋糕"
+  },
+  "intlName": "Banh chuoi nuong (Vietnamese baked banana bread pudding)",
+  "cuisine": "vn",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Bánh mì sandwich ngâm nước cốt dừa và sữa đặc, trộn chuối chín rồi nướng đến khi chuối trên mặt ngả màu caramel. Ăn lạnh, mềm dẻo và thơm mùi dừa.",
+    "zh": "吐司片泡进椰浆和炼乳里，拌入熟香蕉后入烤箱，烤到表面的香蕉片焦糖化。冷藏后吃，软糯带椰香。"
+  },
+  "prepMin": 15,
+  "cookMin": 45,
+  "restMin": 225,
+  "difficulty": "easy",
+  "servings": 5,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "banana",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "đã bóc vỏ, thái lát",
+        "zh": "去皮后的重量，切片"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "2–3 thìa canh tùy độ ngọt của chuối",
+        "zh": "2到3汤匙，看香蕉甜度"
+      }
+    },
+    {
+      "id": "rum",
+      "amount": 2,
+      "unit": "tbsp",
+      "optional": true
+    },
+    {
+      "id": "condensed_milk",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "unit": "pinch"
+    },
+    {
+      "id": "coconut_cream",
+      "amount": 240,
+      "unit": "ml",
+      "note": {
+        "vi": "nước cốt dừa",
+        "zh": "椰浆"
+      }
+    },
+    {
+      "id": "bread",
+      "amount": 6,
+      "unit": "piece",
+      "note": {
+        "vi": "bánh mì sandwich, cắt bỏ viền",
+        "zh": "吐司片，切掉四边"
+      }
+    },
+    {
+      "id": "butter",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "đun chảy; thêm chút bơ để quét khuôn",
+        "zh": "化开；另留一点抹模具"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mold",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trộn chuối thái lát với đường và rum (nếu dùng), để tủ lạnh ít nhất 30 phút.",
+        "zh": "香蕉片加白糖和朗姆酒（可不放）拌匀，放冰箱腌至少30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Khuấy sữa đặc và một nhúm muối vào nước cốt dừa cho tan.",
+        "zh": "把炼乳和一小撮盐放进椰浆里搅拌化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xé bánh mì thành miếng nhỏ, ngâm vào hỗn hợp nước cốt dừa khoảng 15 phút cho mềm.",
+        "zh": "吐司撕成小块，泡进椰浆混合液里约15分钟，泡软。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Nhẹ tay trộn khoảng 2/3 số chuối vào bánh mì. Đổ vào khuôn đã quét bơ, dàn phẳng mặt rồi xếp phần chuối còn lại lên trên.",
+        "zh": "把约三分之二的香蕉片轻轻拌进面包糊里。倒入抹好黄油的烤盘，抹平表面，再把剩下的香蕉片铺在上面。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng 175°C chỉ bật lửa dưới trong 15 phút, sau đó quét bơ chảy lên mặt bánh.",
+        "zh": "烤箱175°C只开下火烤15分钟，取出在表面刷一层黄油。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Bật cả lửa trên và dưới, nướng thêm khoảng 30 phút đến khi chuối trên mặt ngả màu caramel và viền bánh vàng nâu.",
+        "zh": "改上下火，再烤约30分钟，烤到表面香蕉焦糖化、边缘金黄。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Để bánh nguội hẳn rồi cho vào tủ lạnh vài tiếng hoặc qua đêm cho bánh se lại. Cắt miếng, ăn lạnh.",
+        "zh": "完全放凉后冷藏几个小时或过夜，让蛋糕定型。切块冰着吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Muốn làm ít cho một người, chia đôi mọi nguyên liệu (250 g chuối, 3 lát bánh mì, 120 ml nước cốt dừa) và dùng khuôn nhỏ hơn; công thức không có trứng nên chia rất dễ.",
+      "zh": "一个人吃可以全部减半（香蕉250克、吐司3片、椰浆120毫升），换小一点的烤盘；这个配方不放鸡蛋，减量很方便。"
+    },
+    {
+      "vi": "Chuối càng chín càng ngọt thơm, khi đó có thể giảm bớt đường.",
+      "zh": "香蕉越熟越香甜，可以相应少放点糖。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cắt bánh khi còn ấm: bánh chưa se nên bị nhão, khó ra miếng.",
+      "zh": "趁热切：还没定型，软塌塌的切不成块。"
+    }
+  ],
+  "storage": {
+    "vi": "Đậy kín để ngăn mát tủ lạnh, dùng trong 7–10 ngày.",
+    "zh": "盖好冷藏，7到10天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "rum",
+      "with": {
+        "vi": "Bỏ qua, bánh vẫn ngon",
+        "zh": "不放也一样好吃"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "treat": 2,
+    "sad": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "leftovers",
+    "solo"
+  ],
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "source": {
+    "title": "Bánh chuối nướng – Baked banana cake/pudding",
+    "publisher": "Helen's Recipes (Helen Le)",
+    "url": "https://helenrecipes.com/recipe-48-banh-chuoi-nuong-baked-banana-cakepudding",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

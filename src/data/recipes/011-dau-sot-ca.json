@@ -1,0 +1,178 @@
+{
+  "id": "dau-sot-ca",
+  "name": {
+    "vi": "Đậu hũ sốt cà chua",
+    "zh": "越南番茄汁豆腐"
+  },
+  "intlName": "Vietnamese tofu in tomato sauce",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Đậu chiên vàng rim trong sốt cà chua mặn ngọt, món chay quen thuộc trong mâm cơm nhà.",
+    "zh": "炸至金黄的豆腐裹上咸甜的番茄汁，是越南家常饭桌上常见的素菜。"
+  },
+  "prepMin": 7,
+  "cookMin": 30,
+  "restMin": 10,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "firm_tofu",
+      "amount": 400,
+      "unit": "g",
+      "note": {
+        "vi": "hoặc đậu chiên sẵn",
+        "zh": "也可用现成的炸豆腐"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ để chiên ngập đậu",
+        "zh": "足够炸豆腐的量"
+      }
+    },
+    {
+      "id": "tomato",
+      "amount": 340,
+      "unit": "g",
+      "note": {
+        "vi": "chín đỏ",
+        "zh": "选熟透的"
+      }
+    },
+    {
+      "id": "tomato_paste",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece"
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cắt đậu thành miếng vừa ăn, xếp lên khăn sạch, đặt một chiếc đĩa có vật nặng lên trên 5–10 phút cho ráo nước.",
+        "zh": "豆腐切成适口的块，铺在干净的毛巾上，上面压一个放了重物的盘子，静置5到10分钟沥干水分。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Đun dầu khoảng 150 °C. Chiên mỗi lần 4–6 miếng, đảo ngay khi thả vào để đậu không dính, chiên đến khi vàng đều rồi vớt ra giấy thấm dầu.",
+        "zh": "油烧至约150°C，每次放入4到6块，下锅后立刻拨动以免粘连，炸到表面金黄后捞出，放在吸油纸上。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cà chua cắt miếng vừa ăn. Cho cà chua, cà chua cô đặc, nước mắm, đường và nước vào một nồi nhỏ, đun sôi rồi hạ lửa vừa, nấu khoảng 10 phút cho cà chua chín mềm.",
+        "zh": "西红柿切成小块。把西红柿、番茄膏、鱼露、白糖和清水放进小锅，煮开后转中小火，煮约10分钟至西红柿软烂。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Nếm sốt: nhạt thì thêm chút cà chua cô đặc hoặc đường, đặc hay mặn quá thì thêm nước. Sốt nên hơi đậm vì ăn cùng cơm.",
+        "zh": "尝一下酱汁：味道淡就加一点番茄膏或糖，太稠太咸就加水。酱汁偏咸一点，配米饭正好。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho đậu vào, đảo nhẹ cho thấm sốt, đun thêm khoảng 2 phút. Rắc hành lá thái nhỏ và ăn với cơm.",
+        "zh": "放入炸好的豆腐，轻轻翻动让豆腐裹满酱汁，再煮约2分钟。撒上葱花，配米饭食用。"
+      },
+      "timerSec": 120
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng nồi nhỏ để sốt ngập đậu, đậu thấm vị nhanh hơn.",
+      "zh": "用小一点的锅，酱汁能没过豆腐，更容易入味。"
+    },
+    {
+      "vi": "Tác giả nguồn có ghi chú đã tăng nước mắm lên 5 thìa cà phê, nhưng danh sách nguyên liệu vẫn ghi 3. Hãy bắt đầu với 3 rồi nếm thêm.",
+      "zh": "原作者备注说鱼露已加到5茶匙，但配料表仍写3茶匙。建议先放3茶匙，再按口味添加。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Không thấm khô đậu nên dầu bắn mạnh khi chiên.",
+      "zh": "豆腐没有吸干水分，下锅时油会溅得很厉害。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội, cho vào hộp kín, giữ tủ lạnh 2 ngày. Hâm lại trên bếp với chút nước.",
+    "zh": "放凉后装入密封盒冷藏，可保存2天。加少许水在灶上回热即可。"
+  },
+  "substitutions": [
+    {
+      "id": "fish_sauce",
+      "with": {
+        "vi": "Xì dầu, nếu muốn món thuần chay",
+        "zh": "生抽（想做纯素可替换）"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "sad": 2,
+    "lonely": 2,
+    "tired": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Vietnamese Tofu with Tomato Sauce (Đậu Sốt Cà Chua)",
+    "publisher": "Hungry Huy (Huy Vu)",
+    "url": "https://www.hungryhuy.com/how-to-make-dau-sot-ca-vietnamese-tofu-with-tomato-sauce/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "red",
+    "yellow"
+  ]
+}

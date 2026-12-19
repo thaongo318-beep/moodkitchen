@@ -1,0 +1,123 @@
+[
+  {
+    "id": "happy",
+    "label": {
+      "vi": "Vui vẻ",
+      "zh": "开心"
+    },
+    "when": {
+      "vi": "đang vui",
+      "zh": "心情好"
+    }
+  },
+  {
+    "id": "sad",
+    "label": {
+      "vi": "Buồn",
+      "zh": "难过"
+    },
+    "when": {
+      "vi": "đang buồn",
+      "zh": "心情低落"
+    }
+  },
+  {
+    "id": "stressed",
+    "label": {
+      "vi": "Căng thẳng",
+      "zh": "压力大"
+    },
+    "when": {
+      "vi": "căng thẳng",
+      "zh": "压力大"
+    }
+  },
+  {
+    "id": "tired",
+    "label": {
+      "vi": "Mệt mỏi",
+      "zh": "疲惫"
+    },
+    "when": {
+      "vi": "mệt mỏi",
+      "zh": "疲惫"
+    }
+  },
+  {
+    "id": "no_appetite",
+    "label": {
+      "vi": "Chán ăn",
+      "zh": "没胃口"
+    },
+    "when": {
+      "vi": "chán ăn",
+      "zh": "没胃口"
+    }
+  },
+  {
+    "id": "irritated",
+    "label": {
+      "vi": "Khó chịu",
+      "zh": "烦躁"
+    },
+    "when": {
+      "vi": "khó chịu trong người",
+      "zh": "烦躁"
+    }
+  },
+  {
+    "id": "lonely",
+    "label": {
+      "vi": "Cô đơn",
+      "zh": "孤单"
+    },
+    "when": {
+      "vi": "thấy cô đơn",
+      "zh": "觉得孤单"
+    }
+  },
+  {
+    "id": "treat",
+    "label": {
+      "vi": "Muốn tự thưởng",
+      "zh": "想犒劳自己"
+    },
+    "when": {
+      "vi": "muốn tự thưởng",
+      "zh": "想犒劳自己"
+    }
+  },
+  {
+    "id": "homesick",
+    "label": {
+      "vi": "Nhớ nhà",
+      "zh": "想家"
+    },
+    "when": {
+      "vi": "nhớ nhà",
+      "zh": "想家"
+    }
+  },
+  {
+    "id": "no_motivation",
+    "label": {
+      "vi": "Không có hứng nấu",
+      "zh": "不想下厨"
+    },
+    "when": {
+      "vi": "không có hứng nấu",
+      "zh": "不想下厨"
+    }
+  },
+  {
+    "id": "try_new",
+    "label": {
+      "vi": "Muốn thử món mới",
+      "zh": "想尝鲜"
+    },
+    "when": {
+      "vi": "muốn thử món mới",
+      "zh": "想尝鲜"
+    }
+  }
+]

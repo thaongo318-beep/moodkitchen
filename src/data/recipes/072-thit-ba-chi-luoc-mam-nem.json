@@ -1,0 +1,168 @@
+{
+  "id": "thit-ba-chi-luoc-mam-nem",
+  "name": {
+    "vi": "Thịt ba chỉ luộc chấm mắm nêm",
+    "zh": "越式白切五花肉蘸鱼酱"
+  },
+  "intlName": "Vietnamese boiled pork belly with fermented anchovy dip",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Ba chỉ luộc trong nước có hành phi, nước mắm và hạt nêm cho đậm, thái mỏng chấm mắm nêm.",
+    "zh": "五花肉放进加了炸红葱头、鱼露和鸡精的水里煮熟，肉有底味，切薄片蘸越南鱼酱吃。"
+  },
+  "prepMin": 5,
+  "cookMin": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_belly",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "để nguyên miếng",
+        "zh": "整块"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "đập dập hoặc thái lát",
+        "zh": "拍扁或切片"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "mam_nem",
+      "amount": 100,
+      "unit": "ml",
+      "note": {
+        "vi": "nguồn ghi 1 chén nhỏ, dùng để chấm",
+        "zh": "原食谱写一小碗，用来蘸"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ ngập thịt",
+        "zh": "没过肉"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Chần thịt qua nước sôi rồi rửa lại cho sạch.",
+        "zh": "五花肉先放进开水里焯一下，捞出冲洗干净。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phi thơm hành tím với ít dầu, đổ nước vào đun sôi. Thả thịt vào, nêm nước mắm và hạt nêm.",
+        "zh": "锅里放少许油，把红葱头炒香，加水烧开。放入五花肉，加鱼露和鸡精调味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Luộc khoảng 15 phút đến khi thịt chín, vớt ra để nguội.",
+        "zh": "煮约15分钟到肉熟透，捞出放凉。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Thái thịt thành lát vừa ăn, xếp ra đĩa, đặt chén mắm nêm ở giữa để chấm.",
+        "zh": "把肉切成适口的薄片摆盘，鱼酱盛小碗放在中间蘸着吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Để thịt nguội bớt rồi mới thái, miếng thịt sẽ không bị nát.",
+      "zh": "肉稍微放凉再切，切片更整齐不易散。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Luộc lửa quá lớn suốt thời gian: thịt dễ co và khô.",
+      "zh": "全程大火猛煮，肉容易缩紧发柴。"
+    }
+  ],
+  "storage": {
+    "vi": "Thịt luộc để nguyên miếng trong hộp kín, giữ tủ lạnh 2 ngày; mắm nêm đậy kín để riêng.",
+    "zh": "煮好的肉整块密封冷藏可放2天；鱼酱另外盖好单独存放。"
+  },
+  "substitutions": [
+    {
+      "id": "mam_nem",
+      "with": {
+        "vi": "Nước mắm pha tỏi ớt",
+        "zh": "加蒜和辣椒调好的鱼露蘸汁"
+      }
+    },
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Thịt nạc dăm hoặc nạc vai",
+        "zh": "猪颈肉或梅花肉"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "no_motivation": 2,
+    "tired": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "one_pot"
+  ],
+  "source": {
+    "title": "Thịt Ba Chỉ Luộc Chấm Mắm Nêm",
+    "publisher": "Cookpad Vietnam (Emily Luu)",
+    "url": "https://cookpad.com/vn/cong-thuc/17041735",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "pink"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "carrot-cake",
+  "name": {
+    "vi": "Bánh cà rốt",
+    "zh": "胡萝卜蛋糕"
+  },
+  "intlName": "Carrot cake",
+  "cuisine": "us",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "brown",
+    "white",
+    "orange"
+  ],
+  "description": {
+    "vi": "Bánh cà rốt hai tầng thơm quế, nhục đậu khấu và vỏ cam, có nho khô và hạt óc chó, kẹp và phủ kem cream cheese béo mịn.",
+    "zh": "双层胡萝卜蛋糕，带肉桂、肉豆蔻和橙皮的香气，加了葡萄干和核桃，中间和表面抹上顺滑的奶油奶酪霜。"
+  },
+  "prepMin": 35,
+  "cookMin": 30,
+  "restMin": 60,
+  "difficulty": "easy",
+  "servings": 12,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "oil",
+      "amount": 235,
+      "unit": "ml",
+      "note": {
+        "vi": "dầu thực vật; thêm chút để tráng khuôn",
+        "zh": "植物油；另备少许抹模具"
+      }
+    },
+    {
+      "id": "yogurt",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "egg",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "loại to",
+        "zh": "大个的"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "orange",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "chỉ bào lấy vỏ",
+        "zh": "只擦取表皮屑"
+      }
+    },
+    {
+      "id": "self_raising_flour",
+      "amount": 265,
+      "unit": "g"
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 335,
+      "unit": "g",
+      "note": {
+        "vi": "đường nâu muscovado loại nhạt màu",
+        "zh": "浅色黑糖（muscovado）"
+      }
+    },
+    {
+      "id": "cinnamon",
+      "amount": 2.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "quế bột",
+        "zh": "肉桂粉"
+      }
+    },
+    {
+      "id": "nutmeg",
+      "unit": "to_taste",
+      "note": {
+        "vi": "¼ hạt, bào mịn",
+        "zh": "四分之一颗，擦成细末"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "pinch"
+    },
+    {
+      "id": "carrot",
+      "amount": 265,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 3 củ, bào sợi",
+        "zh": "约3根，擦丝"
+      }
+    },
+    {
+      "id": "raisins",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "walnuts",
+      "amount": 100,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "óc chó hoặc hồ đào, cắt thô",
+        "zh": "核桃或碧根果，粗切"
+      }
+    },
+    {
+      "id": "butter",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "nguồn dùng bơ hơi mặn, để mềm",
+        "zh": "原食谱用微咸黄油，软化"
+      }
+    },
+    {
+      "id": "powdered_sugar",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "cream_cheese",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "loại nguyên béo",
+        "zh": "全脂的"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "bowl",
+    "grater",
+    "mold"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 180°C (160°C nếu có quạt). Tráng dầu và lót giấy nến đáy, thành của hai khuôn tròn 20 cm.",
+        "zh": "烤箱预热到180°C（热风160°C）。两个20厘米圆模抹油，底部和侧面都铺上油纸。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trong một bình, đánh đều dầu, sữa chua, trứng, vani và vỏ cam. Trong một bát lớn, trộn bột mì, đường nâu, quế, nhục đậu khấu và một nhúm muối; bóp tan các cục đường vón.",
+        "zh": "在量杯里把油、酸奶、鸡蛋、香草精和橙皮屑搅匀。另取大碗，混合面粉、黑糖、肉桂粉、肉豆蔻和一小撮盐，用手指把结块的糖捏散。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ phần ướt vào phần khô, thêm cà rốt, nho khô và một nửa số hạt (nếu dùng), trộn đều rồi chia vào hai khuôn.",
+        "zh": "湿料倒进干料里，加入胡萝卜丝、葡萄干和一半坚果（如果用的话），拌匀后平分到两个模具里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng 25–30 phút đến khi xiên que vào giữa rút ra sạch; nếu còn dính bột ướt thì nướng thêm 5 phút rồi thử lại. Để bánh nguội hẳn trong khuôn.",
+        "zh": "烤25到30分钟，用竹签插入中心拔出来是干净的就好；如果还沾着湿面糊，再烤5分钟后重新测试。蛋糕留在模具里彻底晾凉。"
+      },
+      "timerSec": 1500
+    },
+    {
+      "text": {
+        "vi": "Làm kem: đánh bơ với đường bột đến khi mịn, cho một nửa cream cheese vào đánh đều, rồi cho phần còn lại từng chút một.",
+        "zh": "做奶酪霜：黄油和糖粉打到顺滑，先加一半奶油奶酪打匀，剩下的再一点一点加进去。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lấy bánh ra khỏi khuôn, phết một nửa kem lên một tầng rồi úp tầng kia lên. Phết phần kem còn lại lên mặt và rắc nốt phần hạt.",
+        "zh": "蛋糕脱模，一层抹上一半奶酪霜，再盖上另一层。剩下的奶酪霜抹在表面，撒上剩余的坚果。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Ăn ở nhiệt độ phòng ngon nhất, nên lấy bánh khỏi tủ lạnh một lúc trước khi ăn.",
+      "zh": "室温下吃最好吃，冷藏的蛋糕吃前先拿出来放一会儿。"
+    },
+    {
+      "vi": "Muốn làm một tầng cho ít người, có thể chia đôi mọi nguyên liệu (2 quả trứng) và dùng một khuôn 20 cm; nguồn không thử cách này nên hãy canh bánh bằng que thử.",
+      "zh": "想做一层少吃点，可以把所有材料减半（用2个鸡蛋），只用一个20厘米模具；原食谱没有试过这种做法，要用竹签测试来判断是否烤好。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ hết cream cheese vào một lần: kem dễ bị tách nước. Cho từng chút một sẽ giữ kem mịn.",
+      "zh": "奶油奶酪一次全倒进去：奶酪霜容易油水分离。一点一点加就能保持顺滑。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ trong tủ lạnh tối đa 5 ngày.",
+    "zh": "冷藏可保存最多5天。"
+  },
+  "substitutions": [
+    {
+      "id": "raisins",
+      "with": {
+        "vi": "Nho khô vàng (sultana)",
+        "zh": "无核小葡萄干（sultana）"
+      }
+    },
+    {
+      "id": "walnuts",
+      "with": {
+        "vi": "Hạt hồ đào (pecan), hoặc bỏ qua",
+        "zh": "碧根果，或者不放"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "homesick": 1,
+    "sad": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "autumn",
+    "winter",
+    "spring"
+  ],
+  "traits": [
+    "beginner",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Easy carrot cake",
+    "publisher": "BBC Good Food Middle East (Cassie Best)",
+    "url": "https://bbcgoodfoodme.com/recipes/carrot-cake",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

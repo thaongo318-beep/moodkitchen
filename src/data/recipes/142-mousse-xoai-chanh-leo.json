@@ -1,0 +1,183 @@
+{
+  "id": "mousse-xoai-chanh-leo",
+  "name": {
+    "vi": "Mousse xoài chanh leo phủ sữa chua mật ong",
+    "zh": "百香果芒果慕斯杯"
+  },
+  "intlName": "Mango passion fruit mousse",
+  "cuisine": "other",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Mousse xoài trộn nước chanh leo và kem tươi đánh bông, phủ một lớp sữa chua mật ong, làm trong 4 cốc nhỏ, chỉ cần tủ lạnh.",
+    "zh": "芒果泥加百香果汁和打发淡奶油做成慕斯，上面再铺一层蜂蜜酸奶，装成4小杯，只要冰箱就能凝固。"
+  },
+  "prepMin": 20,
+  "cookMin": 10,
+  "restMin": 270,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "mango",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "thịt xoài đã gọt, cắt hạt lựu",
+        "zh": "去皮后的果肉，切丁"
+      }
+    },
+    {
+      "id": "passion_fruit",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "milk",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "amount": 150,
+      "unit": "ml",
+      "note": {
+        "vi": "để lạnh",
+        "zh": "冷藏过的"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "3–4 thìa canh",
+        "zh": "3到4汤匙"
+      }
+    },
+    {
+      "id": "gelatin",
+      "amount": 6,
+      "unit": "g",
+      "note": {
+        "vi": "4 g (2 lá) cho mousse, 2 g (1 lá) cho lớp sữa chua",
+        "zh": "4克（2片）做慕斯，2克（1片）做酸奶层"
+      }
+    },
+    {
+      "id": "yogurt",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "honey",
+      "unit": "to_taste",
+      "scale": "taste"
+    }
+  ],
+  "tools": [
+    "bowl",
+    "pot",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm 2 lá gelatin (4 g) vào nước lạnh. Bổ đôi chanh leo, nạo ruột, trộn với 2–3 thìa nước rồi lọc lấy nước cốt.",
+        "zh": "2片吉利丁（4克）用冷水泡软。百香果对半切开挖出果肉，加2到3勺水拌开，过滤取汁。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xay xoài, nước chanh leo, sữa và đường đến khi mịn; nêm hơi ngọt hơn bình thường vì kem sẽ làm dịu vị.",
+        "zh": "芒果、百香果汁、牛奶和白糖一起打成细滑的果泥；甜度调得比平时略高，加了奶油后会变淡。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun hỗn hợp xoài lửa vừa đến khi lăn tăn sắp sôi thì tắt bếp. Vắt ráo gelatin cho vào, khuấy nhanh cho tan, đổ ra bát để nguội.",
+        "zh": "果泥中火加热到微微冒泡快要开时关火。挤干吉利丁放进去迅速搅化，倒进碗里放凉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để kem tươi trong tủ lạnh hoặc ngăn đá khoảng 5 phút rồi đánh đến khi sánh mềm, dừng trước khi kem cứng.",
+        "zh": "淡奶油放冷藏或冷冻约5分钟，再打到浓稠柔软的状态，在变硬之前停手。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Dùng phới dẹt trộn nhẹ phần xoài đã nguội vào kem đến khi đặc sánh, múc vào 4 cốc nhỏ. Để tủ lạnh khoảng 30 phút cho mặt se lại.",
+        "zh": "用刮刀把凉透的果泥轻轻翻拌进奶油里，拌到浓稠能舀起，装进4个小杯。冷藏约30分钟，让表面凝固。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Ngâm 1 lá gelatin (2 g) khoảng 15 phút, chắt bớt nước chỉ chừa 1–2 thìa, quay lò vi sóng khoảng 30 giây hoặc cách thủy cho tan hẳn.",
+        "zh": "1片吉利丁（2克）泡约15分钟，倒掉大部分水只留1到2勺，用微波炉加热约30秒或隔水加热至完全溶化。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Để sữa chua bớt lạnh, trộn mật ong vừa ăn, khuấy nhanh gelatin vào rồi rót nhẹ lên lớp mousse. Để tủ lạnh ít nhất 4 tiếng hoặc qua đêm, ăn lạnh.",
+        "zh": "酸奶回温一点，按口味拌入蜂蜜，迅速拌入吉利丁液，再轻轻倒在慕斯上。冷藏至少4小时或过夜，冰着吃。"
+      },
+      "timerSec": 14400
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Lớp mousse phải se mặt rồi mới đổ sữa chua; vội thì cho cốc vào ngăn đá một lúc.",
+      "zh": "慕斯表面凝固后再倒酸奶层；赶时间可以把杯子放进冷冻室一会儿。"
+    },
+    {
+      "vi": "Mỗi hãng gelatin lá nặng khác nhau, nên tính theo gam chứ không theo số lá.",
+      "zh": "不同牌子的吉利丁片重量不一样，按克数算，别按片数算。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đánh kem quá cứng: khi trộn với xoài dễ bị tách.",
+      "zh": "奶油打得太硬，和果泥拌的时候容易油水分离。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ lạnh trong tủ lạnh và ăn lạnh; trang gốc không ghi thời hạn nên ăn trong vài ngày.",
+    "zh": "放冰箱冷藏，冰着吃；原文没写保存期限，建议几天内吃完。"
+  },
+  "substitutions": [],
+  "moods": {
+    "treat": 3,
+    "happy": 3,
+    "try_new": 2,
+    "no_appetite": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer"
+  ],
+  "traits": [
+    "fridge_only",
+    "solo"
+  ],
+  "colors": [
+    "yellow",
+    "white"
+  ],
+  "source": {
+    "title": "Mousse xoài chanh leo & sữa chua mật ong",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/mousse-xoai-chanh-leo-sua-chua-mat-ong/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

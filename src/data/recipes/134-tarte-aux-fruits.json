@@ -1,0 +1,225 @@
+{
+  "id": "tarte-aux-fruits",
+  "name": {
+    "vi": "Tart hoa quả kiểu Pháp",
+    "zh": "法式水果塔"
+  },
+  "intlName": "Tarte aux fruits (fruit tart)",
+  "cuisine": "fr",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "red",
+    "yellow",
+    "green"
+  ],
+  "description": {
+    "vi": "Đế bánh bơ giòn nhẹ (pâte sucrée), lót kem trứng trộn kem tươi (crème diplomate) và xếp hoa quả tươi lên trên. Công thức làm 4 chiếc tart nhỏ 9–10 cm.",
+    "zh": "酥松的甜酥塔皮，填入卡仕达和打发奶油拌成的外交官奶油，再铺满新鲜水果。配方做4个直径9到10厘米的小塔。"
+  },
+  "prepMin": 40,
+  "cookMin": 30,
+  "restMin": 120,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "butter",
+      "amount": 140,
+      "unit": "g",
+      "note": {
+        "vi": "bơ lạt: 125 g để mềm ở nhiệt độ phòng cho đế, 15 g cho kem",
+        "zh": "无盐黄油：125克室温软化做塔皮，15克做奶油馅"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 115,
+      "unit": "g",
+      "note": {
+        "vi": "90 g (rây) cho đế, 15 g cho kem trứng, 10 g để đánh kem tươi",
+        "zh": "90克（过筛）做塔皮，15克做卡仕达，10克打发奶油用"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "½ thìa cho đế, ½ thìa cho kem",
+        "zh": "塔皮和奶油馅各半茶匙"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "1 quả nguyên (60–65 g cả vỏ) cho đế, 1 lòng đỏ cho kem",
+        "zh": "1个全蛋（带壳60到65克）做塔皮，1个蛋黄做卡仕达"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cornstarch",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "amount": 100,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa tươi nguyên kem không đường",
+        "zh": "无糖全脂牛奶"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 100,
+      "unit": "ml",
+      "note": {
+        "vi": "kem béo 35–40%",
+        "zh": "乳脂35%到40%的淡奶油"
+      }
+    },
+    {
+      "id": "strawberry",
+      "unit": "to_taste",
+      "note": {
+        "vi": "nguồn gợi ý dâu tây, mận, cam, đào, kiwi, chuối, táo",
+        "zh": "原食谱推荐草莓、李子、橙子、桃子、猕猴桃、香蕉、苹果"
+      }
+    },
+    {
+      "id": "kiwi",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "oven",
+    "mixer",
+    "bowl",
+    "pot",
+    "strainer",
+    "mold"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm đế: cắt bơ thành miếng nhỏ, đánh với 90 g đường đến khi mịn và quyện, không cần đánh bông. Đánh nhẹ quả trứng với ½ thìa vani rồi cho vào trộn đều.",
+        "zh": "做塔皮：黄油切小块，加90克糖搅打到顺滑融合即可，不需要打发。全蛋加半茶匙香草精略微打散，倒进去拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn muối vào bột mì, rây vào bát làm 2–3 lần, đánh tốc độ thấp chỉ đến khi bột thành dạng vụn.",
+        "zh": "盐拌进面粉里，分2到3次筛入，用低速搅拌，拌到面团呈碎屑状就停。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ vụn bột ra mặt bàn mát, dùng tay ép thành khối trong 1–2 phút, đừng nhào lâu kẻo bơ chảy. Bọc kín, để tủ lạnh 1–2 tiếng đến khi đủ cứng để cán.",
+        "zh": "把碎面团倒在凉的台面上，用手在1到2分钟内压成团，别揉太久，免得黄油化开。包好冷藏1到2小时，直到硬到可以擀开。"
+      },
+      "timerSec": 3600
+    },
+    {
+      "text": {
+        "vi": "Làm kem trứng: đánh lòng đỏ với 15 g đường đến khi nhạt màu, cho bột bắp vào đánh đều, thêm sữa rồi lọc vào nồi. Nấu lửa vừa, khuấy liên tục đến khi bắt đầu đặc. Tắt bếp, khuấy bơ và ½ thìa vani vào, để nguội hẳn.",
+        "zh": "做卡仕达：蛋黄加15克糖打到颜色变浅，加入玉米淀粉搅匀，再加牛奶，过滤到锅里。中火加热，不停搅拌到开始变稠。关火，拌入15克黄油和半茶匙香草精，彻底放凉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lấy bột ra, nhào sơ trên mặt bàn rắc chút bột, cán mỏng 3–4 mm. Mỗi khuôn tart nhỏ dùng khoảng 60 g bột; ấn sát vào khuôn, nhất là các góc, dùng nĩa xăm đáy rồi để tủ lạnh 20–30 phút. Làm nóng lò 180°C, bật lửa trên và dưới.",
+        "zh": "取出塔皮面团，在撒了薄粉的台面上稍微揉一下，擀成3到4毫米厚。每个小塔模用约60克面团，贴紧模具，尤其是边角，用叉子在底部戳些小孔，冷藏20到30分钟。烤箱上下火预热到180°C。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Lót giấy nến lên đế, đổ đầy vật nặng (hạt nướng chuyên dụng hoặc đậu khô), nướng 180°C trong 10 phút. Bỏ giấy và vật nặng, hạ xuống 160°C nướng thêm 10 phút đến khi đế vàng, mép hơi nâu.",
+        "zh": "塔皮上铺一张油纸，压满重石（烘焙石或干豆子），180°C烤10分钟。拿掉油纸和重石，降到160°C再烤10分钟，烤到塔皮金黄、边缘微微上色。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Để khuôn trên bàn khoảng 10 phút rồi gỡ đế ra, để nguội hẳn trên giá.",
+        "zh": "塔模在台面上放约10分钟再脱模，放到晾架上彻底晾凉。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Đánh kem tươi với 10 g đường đến khi bông mềm, nhẹ tay trộn vào kem trứng đã nguội. Khi đế và kem đều nguội, cho kem vào đế và xếp hoa quả tươi lên trên.",
+        "zh": "淡奶油加10克糖打到湿性发泡，轻轻拌进放凉的卡仕达里。塔皮和奶油馅都凉透后，把奶油填进塔皮，上面铺上新鲜水果。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Lượng bột đế được khoảng 500 g, đủ cho một khuôn 21–23 cm; 4 tart nhỏ chỉ dùng khoảng 240 g, phần còn lại bọc kín để ngăn đá được 1–2 tháng, khi dùng chuyển xuống ngăn mát cho mềm.",
+      "zh": "这份塔皮面团约500克，够做一个21到23厘米的大塔；4个小塔只用约240克，剩下的包好冷冻可放1到2个月，用之前移到冷藏室解冻。"
+    },
+    {
+      "vi": "Kem trứng không nên quá đặc, nếu khó trộn với kem tươi thì thêm 1–2 thìa canh sữa. Nếu còn vị bột sống, thêm chút sữa và nấu lửa thật nhỏ thêm một lúc.",
+      "zh": "卡仕达不要太稠，如果和打发奶油拌不开，就加1到2汤匙牛奶。吃起来还有生粉味的话，加点牛奶用最小火再煮一会儿。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nhào bột đế quá lâu hoặc cán quá dày, nướng quá tay: đế bị cứng, chắc thay vì giòn nhẹ.",
+      "zh": "塔皮揉太久、擀太厚或烤过头：塔皮会又硬又实，不够酥脆。"
+    }
+  ],
+  "storage": {
+    "vi": "Tart ngon nhất trong ngày; nếu để tủ lạnh thì đậy kín và để bánh về nhiệt độ phòng một lúc trước khi ăn.",
+    "zh": "水果塔当天吃最好；要冷藏的话密封好，吃之前在室温放一会儿。"
+  },
+  "substitutions": [
+    {
+      "id": "strawberry",
+      "with": {
+        "vi": "Mận, cam, đào, chuối hoặc táo",
+        "zh": "李子、橙子、桃子、香蕉或苹果"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 3,
+    "try_new": 2
+  },
+  "weather": [
+    "hot",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Tart hoa quả (Fruit tart) – CT đế bánh của Gordon Ramsay",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/tart-hoa-qua-fruit-tart-ct-de-cua-gordon-ramsay/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

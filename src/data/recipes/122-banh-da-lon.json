@@ -1,0 +1,240 @@
+{
+  "id": "banh-da-lon",
+  "name": {
+    "vi": "Bánh da lợn",
+    "zh": "越南九层糕"
+  },
+  "intlName": "Banh da lon (Vietnamese steamed pandan and mung bean layer cake)",
+  "cuisine": "vn",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Bánh hấp nhiều lớp xen kẽ màu xanh lá dứa và vàng đậu xanh, béo nước cốt dừa, dai mềm. Mỗi lớp được hấp chín rồi mới đổ lớp tiếp theo.",
+    "zh": "翠绿的斑斓层和金黄的绿豆层交替叠起来，椰香浓郁，软中带韧。每蒸好一层再倒下一层。"
+  },
+  "prepMin": 15,
+  "cookMin": 30,
+  "difficulty": "medium",
+  "servings": 6,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "mung_bean",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "đậu xanh cà vỏ, cho lớp vàng",
+        "zh": "去皮绿豆，做黄色层"
+      }
+    },
+    {
+      "id": "pandan",
+      "amount": 90,
+      "unit": "g",
+      "note": {
+        "vi": "lá dứa tươi, cắt khúc, cho lớp xanh",
+        "zh": "新鲜斑斓叶切段，做绿色层"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 240,
+      "unit": "ml",
+      "note": {
+        "vi": "để xay lá dứa",
+        "zh": "打斑斓叶用"
+      }
+    },
+    {
+      "id": "tapioca_starch",
+      "amount": 175,
+      "unit": "g",
+      "note": {
+        "vi": "50 g lớp vàng, 125 g lớp xanh",
+        "zh": "黄色层50克，绿色层125克"
+      }
+    },
+    {
+      "id": "rice_flour",
+      "amount": 155,
+      "unit": "g",
+      "note": {
+        "vi": "30 g lớp vàng, 125 g lớp xanh",
+        "zh": "黄色层30克，绿色层125克"
+      }
+    },
+    {
+      "id": "glutinous_rice_flour",
+      "amount": 25,
+      "unit": "g",
+      "note": {
+        "vi": "cho lớp xanh",
+        "zh": "用于绿色层"
+      }
+    },
+    {
+      "id": "coconut_cream",
+      "amount": 800,
+      "unit": "ml",
+      "note": {
+        "vi": "nước cốt dừa, mỗi lớp 400 ml",
+        "zh": "椰浆，两种面糊各400毫升"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "mỗi lớp 100 g",
+        "zh": "两种面糊各100克"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "mỗi lớp 1/4 thìa cà phê",
+        "zh": "两种面糊各四分之一茶匙"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "cho lớp vàng",
+        "zh": "用于黄色层"
+      }
+    },
+    {
+      "id": "pandan_extract",
+      "unit": "to_taste",
+      "note": {
+        "vi": "2 giọt, cho lớp xanh",
+        "zh": "2滴，用于绿色层"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "để quét khuôn",
+        "zh": "抹模具用"
+      }
+    }
+  ],
+  "tools": [
+    "steamer",
+    "mold",
+    "pot",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Vo đậu xanh đến khi nước trong, cho vào nồi nhỏ, đổ nước ngập khoảng 4 cm. Nấu lửa vừa nhỏ, không đậy nắp, khoảng 20 phút đến khi đậu mềm, rồi chắt ráo.",
+        "zh": "绿豆淘洗到水清，放进小锅，加水没过约4厘米。中小火不盖盖煮约20分钟到软，沥干。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Lớp vàng: xay đậu xanh với 1/4 thìa cà phê muối, 50 g bột năng, 30 g bột gạo, 400 ml nước cốt dừa, vani và 100 g đường đến khi thật mịn. Lọc qua rây; bột sánh như bột pancake.",
+        "zh": "黄色层：把绿豆和四分之一茶匙盐、50克木薯淀粉、30克粘米粉、400毫升椰浆、香草精、100克糖一起打到非常细滑，过筛。面糊稠度像松饼糊。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lớp xanh: rửa sạch cối xay, xay lá dứa với 240 ml nước rồi lọc lấy nước, bỏ bã. Đánh đều nước lá dứa với 125 g bột năng, 125 g bột gạo, bột nếp, 100 g đường, 1/4 thìa cà phê muối, 400 ml nước cốt dừa và tinh chất lá dứa, rồi lọc qua rây. Bột này loãng hơn lớp vàng nhiều.",
+        "zh": "绿色层：把料理机洗净，斑斓叶加240毫升水打碎，滤出汁，渣不要。斑斓汁加125克木薯淀粉、125克粘米粉、糯米粉、100克糖、四分之一茶匙盐、400毫升椰浆和斑斓香精搅匀，过筛。这份面糊比黄色的稀得多。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chia bột xanh làm 3 phần, bột vàng làm 2 phần: bánh có 5 lớp, bắt đầu và kết thúc bằng lớp xanh. Đổ nước khoảng nửa nồi hấp, đun lăn tăn ở lửa vừa.",
+        "zh": "绿色面糊分成3份，黄色面糊分成2份：一共5层，第一层和最后一层都是绿色。蒸锅加水到一半，中火烧到微滚。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Quét dầu đáy và thành khuôn tròn 23 cm (sâu ít nhất 5 cm), hấp khuôn không 5 phút. Đổ từ từ phần bột xanh đầu tiên, rót sát mặt khuôn, hấp 5 phút.",
+        "zh": "直径23厘米（至少5厘米深）的圆模底部和四周刷油，空模先蒸5分钟。贴近模具慢慢倒入第一份绿色面糊，蒸5分钟。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Lau khô nắp nồi, đổ một phần bột vàng, hấp 7 phút. Tiếp tục xen kẽ: lớp xanh hấp 5 phút, lớp vàng hấp 7 phút, trước mỗi lớp đều lau nắp, đến khi hết bột.",
+        "zh": "擦干锅盖内侧的水，倒入一份黄色面糊，蒸7分钟。然后依次交替：绿色层蒸5分钟、黄色层蒸7分钟，每倒一层前都擦一次锅盖，直到面糊用完。"
+      },
+      "timerSec": 420
+    },
+    {
+      "text": {
+        "vi": "Nhấc khuôn ra cẩn thận, để bánh nguội hẳn rồi mới cắt.",
+        "zh": "小心取出模具，等蛋糕完全凉透再切。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Lớp nào nổi bọt thì lấy thìa hớt đi cho mặt cắt đẹp; để nguyên cũng không ảnh hưởng vị.",
+      "zh": "哪层有气泡可以用勺子撇掉，切面更好看；不撇也不影响味道。"
+    },
+    {
+      "vi": "Không có nồi hấp vừa khuôn 23 cm thì chia ra hai khuôn nhỏ như bài gốc gợi ý.",
+      "zh": "蒸锅放不下23厘米的模具，可以照原文建议分成两个小模具。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Không lau nắp nồi: hơi nước nhỏ xuống làm mặt bánh rỗ và lớp sau khó bám.",
+      "zh": "不擦锅盖：水滴落到面上，表面坑坑洼洼，下一层也粘不牢。"
+    }
+  ],
+  "storage": {
+    "vi": "Bài gốc không ghi cách bảo quản; nên đậy kín và ăn trong ngày khi bánh còn mềm dẻo.",
+    "zh": "原文没有写保存方法；最好盖好，当天趁软糯吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "pandan_extract",
+      "with": {
+        "vi": "Bỏ qua; màu xanh sẽ nhạt hơn",
+        "zh": "不放也行，绿色会浅一些"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "treat": 2,
+    "happy": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "colors": [
+    "green",
+    "yellow"
+  ],
+  "source": {
+    "title": "Vietnamese Steamed Layer Cake with Pandan and Mung Bean Paste (Banh Da Lon)",
+    "publisher": "Vicky Pham",
+    "url": "https://vickypham.com/blog/vietnamese-steamed-layer-cake/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

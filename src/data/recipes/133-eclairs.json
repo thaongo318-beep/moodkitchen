@@ -1,0 +1,242 @@
+{
+  "id": "eclairs",
+  "name": {
+    "vi": "Bánh éclair (su kem dài)",
+    "zh": "法式闪电泡芙"
+  },
+  "intlName": "Éclairs",
+  "cuisine": "fr",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "brown",
+    "yellow"
+  ],
+  "description": {
+    "vi": "Vỏ choux dài nướng phồng rỗng ruột, bơm đầy kem trứng vani (crème pâtissière) và nhúng mặt sô cô la bóng. Mẻ này được khoảng 10 chiếc.",
+    "zh": "长条泡芙壳烤得膨起中空，灌满香草卡仕达酱，表面蘸一层亮亮的巧克力淋面。一炉约10个。"
+  },
+  "prepMin": 35,
+  "cookMin": 70,
+  "restMin": 120,
+  "difficulty": "hard",
+  "servings": 10,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "milk",
+      "amount": 480,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa tươi nguyên kem, cho phần kem trứng",
+        "zh": "全脂牛奶，做卡仕达酱用"
+      }
+    },
+    {
+      "id": "vanilla_pod",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "bổ dọc, cạo hạt",
+        "zh": "纵向剖开，刮出香草籽"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 9,
+      "unit": "piece",
+      "note": {
+        "vi": "6 lòng đỏ cho kem, 3 quả nguyên cho vỏ; chuẩn bị thêm 1 quả phòng khi bột quá đặc",
+        "zh": "6个蛋黄做卡仕达酱，3个全蛋做泡芙面糊；另备1个，面糊太干时用"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 133,
+      "unit": "g",
+      "note": {
+        "vi": "cho kem; thêm 1½ thìa cà phê cho vỏ",
+        "zh": "做卡仕达酱用；泡芙面糊另加1.5茶匙"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "amount": 127,
+      "unit": "g",
+      "note": {
+        "vi": "bơ lạt: 113 g cắt hạt lựu cho vỏ, 1 thìa canh (khoảng 14 g) bơ lạnh cho kem",
+        "zh": "无盐黄油：113克切小块做泡芙面糊，1汤匙（约14克）冷黄油做卡仕达酱"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 240,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "amount": 120,
+      "unit": "ml",
+      "note": {
+        "vi": "kem tươi, cho lớp phủ sô cô la",
+        "zh": "淡奶油，做巧克力淋面用"
+      }
+    },
+    {
+      "id": "chocolate_chips",
+      "amount": 113,
+      "unit": "g",
+      "note": {
+        "vi": "sô cô la chip loại semi-sweet, hoặc sô cô la thanh băm nhỏ",
+        "zh": "半甜巧克力豆，或切碎的巧克力块"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "pot",
+    "mixer",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm kem trứng: đun sữa với vani (cả hạt và vỏ) đến khi sôi, tắt bếp, ủ 15 phút rồi bỏ vỏ vani.",
+        "zh": "做卡仕达酱：牛奶加香草籽和荚壳煮开后关火，焖15分钟，再取出荚壳。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Đánh lòng đỏ với 133 g đường khoảng 1 phút cho nhạt màu, thêm bột bắp đánh mịn. Rót khoảng 60 ml sữa nóng vào trước, đánh đều, rồi đổ phần còn lại và lọc tất cả trở lại nồi.",
+        "zh": "蛋黄加133克糖搅打约1分钟到颜色变浅，加入玉米淀粉搅到顺滑。先倒入约60毫升热牛奶搅匀，再倒入其余牛奶，全部过滤回锅里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nấu ở lửa vừa lớn, đánh liên tục 3–5 phút đến khi kem đặc và sủi lăn tăn. Tắt bếp, khuấy bơ lạnh vào cho tan. Chuyển sang bát sạch, áp màng bọc thực phẩm sát mặt kem, để nguội bớt rồi cho tủ lạnh ít nhất 2 tiếng.",
+        "zh": "中大火加热，不停搅拌3到5分钟，直到变稠、慢慢冒泡。关火，拌入冷黄油至化开。倒进干净的碗里，保鲜膜贴着表面盖好，稍凉后冷藏至少2小时。"
+      },
+      "timerSec": 240
+    },
+    {
+      "text": {
+        "vi": "Làm nóng lò 220°C (425°F). Vẽ 10 đường dài 10 cm lên giấy nến, lật mặt giấy lại và đặt lên khay. Lắp đui tròn cỡ lớn vào túi bắt kem.",
+        "zh": "烤箱预热到220°C（425°F）。在油纸上画10条10厘米长的线，翻面铺在烤盘上。裱花袋装上大号圆口花嘴。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Làm vỏ choux: đun nước, 113 g bơ, 1½ thìa cà phê đường và muối ở lửa vừa lớn đến khi sôi mạnh (khoảng 5 phút). Nhấc ra, đổ hết bột mì vào một lần, khuấy mạnh 30–60 giây, rồi bắc lại lửa vừa khuấy liên tục thêm 30 giây.",
+        "zh": "做泡芙面糊：清水、113克黄油、1.5茶匙糖和盐中大火煮到大滚（约5分钟）。离火，一次倒入全部面粉，用力搅30到60秒，再放回中火不停搅拌30秒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho bột vào máy đánh trứng (cánh trộn dẹt hoặc máy cầm tay), đánh tốc độ vừa và cho lần lượt 3 quả trứng, vét thành bát sau mỗi lần. Bột đạt khi đặc, rơi chậm khỏi cánh trộn; nếu bột còn bám chặt thì đánh tan quả trứng dự phòng và cho thêm từng chút.",
+        "zh": "面团放进打蛋盆（用扁平搅拌桨或手持打蛋器），中速搅打，3个鸡蛋逐个加入，每次加完都刮一下盆壁。面糊浓稠、会从搅拌桨上慢慢落下就好；如果还紧紧粘着，就把备用的鸡蛋打散，一点点加进去。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Bắt các thanh dài 10 cm, to cỡ xúc xích lớn, cách nhau 5 cm; vuốt phẳng đầu nhọn bằng ngón tay nhúng nước. Nướng 220°C trong 15 phút, rồi hạ xuống 190°C (375°F) nướng thêm khoảng 25 phút đến khi vỏ phồng, vàng nhạt. Hạn chế mở cửa lò.",
+        "zh": "挤出10厘米长、像大号热狗那么粗的长条，间隔5厘米；用蘸水的手指把尖角抹平。220°C烤15分钟，再降到190°C（375°F）烤约25分钟，烤到膨起、呈浅金黄色。尽量少开烤箱门。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Ngay khi ra lò, dùng xiên chọc hai lỗ dưới đáy mỗi vỏ cho hơi nước thoát, để nguội hẳn trên giá.",
+        "zh": "出炉后马上用竹签在每个泡芙底部戳两个小孔放出蒸汽，放在晾架上彻底晾凉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh lại kem trứng cho mịn, cho vào túi có đui tròn cỡ vừa và bơm vào từng vỏ qua lỗ ở đầu hoặc dưới đáy, vừa đầy thì dừng.",
+        "zh": "卡仕达酱搅拌回顺滑，装进带中号圆口花嘴的裱花袋，从泡芙两头或底部的小孔挤进去，刚好灌满就停。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Làm lớp phủ: đun kem đến khi vừa sủi và bốc hơi, rót lên sô cô la, để yên 2 phút rồi khuấy mịn. Nhúng mặt từng chiếc bánh vào sô cô la còn ấm, xếp ra khay và để tủ lạnh không đậy ít nhất 1 tiếng.",
+        "zh": "做淋面：奶油加热到刚冒小泡、冒热气，倒在巧克力上，静置2分钟后搅拌顺滑。把每个泡芙的顶部蘸上温热的巧克力，摆在盘里，不加盖冷藏至少1小时。"
+      },
+      "timerSec": 3600
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Kem trứng có thể làm trước tối đa 24 tiếng. Vỏ chưa bơm kem để hộp kín ở nhiệt độ phòng được 24 tiếng hoặc đông đá 1 tháng; rã đông rồi nướng lại 177°C trong 5–10 phút cho giòn, để nguội rồi mới bơm kem.",
+      "zh": "卡仕达酱最多可以提前24小时做好。没灌馅的泡芙壳密封室温可放24小时，或冷冻1个月；解冻后用177°C回烤5到10分钟让它变脆，晾凉再灌馅。"
+    },
+    {
+      "vi": "Ở một mình có thể nướng cả mẻ vỏ, cấp đông phần chưa dùng và chỉ bơm kem số bánh định ăn.",
+      "zh": "一个人吃的话，可以把一整炉泡芙壳烤好，暂时不吃的冷冻起来，只给当天要吃的灌馅。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Mở cửa lò liên tục khi đang nướng: vỏ choux dễ bị xẹp.",
+      "zh": "烤的时候频繁开烤箱门：泡芙壳很容易塌。"
+    },
+    {
+      "vi": "Bơm kem khi vỏ còn ấm: vỏ nhanh mềm và ỉu.",
+      "zh": "泡芙壳还温热就灌馅：外壳很快就会变软受潮。"
+    }
+  ],
+  "storage": {
+    "vi": "Bánh đã bơm kem để hộp kín trong tủ lạnh tối đa 2 ngày (ngon nhất trong 24 tiếng), hoặc cấp đông 1 tháng và rã đông vài tiếng trong tủ lạnh.",
+    "zh": "灌好馅的闪电泡芙密封冷藏最多2天（24小时内最好吃），也可以冷冻1个月，吃前放冷藏解冻几小时。"
+  },
+  "substitutions": [
+    {
+      "id": "chocolate_chips",
+      "with": {
+        "vi": "Sô cô la thanh semi-sweet băm nhỏ",
+        "zh": "切碎的半甜巧克力块"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "try_new": 3
+  },
+  "weather": [
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Eclairs",
+    "publisher": "Preppy Kitchen",
+    "url": "https://preppykitchen.com/chocolate-eclairs/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

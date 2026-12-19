@@ -1,0 +1,209 @@
+{
+  "id": "mi-trung-xao-bo",
+  "name": {
+    "vi": "Mì trứng xào bò",
+    "zh": "越式牛肉炒蛋面"
+  },
+  "intlName": "Vietnamese beef and egg noodle stir-fry",
+  "cuisine": "vn",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Bò ướp dầu tỏi và dầu hào, xào cùng cải thìa, đậu que, cà chua bi rồi trộn với mì trứng luộc, đủ no cho hai người.",
+    "zh": "牛肉用蒜油和蚝油腌过，和小油菜、四季豆、小番茄一起炒，再拌入煮好的鸡蛋面，两个人吃刚好。"
+  },
+  "prepMin": 10,
+  "cookMin": 10,
+  "restMin": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "beef",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "thái mỏng",
+        "zh": "切薄片"
+      }
+    },
+    {
+      "id": "egg_noodles",
+      "amount": 4,
+      "unit": "piece"
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "nguồn dùng tỏi cô đơn, băm nhỏ",
+        "zh": "原食谱用独头蒜，切末"
+      }
+    },
+    {
+      "id": "bok_choy",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt khúc",
+        "zh": "切段"
+      }
+    },
+    {
+      "id": "green_beans",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "4 quả, cắt khúc",
+        "zh": "4根，切段"
+      }
+    },
+    {
+      "id": "tomato",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "cà chua bi, cắt đôi",
+        "zh": "用小番茄，对半切"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "củ nhỏ, cắt múi",
+        "zh": "小个的，切瓣"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pan",
+    "pot",
+    "strainer",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Phi tỏi băm với dầu đến khi vàng, múc riêng ra 1 thìa canh dầu tỏi. Ướp bò với dầu tỏi đó, dầu hào, tiêu và chút muối trong 15 phút.",
+        "zh": "蒜末用油炸到金黄，舀出1汤匙蒜油。牛肉用这勺蒜油、蚝油、胡椒粉和少许盐抓匀，腌15分钟。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Đun sôi nước, luộc mì trứng vừa chín, vớt ra xả lại nước và để thật ráo.",
+        "zh": "烧一锅开水，把鸡蛋面煮到刚熟，捞出过一下凉水，彻底沥干。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dùng lại chảo cũ với dầu, xào bò cùng đậu que và cải thìa đến khi gần chín. Thêm hành tây, cà chua bi đảo nhanh, nêm lại cho vừa.",
+        "zh": "用刚才的锅加油，把牛肉和四季豆、小油菜一起炒到快熟，再放洋葱和小番茄快速翻炒，尝一下再调味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho mì vào, đảo đều cho thấm, nêm lại lần cuối rồi múc ra tô, rắc hành ngò nếu thích.",
+        "zh": "放入面条翻炒均匀让面条入味，最后再尝一下味道，盛到碗里，喜欢的话撒点葱花香菜。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Mì phải ráo nước trước khi xào, nếu không sẽ bết và dính chảo.",
+      "zh": "面条下锅前一定要沥干，不然会糊成一团还粘锅。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào bò quá lâu ngay từ đầu: thịt bò dai và khô.",
+      "zh": "一开始就把牛肉炒太久，肉会又老又柴。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay; đồ dư để tủ lạnh 1 ngày, hâm trên chảo với chút nước.",
+    "zh": "最好现炒现吃；剩下的冷藏1天，回锅时加一点水。"
+  },
+  "substitutions": [
+    {
+      "id": "egg_noodles",
+      "with": {
+        "vi": "Mì gói (bỏ gói gia vị)",
+        "zh": "方便面面饼（不用调料包）"
+      }
+    },
+    {
+      "id": "bok_choy",
+      "with": {
+        "vi": "Cải ngọt hoặc cải bó xôi",
+        "zh": "菜心或菠菜"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "treat": 2,
+    "lonely": 1,
+    "happy": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Thịt Bò Xào Mì Trứng",
+    "publisher": "Cookpad Vietnam (Rose Truong)",
+    "url": "https://cookpad.com/vn/cong-thuc/17192622",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "brown",
+    "green"
+  ]
+}

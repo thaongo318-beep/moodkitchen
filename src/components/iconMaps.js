@@ -1,0 +1,66 @@
+import {
+  BatteryLow as BatteryLowIcon,
+  CakeSlice as CakeSliceIcon,
+  CloudRain as CloudRainIcon,
+  Coffee as CoffeeIcon,
+  Compass as CompassIcon,
+  CookingPot as CookingPotIcon,
+  Croissant as CroissantIcon,
+  CupSoda as CupSodaIcon,
+  Droplets as DropletsIcon,
+  EggFried as EggFriedIcon,
+  FaceExpressionless as FaceExpressionlessIcon,
+  FaceNeutral as FaceNeutralIcon,
+  FaceSlightlyFrowning as FaceSlightlyFrowningIcon,
+  FaceSlightlySmiling as FaceSlightlySmilingIcon,
+  Flame as FlameIcon,
+  Gift as GiftIcon,
+  HeartCrack as HeartCrackIcon,
+  House as HouseIcon,
+  Leaf as LeafIcon,
+  Salad as SaladIcon,
+  Sandwich as SandwichIcon,
+  Snowflake as SnowflakeIcon,
+  Soup as SoupIcon,
+  Sun as SunIcon,
+  UtensilsCrossed as UtensilsCrossedIcon,
+  Wind as WindIcon,
+  Zap as ZapIcon,
+} from "lucide-react";
+
+export const MOOD_ICONS = {
+  happy: FaceSlightlySmilingIcon,
+  sad: FaceSlightlyFrowningIcon,
+  stressed: ZapIcon,
+  tired: BatteryLowIcon,
+  no_appetite: FaceNeutralIcon,
+  irritated: FaceExpressionlessIcon,
+  lonely: HeartCrackIcon,
+  treat: GiftIcon,
+  homesick: HouseIcon,
+  no_motivation: CoffeeIcon,
+  try_new: CompassIcon
+};
+export const WEATHER_ICONS = {
+  hot: SunIcon,
+  cold: SnowflakeIcon,
+  rainy: CloudRainIcon,
+  cool: WindIcon,
+  humid: DropletsIcon
+};
+export const DISH_TYPE_ICONS = {
+  soup: SoupIcon,
+  porridge: SoupIcon,
+  noodle: UtensilsCrossedIcon,
+  pasta: UtensilsCrossedIcon,
+  rice: CookingPotIcon,
+  curry: CookingPotIcon,
+  stirfry: FlameIcon,
+  salad: SaladIcon,
+  egg: EggFriedIcon,
+  snack: SandwichIcon,
+  dessert: CakeSliceIcon,
+  drink: CupSodaIcon,
+  bread: CroissantIcon,
+  roll: LeafIcon
+};

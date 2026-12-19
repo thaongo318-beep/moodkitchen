@@ -1,0 +1,194 @@
+{
+  "id": "tteokbokki",
+  "name": {
+    "vi": "Bánh gạo cay Hàn Quốc (tteokbokki)",
+    "zh": "韩式炒年糕"
+  },
+  "intlName": "Tteokbokki (spicy rice cakes)",
+  "cuisine": "kr",
+  "dishType": "snack",
+  "description": {
+    "vi": "Bánh gạo dẻo nấu trong nước dùng cá cơm và tảo bẹ cùng tương ớt gochujang, nước sốt sánh bóng, vừa cay vừa ngọt.",
+    "zh": "筋道的年糕在小鱼干海带汤里和韩式辣酱一起煮，酱汁浓稠油亮，甜辣过瘾。"
+  },
+  "prepMin": 10,
+  "cookMin": 30,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "tteok",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "loại thanh tròn; nếu đông lạnh thì rã đông và ngâm nước lạnh trước",
+        "zh": "圆条状的；冷冻的要先解冻，再用冷水泡一下"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 960,
+      "unit": "ml"
+    },
+    {
+      "id": "dried_anchovy",
+      "amount": 7,
+      "unit": "piece",
+      "note": {
+        "vi": "bỏ đầu và ruột",
+        "zh": "去头去内脏"
+      }
+    },
+    {
+      "id": "kombu",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 miếng khoảng 15 × 20 cm",
+        "zh": "1片，约15×20厘米"
+      }
+    },
+    {
+      "id": "gochujang",
+      "amount": 80,
+      "unit": "ml",
+      "scale": "taste"
+    },
+    {
+      "id": "gochugaru",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "scallion",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt khúc khoảng 7–8 cm",
+        "zh": "切成约7到8厘米的段"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "luộc chín, bóc vỏ",
+        "zh": "煮熟剥壳"
+      }
+    },
+    {
+      "id": "fish_cake",
+      "amount": 225,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "cắt miếng vừa ăn",
+        "zh": "切成适口小块"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho nước, cá cơm khô và tảo bẹ vào nồi rộng, đun sôi ở lửa vừa lớn, không đậy nắp, trong 15 phút để làm nước dùng.",
+        "zh": "把清水、小鱼干和海带放进浅口锅，中大火敞着锅盖煮15分钟，熬成高汤。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Trong lúc chờ, trộn đều gochujang, ớt bột và đường trong một bát nhỏ.",
+        "zh": "等待时，把韩式辣酱、辣椒粉和白糖放进小碗拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vớt cá cơm và tảo bẹ ra. Nước dùng còn khoảng 600 ml là vừa, thiếu thì thêm nước lọc.",
+        "zh": "捞出小鱼干和海带。汤大约剩600毫升正好，不够就加清水。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho bánh gạo, hỗn hợp sốt và hành lá vào nồi, thêm chả cá và trứng nếu dùng.",
+        "zh": "放入年糕、调好的辣酱和葱段，喜欢的话再加鱼饼和鸡蛋。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi sôi lại, khuấy nhẹ và đun liu riu 10–15 phút đến khi bánh gạo mềm, nước sốt sánh và bóng. Bánh còn cứng thì thêm chút nước, nấu tiếp. Ăn nóng.",
+        "zh": "再次煮开后轻轻搅动，小火炖10到15分钟，直到年糕变软、酱汁浓稠发亮。年糕还硬的话加点水继续煮。趁热吃。"
+      },
+      "timerSec": 600
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nếu không cho trứng và chả cá, có thể tăng lượng bánh gạo lên một chút.",
+      "zh": "不放鸡蛋和鱼饼的话，年糕可以多放一些。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Tắt bếp khi bánh gạo còn cứng: bánh cần đủ thời gian ngấm sốt và mềm hẳn.",
+      "zh": "年糕还硬就关火：年糕需要足够的时间吸收酱汁、彻底煮软。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; phần thừa cất tủ lạnh và đun nóng lại trước khi ăn.",
+    "zh": "刚煮好最好吃；吃不完可以冷藏，吃之前重新加热。"
+  },
+  "substitutions": [
+    {
+      "id": "fish_cake",
+      "with": {
+        "vi": "Bỏ qua và cho thêm bánh gạo",
+        "zh": "不放，多加些年糕"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 2,
+    "happy": 2,
+    "irritated": 2,
+    "try_new": 2
+  },
+  "weather": [
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot"
+  ],
+  "source": {
+    "title": "Tteokbokki (Hot and spicy rice cakes)",
+    "publisher": "Maangchi",
+    "url": "https://www.maangchi.com/recipe/tteokbokki",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "red"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "mapo-tofu",
+  "name": {
+    "vi": "Đậu phụ Ma Bà",
+    "zh": "麻婆豆腐"
+  },
+  "intlName": "Mapo tofu",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Món Tứ Xuyên cay tê: đậu phụ mềm, thịt băm và tương đậu cay, rất hợp với cơm trắng.",
+    "zh": "经典川菜，麻辣鲜香：嫩豆腐配猪肉末和豆瓣酱，最下米饭。"
+  },
+  "prepMin": 12,
+  "cookMin": 30,
+  "difficulty": "medium",
+  "servings": 6,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "oil",
+      "amount": 120,
+      "unit": "ml",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn dùng nhiều dầu; có thể giảm",
+        "zh": "原食谱用油较多，可以酌减"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "ớt hiểm, 1–2 quả, thái nhỏ",
+        "zh": "小米辣1到2个，切碎"
+      }
+    },
+    {
+      "id": "dried_chili",
+      "amount": 6,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "6–8 quả",
+        "zh": "6到8个"
+      }
+    },
+    {
+      "id": "sichuan_pepper",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "xay mịn; tăng tới 1½ thìa nếu thích tê",
+        "zh": "磨成粉；喜欢麻可加到1.5汤匙"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "ground_pork",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "id": "doubanjiang",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1–2 thìa canh",
+        "zh": "1到2汤匙"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "amount": 160,
+      "unit": "ml",
+      "note": {
+        "vi": "hoặc nước",
+        "zh": "或清水"
+      }
+    },
+    {
+      "id": "tofu",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "cắt khối 2–2,5 cm",
+        "zh": "切成2到2.5厘米的块"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 1.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "pha với 60 ml nước",
+        "zh": "用60毫升清水调开"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 0.25,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "sugar",
+      "amount": 0.25,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm dầu ớt: đun dầu với ớt khô (và ớt tươi nếu dùng) ở lửa vừa nhỏ khoảng 5 phút cho dầu thơm và ngả màu, nhưng không để ớt cháy. Vớt bỏ ớt.",
+        "zh": "先做辣椒油：油里放干辣椒（和小米辣），中小火慢慢加热约5分钟，让油变香变红，不要把辣椒炸糊。然后捞出辣椒。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Trong khi chờ, rang hạt hoa tiêu trong chảo khô đến khi thơm rồi xay mịn. Đậu phụ cắt khối.",
+        "zh": "同时把花椒放进干锅里小火焙香，再磨成粉。豆腐切块备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để lửa vừa, cho gừng vào dầu ớt phi khoảng 1 phút, thêm tỏi phi thêm 1 phút.",
+        "zh": "中火，把姜末放进辣椒油里炒约1分钟，再下蒜末炒1分钟。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Tăng lửa lớn, cho thịt băm vào xào tơi đến khi chín. Thêm tương đậu cay, đảo đều.",
+        "zh": "转大火，放入猪肉末炒散炒熟。加入豆瓣酱翻炒均匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ nước dùng vào, thả đậu phụ, đảo thật nhẹ để đậu không vỡ. Đun liu riu khoảng 3–5 phút cho đậu thấm.",
+        "zh": "倒入鸡汤，放入豆腐，用锅铲轻轻推动，避免把豆腐弄碎。小火煮约3到5分钟让豆腐入味。"
+      },
+      "timerSec": 240
+    },
+    {
+      "text": {
+        "vi": "Khuấy đều bột bắp với nước rồi rưới dần vào, đảo nhẹ đến khi sốt sánh bám vào đậu. Thêm dầu mè, đường nếu dùng, rồi rắc bột hoa tiêu và hành lá.",
+        "zh": "把调好的水淀粉分几次淋入，轻轻推匀，直到汤汁浓稠挂在豆腐上。可加香油和白糖，最后撒上花椒粉和葱花。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thích ít cay thì giảm ớt khô và tương đậu; tê là nhờ hoa tiêu, có thể giảm riêng.",
+      "zh": "怕辣就少放干辣椒和豆瓣酱；“麻”来自花椒，可以单独减量。"
+    },
+    {
+      "vi": "Dùng xẻng đẩy nhẹ theo một chiều thay vì đảo mạnh để đậu giữ nguyên miếng.",
+      "zh": "用锅铲顺着一个方向轻推，不要大力翻炒，豆腐才能保持完整。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Phi ớt khô với lửa quá to làm dầu đắng và khét.",
+      "zh": "干辣椒火太大炸糊了，油会发苦发焦。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2 ngày, hâm lại nhẹ nhàng trên bếp.",
+    "zh": "密封冷藏可放2天，在灶上小火回热。"
+  },
+  "substitutions": [
+    {
+      "id": "ground_pork",
+      "with": {
+        "vi": "Bò băm, hoặc nấm băm cho món chay",
+        "zh": "牛肉末，或用蘑菇碎做素版"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "with": {
+        "vi": "Nước lọc",
+        "zh": "清水"
+      }
+    }
+  ],
+  "moods": {
+    "stressed": 2,
+    "sad": 2,
+    "try_new": 2,
+    "happy": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Mapo Tofu (麻婆豆腐)",
+    "publisher": "The Woks of Life (Kaitlin Leung)",
+    "url": "https://thewoksoflife.com/ma-po-tofu-real-deal/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "red",
+    "white"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "yin-er-xue-li-tang",
+  "name": {
+    "vi": "Chè nấm tuyết hầm lê",
+    "zh": "冰糖银耳炖雪梨"
+  },
+  "intlName": "Snow fungus soup with pears",
+  "cuisine": "cn",
+  "dishType": "dessert",
+  "description": {
+    "vi": "Nấm tuyết hầm lâu với lê, đường phèn, táo đỏ và câu kỷ tử đến khi nước sánh như siro và ngả màu hổ phách nhạt. Ngâm từ tối, hầm thong thả vào ngày nghỉ.",
+    "zh": "银耳和雪梨、冰糖、红枣、枸杞一起小火慢炖，炖到汤汁黏稠、银耳和汤都变成淡淡的琥珀色。头天晚上泡好银耳，休息日慢慢炖上一锅。"
+  },
+  "prepMin": 5,
+  "cookMin": 180,
+  "restMin": 480,
+  "difficulty": "easy",
+  "servings": 8,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "snow_fungus",
+      "amount": 25,
+      "unit": "g",
+      "note": {
+        "vi": "ngâm nước qua đêm",
+        "zh": "提前一晚泡发"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 2400,
+      "unit": "ml",
+      "note": {
+        "vi": "khoảng 10 cốc",
+        "zh": "约10杯"
+      }
+    },
+    {
+      "id": "asian_pear",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 quả lê to (300–400 g), gọt vỏ, bỏ lõi, cắt miếng vừa ăn",
+        "zh": "1个大雪梨（300到400克），去皮去核，切小块"
+      }
+    },
+    {
+      "id": "rock_sugar",
+      "amount": 40,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "goji",
+      "amount": 15,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 2 thìa canh",
+        "zh": "约2汤匙"
+      }
+    },
+    {
+      "id": "red_dates",
+      "amount": 20,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1/4 cốc",
+        "zh": "约1/4杯"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm nấm tuyết trong nước qua đêm cho nở hết.",
+        "zh": "银耳提前一晚用清水泡发。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cắt bỏ phần gốc vàng cứng, xé nấm thành miếng nhỏ.",
+        "zh": "剪掉银耳底部发黄的硬蒂，撕成小朵。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho nấm và 2,4 lít nước vào nồi dày đáy, đun sôi rồi hạ lửa vừa nhỏ, đậy nắp hầm 30 phút.",
+        "zh": "银耳和2.4升清水放进厚底锅里，大火烧开后转中小火，盖上盖子炖30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Gọt vỏ, bỏ lõi lê, cắt miếng vừa ăn rồi cho vào nồi. Đậy nắp nấu tiếp 30 phút ở lửa vừa nhỏ.",
+        "zh": "雪梨去皮去核切成小块，放进锅里，盖上盖子继续用中小火炖30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Cho đường phèn, câu kỷ tử và táo đỏ vào, nếm và chỉnh độ ngọt.",
+        "zh": "加入冰糖、枸杞和红枣，尝一下甜度，按口味增减冰糖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy nắp, hầm lửa nhỏ thêm 1–2 tiếng đến khi nước chè sánh như siro, cả nước lẫn nấm ngả màu hổ phách nhạt.",
+        "zh": "盖上盖子，小火再炖1到2个小时，炖到汤汁黏稠、汤和银耳都变成浅琥珀色就好了。"
+      },
+      "timerSec": 3600
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng nồi dày đáy hoặc nồi gang để nước ít bay hơi trong suốt thời gian hầm dài.",
+      "zh": "用厚底锅或者铸铁锅炖，长时间炖煮时水分不容易熬干。"
+    },
+    {
+      "vi": "Lê, táo đỏ và câu kỷ tử đều có vị ngọt, nên cho đường phèn từ ít đến nhiều.",
+      "zh": "雪梨、红枣和枸杞本身都带甜味，冰糖可以先少放，尝过再加。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Hầm lửa to hoặc mở nắp suốt, nước cạn nhanh mà nấm chưa kịp ra chất sánh.",
+      "zh": "火太大或者一直敞着锅盖，水很快就熬干了，银耳还没炖出胶质。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội, chia hộp kín giữ tủ lạnh 3 ngày; ăn lạnh hoặc hâm nóng đều được.",
+    "zh": "放凉后分装密封冷藏，3天内吃完，冰着吃或热着吃都可以。"
+  },
+  "substitutions": [
+    {
+      "id": "rock_sugar",
+      "with": {
+        "vi": "Đường cát, cho từ từ và nếm",
+        "zh": "白砂糖，一点点加，边加边尝"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 2,
+    "lonely": 2,
+    "sad": 2,
+    "homesick": 2
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "hot"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Snow Fungus Soup with Pears",
+    "publisher": "The Woks of Life (Judy Leung)",
+    "url": "https://thewoksoflife.com/snow-fungus-soup-pears/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "yellow",
+    "red"
+  ]
+}

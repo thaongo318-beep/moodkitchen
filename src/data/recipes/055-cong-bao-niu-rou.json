@@ -1,0 +1,229 @@
+{
+  "id": "cong-bao-niu-rou",
+  "name": {
+    "vi": "Bò xào hành boa-rô",
+    "zh": "葱爆牛肉"
+  },
+  "intlName": "Scallion beef stir-fry",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thịt bò thái lát áp chảo lửa lớn, xào cùng hành boa-rô, tỏi và ớt khô trong sốt mặn ngọt; ăn với cơm nóng rất hợp.",
+    "zh": "牛肉片大火煎香，再和大葱、蒜片、干辣椒一起爆炒，咸中带甜，配一碗热米饭特别香。"
+  },
+  "prepMin": 15,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "beef",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "nguồn dùng thịt bò phần bụng (flank); thái lát dày 4 mm",
+        "zh": "原食谱用牛腹肉，切成4毫米厚的片"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "1 thìa canh ướp thịt, 2 thìa canh cho bát sốt",
+        "zh": "1汤匙腌肉，2汤匙调碗汁"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cornstarch",
+      "amount": 3,
+      "unit": "tsp",
+      "note": {
+        "vi": "1 thìa cà phê ướp thịt, 2 thìa cà phê cho bát sốt",
+        "zh": "1茶匙腌肉，2茶匙调碗汁"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "sugar",
+      "amount": 4,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "white_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "dầu đậu phộng hoặc dầu ăn thường",
+        "zh": "花生油或普通食用油"
+      }
+    },
+    {
+      "id": "dried_chili",
+      "amount": 3,
+      "unit": "piece",
+      "scale": "taste"
+    },
+    {
+      "id": "garlic",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát",
+        "zh": "切片"
+      }
+    },
+    {
+      "id": "leek_scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "bỏ phần gốc già, thái xéo",
+        "zh": "去掉老根，斜切成段"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Dùng tay trộn bò với 1 thìa canh rượu và muối, rồi thêm 1 thìa cà phê bột bắp trộn đến khi thịt được áo đều.",
+        "zh": "牛肉片加1汤匙料酒和盐用手抓匀，再加1茶匙淀粉，抓到每片都均匀裹上。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha bát sốt: nước dùng gà, xì dầu, xì dầu đen, 2 thìa canh rượu, đường, 2 thìa cà phê bột bắp và tiêu trắng.",
+        "zh": "把鸡汤、生抽、老抽、2汤匙料酒、白糖、2茶匙淀粉和白胡椒粉调成碗汁备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu trong chảo chống dính cỡ lớn ở lửa vừa lớn. Xếp bò thành một lớp, không chồng lên nhau. Để yên 30 giây cho mặt dưới vàng nhẹ, lật lại áp thêm 30 giây; mặt ngoài chín, bên trong còn hơi hồng thì trút ra đĩa.",
+        "zh": "大号不粘锅倒油，中大火烧热。牛肉片平铺一层，不要叠在一起，先别动，煎30秒到底面微焦，翻面再煎30秒，表面熟了、里面还略带粉色就盛出来。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Chảo khô thì thêm chút dầu. Cho ớt khô và tỏi vào đảo đến khi ớt sẫm màu.",
+        "zh": "锅里油不够就再补一点，下干辣椒和蒜片翻炒，炒到辣椒颜色变深。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho hành vào xào khoảng 30 giây đến khi bắt đầu mềm.",
+        "zh": "放入葱段炒约30秒，炒到稍微变软。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho bò trở lại chảo, đổ bát sốt vào và đun khoảng 1 phút đến khi sốt sánh. Múc ra ăn nóng với cơm.",
+        "zh": "倒回牛肉，淋入碗汁，再煮约1分钟到汤汁浓稠，盛出来配米饭趁热吃。"
+      },
+      "timerSec": 60
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng chảo thật to và thật nóng để bò được áp vàng chứ không bị hấp; chảo nhỏ thì chia hai mẻ.",
+      "zh": "锅要大、要烧热，牛肉才能煎出焦香，而不是闷出一锅水；锅小就分两次煎。"
+    },
+    {
+      "vi": "Dùng nạc vai hoặc nạm bò thì thêm 1/2 thìa cà phê baking soda vào phần ướp và ướp 20–30 phút.",
+      "zh": "用牛肩肉、牛腩这类便宜一些的部位，腌料里加1/2茶匙小苏打，腌20到30分钟。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cho cả mẻ thịt vào chảo nhỏ làm thịt ra nước, thành luộc chứ không phải áp chảo.",
+      "zh": "锅太小又一次下太多肉，牛肉会出水，变成煮而不是煎。"
+    }
+  ],
+  "storage": {
+    "vi": "Để hộp kín trong tủ lạnh 1–2 ngày, hâm lại nhanh trên chảo.",
+    "zh": "密封冷藏1到2天，回锅快速加热即可。"
+  },
+  "substitutions": [
+    {
+      "id": "leek_scallion",
+      "with": {
+        "vi": "6–8 cây hành lá cắt khúc 5 cm",
+        "zh": "6到8根小葱，切成5厘米的段"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "with": {
+        "vi": "Xì dầu không gluten (tamari)",
+        "zh": "无麸质酱油"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 2,
+    "happy": 2,
+    "tired": 1,
+    "homesick": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Scallion Beef Stir Fry (葱爆牛肉)",
+    "publisher": "Omnivore's Cookbook (Maggie Zhu)",
+    "url": "https://omnivorescookbook.com/scallion-beef-stir-fry/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "green"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "muc-xao-can-tay",
+  "name": {
+    "vi": "Mực nang xào cần tây",
+    "zh": "西芹炒墨鱼"
+  },
+  "intlName": "Stir-fried cuttlefish with celery",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Mực nang chần qua rồi ngâm nước đá cho giòn, xào nhanh với cần tây và sốt tương ớt cay nhẹ.",
+    "zh": "墨鱼先焯水再泡冰水，口感更脆，然后和西芹、微辣的辣椒酱汁一起快炒。"
+  },
+  "prepMin": 10,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "cuttlefish",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "làm sạch, cắt miếng vừa ăn",
+        "zh": "处理干净，切成适口块"
+      }
+    },
+    {
+      "id": "celery",
+      "unit": "to_taste",
+      "note": {
+        "vi": "1 nắm nhỏ (bài gốc không ghi số gam)",
+        "zh": "一小把（原食谱没写克数）"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chili_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chili",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "ớt xay",
+        "zh": "剁碎的鲜辣椒"
+      }
+    },
+    {
+      "id": "msg",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste",
+      "note": {
+        "vi": "pha một bát nước đá",
+        "zh": "准备一碗冰水"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm sạch mực, cắt miếng vừa ăn. Đun sôi một nồi nước, chần mực khoảng 3 phút rồi vớt ngay vào bát nước đá cho giòn, sau đó để thật ráo.",
+        "zh": "墨鱼处理干净，切成适口块。烧一锅开水，墨鱼焯约3分钟，立刻捞进冰水里让口感变脆，再彻底沥干。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Cần tây bỏ gốc và lá, rửa sạch, đập dập rồi cắt khúc vừa ăn. Khuấy tan bột ngọt (nếu dùng), nước tương, tương ớt và ớt xay để làm sốt.",
+        "zh": "西芹去根去叶，洗净拍松，切成适口小段。把味精（可不放）、生抽、辣椒酱和剁辣椒搅匀成酱汁。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu, xào mực khoảng 3 phút, cho cần tây vào rồi đổ sốt, đảo thêm khoảng 2 phút. Tắt bếp, bày ra đĩa ăn nóng.",
+        "zh": "热锅下油，墨鱼炒约3分钟，放入西芹，倒入酱汁，再翻炒约2分钟。关火装盘，趁热吃。"
+      },
+      "timerSec": 300
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Mực phải thật ráo trước khi vào chảo để không bắn dầu và món không bị ra nước.",
+      "zh": "墨鱼下锅前一定要沥干，既不溅油，菜也不会出水。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào mực quá lâu làm mực co lại và dai.",
+      "zh": "墨鱼炒太久会缩小、变得很韧。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay; còn thừa thì để tủ lạnh, dùng trong 1 ngày.",
+    "zh": "最好现炒现吃，剩下的冷藏，一天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "cuttlefish",
+      "with": {
+        "vi": "Mực ống",
+        "zh": "鱿鱼"
+      }
+    },
+    {
+      "id": "celery",
+      "with": {
+        "vi": "Hành tây và ớt chuông",
+        "zh": "洋葱和甜椒"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 2,
+    "try_new": 2,
+    "happy": 2,
+    "irritated": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner"
+  ],
+  "source": {
+    "title": "Mực nang xào cần tây",
+    "publisher": "Cookpad Vietnam (Thu Mèo)",
+    "url": "https://cookpad.com/vn/cong-thuc/22627024",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "green",
+    "red"
+  ]
+}

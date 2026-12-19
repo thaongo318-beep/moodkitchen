@@ -1,0 +1,204 @@
+{
+  "id": "banh-bo-nuong",
+  "name": {
+    "vi": "Bánh bò nướng thốt nốt",
+    "zh": "越南烤发糕"
+  },
+  "intlName": "Banh bo nuong (Vietnamese baked honeycomb cake with palm sugar)",
+  "cuisine": "vn",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Bánh bò nướng bằng đường thốt nốt và nước cốt dừa, vỏ nâu thơm, ruột vàng có những thớ rỗ dọc như rễ tre, mềm dai.",
+    "zh": "用棕榈糖和椰浆烤出的越南发糕，外皮焦香，切开是一条条竖直的蜂窝孔，口感软弹。"
+  },
+  "prepMin": 15,
+  "cookMin": 50,
+  "restMin": 200,
+  "difficulty": "medium",
+  "servings": 6,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "palm_sugar",
+      "amount": 140,
+      "unit": "g",
+      "note": {
+        "vi": "đường thốt nốt dạng lỏng",
+        "zh": "液体棕榈糖"
+      }
+    },
+    {
+      "id": "coconut_cream",
+      "amount": 160,
+      "unit": "g",
+      "note": {
+        "vi": "nước cốt dừa",
+        "zh": "椰浆"
+      }
+    },
+    {
+      "id": "tapioca_starch",
+      "amount": 110,
+      "unit": "g"
+    },
+    {
+      "id": "rice_flour",
+      "amount": 8,
+      "unit": "g"
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "khoảng 60 g một quả cả vỏ, đánh tan",
+        "zh": "带壳每个约60克，打散"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 8,
+      "unit": "g"
+    },
+    {
+      "id": "baking_powder",
+      "amount": 5,
+      "unit": "g"
+    },
+    {
+      "id": "baking_soda",
+      "amount": 4,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "unit": "to_taste",
+      "note": {
+        "vi": "một miếng nhỏ để quét khuôn",
+        "zh": "一小块，抹模具用"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mold",
+    "pot",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho đường thốt nốt và nước cốt dừa vào nồi, khuấy trên lửa vừa lớn đến khi sôi thì tắt bếp. Để nguội còn khoảng 30°C (sờ thấy ấm, không nóng).",
+        "zh": "棕榈糖和椰浆放进锅里，中大火边搅边煮到沸腾后关火。放凉到约30°C（摸着温而不烫）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rây bột năng và bột gạo vào hỗn hợp đường (chưa cho bột nở, muối nở), khuấy đều. Lọc trứng qua rây, cho vào cùng dầu ăn, khuấy đều. Để bột nghỉ 15–20 phút.",
+        "zh": "把木薯淀粉和粘米粉筛进糖浆里（先不放泡打粉和小苏打），搅匀。蛋液过筛后和食用油一起倒入，搅匀。面糊静置15到20分钟。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Làm nóng lò 170°C hai lửa khoảng 5 phút, cho khuôn vào lò nung thêm 10 phút. Lấy khuôn ra quét một lớp bơ chảy mỏng rồi cho lại vào lò thêm 5 phút.",
+        "zh": "烤箱上下火170°C预热约5分钟，把模具放进去再烤热10分钟。取出刷一层薄薄的熔化黄油，再放回烤箱5分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Ngay trước khi nướng, rây bột nở và muối nở vào bột, khuấy vừa đều là dừng. Lấy khuôn nóng ra, nhanh tay đổ bột qua rây vào khuôn rồi cho ngay vào lò, đóng cửa.",
+        "zh": "临烤前把泡打粉和小苏打筛进面糊，刚拌匀就停手。取出烫模具，迅速把面糊过筛倒进去，马上放回烤箱关门。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng 170°C khoảng 20 phút, rồi hạ xuống 160°C nướng thêm 25–30 phút. Xiên tăm vào giữa thấy hơi ẩm nhưng sạch, không dính bột là chín.",
+        "zh": "170°C烤约20分钟，再降到160°C烤25到30分钟。牙签插进中间，拔出来微湿但干净、不粘面糊就熟了。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Tắt lò, chèn một chiếc đũa để hé cửa lò, để bánh trong lò 5 phút. Lấy bánh ra khỏi khuôn, để nguội hẳn trên giá, bọc kín và để ở nhiệt độ phòng 3–4 tiếng cho bánh mềm nhất.",
+        "zh": "关掉烤箱，用一根筷子卡住炉门留条缝，让发糕在里面待5分钟。脱模，放在晾架上完全凉透，包好在室温放3到4小时，口感最软。"
+      },
+      "timerSec": 300
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Khuôn phải thật nóng khi đổ bột thì bánh mới có thớ rễ tre; khuôn nguội thì ruột bánh đặc.",
+      "zh": "倒面糊时模具一定要烫，才会烤出竖直的蜂窝孔；模具是凉的，里面就会实心。"
+    },
+    {
+      "vi": "Nếu mặt bánh đã nâu mà giữa chưa chín, phủ giấy bạc và hạ nhiệt độ lò.",
+      "zh": "表面已经上色但中间还没熟，就盖一张锡纸并调低温度。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cho bột nở, muối nở quá sớm hoặc khuấy quá tay: bánh không có rễ tre và bị dai cứng.",
+      "zh": "泡打粉和小苏打放得太早或搅拌过度：烤不出蜂窝孔，口感发硬。"
+    },
+    {
+      "vi": "Lấy bánh ra khi giữa chưa chín: bánh sụp ngay sau khi ra lò.",
+      "zh": "中间没烤熟就出炉：一出炉就塌。"
+    }
+  ],
+  "storage": {
+    "vi": "Bọc kín để tủ lạnh 3–4 ngày; bánh lạnh sẽ cứng, để ra ngoài cho mềm lại hoặc quay lò vi sóng 10–20 giây.",
+    "zh": "包好冷藏3到4天；冷藏后会变硬，回温或用微波炉加热10到20秒即可。"
+  },
+  "substitutions": [
+    {
+      "id": "palm_sugar",
+      "with": {
+        "vi": "Đường thốt nốt dạng bánh: thêm khoảng 10 ml nước, đun lửa thật nhỏ cho tan đến khi ngả màu caramel nhạt",
+        "zh": "块状棕榈糖：加约10毫升水，最小火熬化到浅焦糖色"
+      }
+    },
+    {
+      "id": "butter",
+      "with": {
+        "vi": "Dầu ăn để quét khuôn",
+        "zh": "用食用油抹模具"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "treat": 2,
+    "happy": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers",
+    "solo"
+  ],
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "source": {
+    "title": "[VIDEO] Cách làm bánh bò thốt nốt rễ tre (mới)",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/recipe/video-cach-lam-banh-bo-thot-not-re-tre-moi/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

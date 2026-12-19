@@ -1,0 +1,234 @@
+{
+  "id": "tom-yum-goong",
+  "name": {
+    "vi": "Súp tôm chua cay Thái (tom yum)",
+    "zh": "冬阴功汤"
+  },
+  "intlName": "Tom yum goong",
+  "cuisine": "th",
+  "dishType": "soup",
+  "description": {
+    "vi": "Nước dùng thơm sả, riềng và lá chanh Thái, nấu cùng tôm và nấm; vị chua dẫn đầu, theo sau là cay và chút ngọt.",
+    "zh": "用香茅、南姜和泰国青柠叶煮出香气十足的汤底，放入鲜虾和蘑菇，入口先酸后辣，回味微甜。"
+  },
+  "prepMin": 15,
+  "cookMin": 15,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_stock",
+      "amount": 960,
+      "unit": "ml",
+      "note": {
+        "vi": "loại không muối; nguồn ưu tiên nước dùng nấu từ vỏ tôm",
+        "zh": "无盐的；原食谱首选用虾壳熬的虾汤"
+      }
+    },
+    {
+      "id": "shrimp",
+      "amount": 12,
+      "unit": "piece",
+      "note": {
+        "vi": "12–15 con cỡ vừa hoặc lớn",
+        "zh": "中大号的，12到15只"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "chỉ lấy nửa dưới, đập dập, cắt khúc 5 cm",
+        "zh": "只用下半段，拍扁，切成5厘米的段"
+      }
+    },
+    {
+      "id": "makrut_lime_leaf",
+      "amount": 6,
+      "unit": "piece",
+      "note": {
+        "vi": "vò nhẹ, xé bỏ gân giữa",
+        "zh": "揉一揉，撕掉中间的硬梗"
+      }
+    },
+    {
+      "id": "galangal",
+      "amount": 8,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát",
+        "zh": "切片"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 3,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "2–5 quả ớt Thái, giã dập hoặc băm nhỏ",
+        "zh": "泰国小辣椒2到5个，捣碎或切碎"
+      }
+    },
+    {
+      "id": "oyster_mushroom",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "xé miếng vừa ăn",
+        "zh": "撕成适口小块"
+      }
+    },
+    {
+      "id": "nam_prik_pao",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "lime",
+      "amount": 120,
+      "unit": "ml",
+      "scale": "taste",
+      "note": {
+        "vi": "nước cốt vắt tươi",
+        "zh": "现挤的青柠汁"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "note": {
+        "vi": "thái nhỏ để rắc",
+        "zh": "切碎点缀"
+      }
+    },
+    {
+      "id": "cooked_rice",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "cơm gạo thơm để ăn kèm",
+        "zh": "配茉莉香米饭"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho nước dùng, sả, riềng, ớt và nấm vào nồi. Vò lá chanh cho dậy mùi, xé bỏ gân giữa rồi thả vào. Đun liu riu khoảng 5 phút.",
+        "zh": "锅里放入高汤、香茅、南姜、辣椒和蘑菇。青柠叶揉一揉出香味，撕掉中间的硬梗后放进去。小火煮约5分钟。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Đun sôi lại. Múc một muôi nước dùng để hòa tan sa tế ớt Thái rồi khuấy vào nồi.",
+        "zh": "把汤重新烧开。舀一勺汤把泰式辣椒膏化开，再倒回锅里搅匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho nước mắm và tôm vào, nấu đến khi tôm chín khoảng một nửa (30–50 giây) thì tắt bếp, để hơi nóng làm tôm chín nốt.",
+        "zh": "加入鱼露和虾，煮到虾半熟（30到50秒）就关火，用余温把虾焖熟。"
+      },
+      "timerSec": 40
+    },
+    {
+      "text": {
+        "vi": "Khuấy nước cốt chanh vào rồi nếm: vị chua phải nổi bật, có chút ngọt cân lại. Nếu quá chua thì thêm đường.",
+        "zh": "拌入青柠汁后尝味：要以酸为主，再带一点甜来平衡。太酸就加糖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rắc ngò, ăn kèm cơm nóng.",
+        "zh": "撒上香菜，配热米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Sả, riềng và lá chanh chỉ để tạo mùi, không dùng để ăn; có thể vớt ra trước khi dọn.",
+      "zh": "香茅、南姜和青柠叶只用来提香，不用吃，上桌前可以捞出来。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dùng gừng thay riềng, hoặc dùng gói gia vị tom yum ăn liền thay sa tế ớt Thái: mùi vị sẽ khác hẳn.",
+      "zh": "用生姜代替南姜，或者用速食冬阴功酱代替泰式辣椒膏，味道会差很多。"
+    }
+  ],
+  "storage": {
+    "vi": "Có thể cấp đông phần súp chưa cho nước cốt chanh, khi hâm lại mới vắt chanh vào.",
+    "zh": "可以冷冻，但冻之前先别放青柠汁，回热时再挤进去。"
+  },
+  "substitutions": [
+    {
+      "id": "nam_prik_pao",
+      "with": {
+        "vi": "Bỏ sa tế, thay bằng khoảng 1 chén cà chua cắt múi và 1 thìa cà phê đường",
+        "zh": "不放辣椒膏，改放约1杯番茄块和1茶匙糖"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "with": {
+        "vi": "Nước dùng nấu từ vỏ và đầu tôm",
+        "zh": "用虾头虾壳熬的虾汤"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 3,
+    "try_new": 2,
+    "irritated": 1,
+    "treat": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot"
+  ],
+  "source": {
+    "title": "Tom Yum Goong (hot and sour lemongrass shrimp soup)",
+    "publisher": "Hot Thai Kitchen (Pailin Chongchitnant)",
+    "url": "https://hot-thai-kitchen.com/tom-yum-goong/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "orange",
+    "pink",
+    "green"
+  ]
+}

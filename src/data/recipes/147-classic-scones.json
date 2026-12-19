@@ -1,0 +1,196 @@
+{
+  "id": "classic-scones",
+  "name": {
+    "vi": "Bánh scone kiểu Anh",
+    "zh": "司康饼"
+  },
+  "intlName": "Classic scones",
+  "cuisine": "other",
+  "dishType": "bread",
+  "group": "baking",
+  "description": {
+    "vi": "Bánh scone Anh cao, xốp, nướng 10 phút, ăn kèm mứt và clotted cream như trong tiệc trà chiều.",
+    "zh": "英式司康，蓬松又高，只烤10分钟，像下午茶那样配果酱和凝脂奶油吃。"
+  },
+  "prepMin": 5,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 8,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "self_raising_flour",
+      "amount": 350,
+      "unit": "g",
+      "note": {
+        "vi": "thêm một ít để rắc mặt bàn",
+        "zh": "另备少许做手粉"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "baking_powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "amount": 85,
+      "unit": "g",
+      "note": {
+        "vi": "cắt hạt lựu",
+        "zh": "切小块"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "đường cát mịn",
+        "zh": "细砂糖"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 175,
+      "unit": "ml"
+    },
+    {
+      "id": "vanilla",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "unit": "to_taste",
+      "note": {
+        "vi": "vài giọt nước cốt",
+        "zh": "挤几滴柠檬汁"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "đánh tan để quét mặt, chỉ dùng một ít",
+        "zh": "打散刷表面，只用一点"
+      }
+    },
+    {
+      "id": "jam",
+      "unit": "to_taste",
+      "note": {
+        "vi": "ăn kèm",
+        "zh": "配着吃"
+      }
+    },
+    {
+      "id": "clotted_cream",
+      "unit": "to_taste",
+      "note": {
+        "vi": "ăn kèm",
+        "zh": "配着吃"
+      }
+    }
+  ],
+  "tools": [
+    "bowl",
+    "knife",
+    "microwave",
+    "oven"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 220°C (lò quạt 200°C). Trộn bột, muối và bột nở, cho bơ vào bóp đến khi giống vụn bánh mì mịn rồi trộn đường vào.",
+        "zh": "烤箱预热220°C（热风200°C）。面粉、盐和泡打粉混合，加入黄油搓成细面包屑状，再拌入白糖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Quay sữa trong lò vi sóng khoảng 30 giây cho ấm, không nóng; thêm vani và vài giọt chanh. Cho một khay nướng vào lò làm nóng.",
+        "zh": "牛奶用微波炉热约30秒，温而不烫，加入香草精和几滴柠檬汁。放一个烤盘进烤箱一起预热。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khoét lỗ giữa bột, đổ sữa vào, dùng dao trộn nhanh; bột trông ướt là đúng. Đổ ra mặt bàn đã rắc bột, rắc thêm bột, gấp 2–3 lần cho mịn rồi vỗ thành khối tròn dày khoảng 4 cm.",
+        "zh": "在粉中间挖个坑倒入牛奶，用餐刀快速拌匀，面团看起来湿湿的才对。倒在撒了手粉的台面上，再撒点粉，折叠2到3次让表面光滑，拍成约4厘米厚的圆饼。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nhúng khuôn cắt tròn 5 cm vào bột, cắt 4 cái, gom phần thừa vỗ lại và cắt thêm 4 cái. Quét trứng lên mặt, xếp lên khay nóng.",
+        "zh": "5厘米圆形切模蘸点粉，切出4个，边角料重新拍成饼再切4个。表面刷蛋液，放到烤热的烤盘上。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng 10 phút đến khi bánh nở cao và mặt vàng. Ăn ấm hoặc nguội với mứt và clotted cream.",
+        "zh": "烤10分钟，到司康涨高、表面金黄。温热或放凉后配果酱和凝脂奶油吃。"
+      },
+      "timerSec": 600
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Vài giọt chanh làm sữa chua lại giống buttermilk, giúp bột nở tốt hơn. Thích vị trái cây thì trộn thêm 85 g nho khô cùng lúc cho đường.",
+      "zh": "几滴柠檬汁让牛奶变得像酪乳，帮助膨发。喜欢果味的话，加糖时一起拌入85克葡萄干。"
+    },
+    {
+      "vi": "Ăn một mình: để bánh nguội hẳn rồi cấp đông, khi ăn rã đông và hâm vài phút trong lò 160°C.",
+      "zh": "一个人吃：司康放凉后冷冻，想吃时解冻，再放进160°C烤箱热几分钟。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nhào bột như bánh mì: scone bị chai, cứng. Chỉ vỗ nhẹ và nướng ngay, đừng để bột chờ lâu.",
+      "zh": "像揉面包那样揉面团，司康会发硬。只要轻轻拍平，做好马上烤，不要放着等。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất trong ngày nướng; để nguội rồi cấp đông, rã đông và hâm lại trong lò 160°C vài phút.",
+    "zh": "当天吃最好；放凉后可以冷冻，解冻后用160°C烤几分钟回热。"
+  },
+  "substitutions": [],
+  "moods": {
+    "treat": 2,
+    "happy": 2,
+    "lonely": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "leftovers"
+  ],
+  "colors": [
+    "yellow",
+    "white",
+    "red"
+  ],
+  "source": {
+    "title": "Classic scones with jam & clotted cream",
+    "publisher": "Good Food Middle East (Jane Hornby)",
+    "url": "https://bbcgoodfoodme.com/recipes/classic-scones-with-jam-and-clotted-cream",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

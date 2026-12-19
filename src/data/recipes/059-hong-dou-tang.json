@@ -1,0 +1,163 @@
+{
+  "id": "hong-dou-tang",
+  "name": {
+    "vi": "Chè đậu đỏ kiểu Trung Hoa",
+    "zh": "红豆汤"
+  },
+  "intlName": "Sweet red bean soup",
+  "cuisine": "cn",
+  "dishType": "dessert",
+  "description": {
+    "vi": "Đậu đỏ nấu nhừ, xay sơ cho sánh, thơm vỏ cam và ngọt đường nâu; ăn nóng hay lạnh đều được. Phải ngâm đậu trước nên hợp nấu một nồi vào cuối tuần.",
+    "zh": "红豆煮到软烂，稍微打一下变得绵密，带着淡淡的橙皮香和红糖的甜，热喝冰喝都行。豆子要提前泡，适合周末煮上一锅。"
+  },
+  "prepMin": 10,
+  "cookMin": 90,
+  "restMin": 240,
+  "difficulty": "easy",
+  "servings": 6,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "adzuki_beans",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1 cốc",
+        "zh": "约1杯"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 1200,
+      "unit": "ml",
+      "note": {
+        "vi": "5 cốc, gấp khoảng 5 lần thể tích đậu; thêm 240 ml nếu cho bột báng",
+        "zh": "5杯，约为豆子体积的5倍；加西米的话另备240毫升"
+      }
+    },
+    {
+      "id": "orange_peel",
+      "unit": "to_taste",
+      "note": {
+        "vi": "vỏ bào của nửa quả cam, hoặc vỏ quýt khô ngâm mềm rồi băm nhỏ",
+        "zh": "半个橙子的皮屑，或者用陈皮泡软后切碎"
+      }
+    },
+    {
+      "id": "tapioca_pearls",
+      "amount": 3,
+      "unit": "tbsp",
+      "optional": true
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "unit": "pinch"
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm đậu trong nhiều nước ít nhất 4 tiếng, tốt nhất qua đêm, đến khi đậu nở gấp đôi mà vẫn còn chắc, rồi để ráo. Có thể cấp đông đậu đã ngâm để lúc nấu nhanh nhừ hơn.",
+        "zh": "红豆用足量清水泡至少4小时，最好泡一夜，泡到体积涨到两倍、但还是硬的，然后沥干。泡好的豆子可以先冻起来，煮的时候更容易烂。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho đậu, vỏ cam và nước vào nồi, đun sôi bùng rồi hạ lửa nhỏ nhất, đậy nắp nấu đến khi bóp nhẹ là đậu nát, khoảng 1 tiếng rưỡi (đậu đã cấp đông khoảng 1 tiếng).",
+        "zh": "把红豆、橙皮和清水放进锅里，大火烧开后转最小火，盖上锅盖慢慢煮，煮到用手指一捏就烂，大约一个半小时（冻过的豆子1小时左右）。"
+      },
+      "timerSec": 5400
+    },
+    {
+      "text": {
+        "vi": "Dùng máy xay cầm tay hoặc máy xay thường xay đến khi phần lớn đậu thành hỗn hợp sánh lỏng, vẫn còn lại ít hạt.",
+        "zh": "用手持料理棒或者搅拌机打一下，打到大部分红豆变成稀糊、还留着一些颗粒就停。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nếu dùng bột báng: cho vào cùng 240 ml nước nóng, đun lửa nhỏ nhất khoảng 12 phút đến khi hạt trong. Khuấy thường xuyên, vét đáy nồi, thiếu nước thì thêm.",
+        "zh": "如果加小西米，连同240毫升热水一起放进去，最小火煮12分钟左右，煮到西米变透明。期间要经常搅一搅、刮刮锅底，水不够就再加。"
+      },
+      "timerSec": 720
+    },
+    {
+      "text": {
+        "vi": "Tắt bếp, cho đường nâu và muối vào từ từ, vừa khuấy vừa nếm. Ăn nóng hoặc để nguội đều được.",
+        "zh": "关火后分几次加入红糖和盐，边搅边尝甜度。热着吃或者放凉了吃都可以。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Vội thì dùng đậu đỏ đóng hộp: đun nóng cả nước trong hộp, xay sơ, đặc quá thì thêm nước.",
+      "zh": "赶时间可以用红豆罐头，连汤一起加热，打一打，太稠就加点水。"
+    },
+    {
+      "vi": "Chè đặc lại khi nguội, thêm chút nước nóng là loãng ra.",
+      "zh": "红豆汤放凉后会变稠，加点热水调开就行。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nấu với bột báng mà không khuấy, không vét đáy thì rất dễ cháy đáy nồi.",
+      "zh": "加了西米以后不搅、不刮锅底，很容易糊锅。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ hộp kín trong tủ lạnh đến 4 ngày hoặc tủ đông đến 3 tháng; hâm lửa nhỏ, đặc quá thì thêm nước.",
+    "zh": "密封冷藏可放4天，冷冻可放3个月；小火加热，太稠就加点水。"
+  },
+  "substitutions": [
+    {
+      "id": "brown_sugar",
+      "with": {
+        "vi": "Đường trắng, đường phèn, mật ong hoặc sữa đặc",
+        "zh": "白糖、冰糖、蜂蜜或炼乳"
+      }
+    }
+  ],
+  "moods": {
+    "sad": 2,
+    "lonely": 2,
+    "homesick": 2,
+    "treat": 2
+  },
+  "weather": [
+    "cold",
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Sweet Red Bean Soup (红豆汤)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/sweet-red-bean-soup/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "red",
+    "brown"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "chao-ga",
+  "name": {
+    "vi": "Cháo gà",
+    "zh": "越南鸡肉粥"
+  },
+  "intlName": "Vietnamese chicken rice porridge",
+  "cuisine": "vn",
+  "dishType": "porridge",
+  "description": {
+    "vi": "Nồi cháo gà nấu từ gà nguyên con với gừng và hành tím, gạo rang qua cho thơm, ăn kèm thịt gà xé, rau răm và muối tiêu chanh.",
+    "zh": "整鸡加生姜和红葱头熬汤，大米先炒香再下锅煮粥，配上鸡丝、越南香菜和椒盐青柠蘸料。"
+  },
+  "prepMin": 5,
+  "cookMin": 60,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "whole_chicken",
+      "amount": 1600,
+      "unit": "g",
+      "note": {
+        "vi": "1 con khoảng 1,6 kg; giữ lại phần mỡ thừa",
+        "zh": "1只，约1.6公斤；多余的鸡油留着"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 2800,
+      "unit": "ml"
+    },
+    {
+      "id": "shallot",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "củ to",
+        "zh": "大个的"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 85,
+      "unit": "g"
+    },
+    {
+      "id": "cilantro",
+      "amount": 30,
+      "unit": "g",
+      "note": {
+        "vi": "1 bó, cho vào nồi nước dùng",
+        "zh": "1把，放进汤里一起煮"
+      }
+    },
+    {
+      "id": "rice",
+      "amount": 190,
+      "unit": "g",
+      "note": {
+        "vi": "gạo tám thơm (gạo jasmine)",
+        "zh": "茉莉香米"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp",
+      "optional": true,
+      "note": {
+        "vi": "dầu hành phi, hoặc dầu ăn thường",
+        "zh": "葱油，或普通食用油"
+      }
+    },
+    {
+      "id": "turmeric",
+      "amount": 0.25,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "black_pepper",
+      "unit": "pinch",
+      "scale": "taste",
+      "optional": true
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    },
+    {
+      "id": "vn_coriander",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "bean_sprouts",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "lime",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "pha muối tiêu chanh để chấm",
+        "zh": "调椒盐青柠蘸料"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Xát muối hột khắp trong ngoài con gà, rửa sạch và lau khô. Nhét chân gà vào trong bụng. Cắt phần mỡ thừa để riêng.",
+        "zh": "用粗盐把整鸡里外搓一遍，冲洗干净后擦干，把鸡爪塞进鸡肚子里。多余的鸡油切下来留着。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho gà, hành tím, gừng, ngò rí và nước vào nồi lớn. Đun sôi rồi hạ lửa vừa, ninh khoảng 30 phút. Xiên vào khớp đùi thấy nước trong, không còn hồng là gà chín.",
+        "zh": "大锅中放入整鸡、红葱头、生姜、香菜和清水，烧开后转中火煮约30分钟。用筷子扎鸡腿关节处，流出的汁水清澈、不带粉色就熟了。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Vớt gà ra, bỏ hành, gừng và ngò. Nếu muốn da gà săn, ngâm gà vào nước đá khoảng 3 phút. Trộn dầu với bột nghệ, phết lên da gà rồi xé thịt thành sợi.",
+        "zh": "捞出整鸡，把葱头、姜和香菜捞掉不要。想让鸡皮紧实的话，把鸡放进冰水里泡约3分钟。油和姜黄粉拌匀，刷在鸡皮上，再把鸡肉撕成细丝。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vo gạo đến khi nước trong rồi để ráo. Cho mỡ gà vào chảo thắng lấy khoảng 1 thìa canh mỡ (hoặc dùng dầu hành), rang gạo khoảng 5 phút.",
+        "zh": "大米淘洗到水变清，沥干。把鸡油放进平底锅里炼出约1汤匙油（也可以直接用葱油），下大米炒约5分钟。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Đổ gạo đã rang vào nồi nước dùng, bỏ phần mỡ thừa. Nấu lửa vừa nhỏ khoảng 30 phút, thường xuyên khuấy sát đáy nồi, đến khi hạt gạo nở nhừ vừa ý.",
+        "zh": "把炒好的米倒进鸡汤锅里，锅里剩的油不要。中小火煮约30分钟，要经常搅一搅锅底，煮到米粒开花、稠度合适。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Nêm muối, đường và hạt nêm gà cho vừa ăn. Múc cháo ra bát, xếp thịt gà xé lên, rắc tiêu, hành lá; ăn kèm rau răm, giá và muối tiêu chanh.",
+        "zh": "加盐、白糖和鸡精调味。盛入碗中，铺上鸡丝，撒胡椒粉和葱花，配越南香菜、豆芽和椒盐青柠蘸料一起吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Vội thì có thể bỏ qua bước rang gạo bằng mỡ gà, ngâm nước đá và phết dầu nghệ.",
+      "zh": "赶时间的话，用鸡油炒米、泡冰水和刷姜黄油这几步都可以省掉。"
+    },
+    {
+      "vi": "Dùng gạo tấm thì cháo sánh mịn hơn. Không có hạt nêm gà thì nêm thêm muối.",
+      "zh": "用碎米煮的粥更绵稠。没有鸡精的话，多放点盐调味就行。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Không khuấy đáy nồi trong lúc nấu gạo khiến cháo bị cháy khét.",
+      "zh": "煮米时不搅锅底，粥很容易糊底。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội rồi cho vào hộp kín, giữ tủ lạnh tối đa 2 ngày. Khi hâm, thêm chút nước và đun sôi lại.",
+    "zh": "放凉后装入密封盒冷藏，最多保存2天。加热时加少许水，重新煮开。"
+  },
+  "substitutions": [
+    {
+      "id": "chicken_bouillon",
+      "with": {
+        "vi": "Muối, nêm cho vừa ăn",
+        "zh": "用盐调味"
+      }
+    },
+    {
+      "id": "rice",
+      "with": {
+        "vi": "Gạo tấm, cho cháo sánh mịn hơn",
+        "zh": "碎米，煮出来更绵稠"
+      }
+    }
+  ],
+  "moods": {
+    "sad": 3,
+    "tired": 3,
+    "no_appetite": 3,
+    "homesick": 3,
+    "lonely": 2,
+    "stressed": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter",
+    "spring"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Vietnamese Chicken Porridge (Chao Ga)",
+    "publisher": "Vicky Pham",
+    "url": "https://vickypham.com/blog/vietnamese-chicken-porridge-chao-ga/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "white"
+  ]
+}

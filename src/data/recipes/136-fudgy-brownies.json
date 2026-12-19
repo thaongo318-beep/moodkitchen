@@ -1,0 +1,201 @@
+{
+  "id": "fudgy-brownies",
+  "name": {
+    "vi": "Bánh brownie",
+    "zh": "布朗尼"
+  },
+  "intlName": "Fudgy brownies",
+  "cuisine": "us",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "brown"
+  ],
+  "description": {
+    "vi": "Brownie sô cô la đậm vị, mặt bóng nứt nhẹ, ruột dẻo đặc kiểu \"fudgy\", có thêm sô cô la băm và sô cô la chip. Khuôn vuông 23 cm cắt được 16 miếng.",
+    "zh": "浓郁的巧克力布朗尼，表面亮亮的带细裂纹，里面湿润绵密，加了碎巧克力和巧克力豆。23厘米方模可以切16块。"
+  },
+  "prepMin": 10,
+  "cookMin": 30,
+  "restMin": 140,
+  "difficulty": "easy",
+  "servings": 8,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "butter",
+      "amount": 170,
+      "unit": "g",
+      "note": {
+        "vi": "bơ lạt, cắt miếng",
+        "zh": "无盐黄油，切块"
+      }
+    },
+    {
+      "id": "dark_chocolate",
+      "amount": 113,
+      "unit": "g",
+      "note": {
+        "vi": "loại semi-sweet hoặc bittersweet, băm thô, chia làm hai phần",
+        "zh": "半甜或苦甜巧克力，粗切碎，分成两份"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 333,
+      "unit": "g"
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "loại to, để ở nhiệt độ phòng",
+        "zh": "大个的，回到室温"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "cocoa_powder",
+      "amount": 84,
+      "unit": "g",
+      "note": {
+        "vi": "loại không đường, kiềm hóa hay tự nhiên đều được",
+        "zh": "无糖可可粉，碱化或天然的都可以"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "amount": 0.75,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chocolate_chips",
+      "amount": 180,
+      "unit": "g",
+      "note": {
+        "vi": "loại semi-sweet",
+        "zh": "半甜巧克力豆"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mixer",
+    "bowl",
+    "microwave",
+    "mold",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 177°C (350°F). Lót giấy nến vào khuôn vuông bằng kim loại 23 cm, để giấy dư ra ở hai cạnh đối diện để dễ nhấc bánh.",
+        "zh": "烤箱预热到177°C（350°F）。23厘米金属方模铺上油纸，两边对边各留出一截，方便之后提出来。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho bơ và một nửa sô cô la băm (56 g) vào bát dùng được cho lò vi sóng, quay từng đợt 30 giây, khuấy sau mỗi lần đến khi tan mịn. Để nguội bớt.",
+        "zh": "黄油和一半碎巧克力（56克）放进可微波的碗里，每次加热30秒，每次都搅一搅，直到完全化开顺滑。稍微放凉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dùng máy đánh trứng (đầu đánh dạng lồng) đánh đường với trứng ở tốc độ vừa cao khoảng 3 phút, đến khi đường tan, hỗn hợp nhạt màu và chảy thành dải.",
+        "zh": "用打蛋器（装球形打蛋头）中高速打糖和鸡蛋约3分钟，打到糖溶化、蛋液颜色变浅、提起能呈缎带状流下。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Đổ hỗn hợp bơ sô cô la còn ấm vào, thêm vani và đánh đều.",
+        "zh": "倒入温热的黄油巧克力液，加香草精，搅打均匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rây bột ca cao và bột mì vào, thêm muối, đánh tốc độ thấp hoặc trộn tay cho đều. Trộn nốt phần sô cô la băm còn lại và sô cô la chip vào. Bột sẽ rất đặc; dàn đều vào khuôn.",
+        "zh": "可可粉和面粉过筛加入，再加盐，用低速打匀或手动拌匀。拌入剩下的碎巧克力和巧克力豆。面糊会很稠，把它均匀抹平在模具里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng 28–30 phút rồi xiên tăm vào giữa thử: còn dính bột ướt thì nướng tiếp, cứ 2 phút kiểm tra lại; chỉ dính vài vụn ẩm là được. Thà nướng hơi non vì bánh còn chắc lại khi nguội.",
+        "zh": "烤28到30分钟后用牙签插中间测试：带出湿面糊就继续烤，每2分钟检查一次；只沾几粒湿润的碎屑就好了。宁可稍微欠一点，因为布朗尼晾凉后还会继续凝固。"
+      },
+      "timerSec": 1680
+    },
+    {
+      "text": {
+        "vi": "Để bánh nguội hẳn trong khuôn trên giá, nhấc ra bằng phần giấy dư, đặt lên thớt và cắt miếng vuông bằng dao sắc.",
+        "zh": "布朗尼连模具放在晾架上彻底晾凉，拉着油纸提出来放到砧板上，用锋利的刀切成方块。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Ở một mình thì cắt miếng, bọc riêng và cấp đông; lấy ra ngăn mát qua đêm rồi để về nhiệt độ phòng là ăn được.",
+      "zh": "一个人吃的话，切块后分别包好冷冻；吃前放冷藏室解冻一夜，再回到室温就可以了。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nướng đến khi tăm cắm vào rút ra sạch trơn: bánh sẽ khô, mất độ dẻo đặc.",
+      "zh": "烤到牙签插进去拔出来完全干净：布朗尼会变干，没有湿润绵密的口感。"
+    }
+  ],
+  "storage": {
+    "vi": "Đậy kín để ở nhiệt độ phòng tối đa 1 tuần, hoặc cấp đông tối đa 3 tháng.",
+    "zh": "盖好室温保存最多1周，也可以冷冻保存最多3个月。"
+  },
+  "substitutions": [
+    {
+      "id": "chocolate_chips",
+      "with": {
+        "vi": "Sô cô la thanh semi-sweet băm nhỏ",
+        "zh": "切碎的半甜巧克力块"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "sad": 3,
+    "lonely": 2,
+    "happy": 2,
+    "stressed": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Seriously Fudgy Homemade Brownies",
+    "publisher": "Sally's Baking Addiction",
+    "url": "https://sallysbakingaddiction.com/seriously-fudgy-homemade-brownies/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

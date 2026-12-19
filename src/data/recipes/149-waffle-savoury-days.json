@@ -1,0 +1,206 @@
+{
+  "id": "waffle-savoury-days",
+  "name": {
+    "vi": "Bánh waffle",
+    "zh": "华夫饼"
+  },
+  "intlName": "Waffles",
+  "cuisine": "other",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Waffle xốp nhẹ nhờ lòng trắng đánh bông trộn vào bột, nướng bằng khuôn waffle điện 5–7 phút mỗi mẻ, ăn nóng.",
+    "zh": "把打发的蛋白拌进面糊，华夫饼又松又轻，用电华夫饼机每次烤5到7分钟，趁热吃。"
+  },
+  "prepMin": 15,
+  "cookMin": 15,
+  "restMin": 10,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "trứng to, khoảng 60 g cả vỏ; tách lòng đỏ và lòng trắng",
+        "zh": "大个鸡蛋，带壳约60克；蛋黄蛋白分开"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 40,
+      "unit": "g",
+      "scale": "taste",
+      "note": {
+        "vi": "10 g cho lòng đỏ, 30 g cho lòng trắng (phần hướng dẫn ghi 20 g)",
+        "zh": "10克加蛋黄，30克加蛋白（步骤里写的是20克）"
+      }
+    },
+    {
+      "id": "butter",
+      "amount": 35,
+      "unit": "g",
+      "note": {
+        "vi": "đun chảy; thêm một ít để quét khuôn",
+        "zh": "融化；另备少许刷模具"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 170,
+      "unit": "g",
+      "note": {
+        "vi": "không đường",
+        "zh": "无糖"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "loại lỏng",
+        "zh": "液体香草精"
+      }
+    },
+    {
+      "id": "cake_flour",
+      "amount": 155,
+      "unit": "g"
+    },
+    {
+      "id": "baking_powder",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "id": "cream_of_tartar",
+      "amount": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "tools": [
+    "bowl",
+    "strainer",
+    "mixer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Tách trứng; âu và que đánh lòng trắng phải sạch, không dính dầu mỡ. Đánh lòng đỏ với 10 g đường đến khi bông nhẹ, vàng nhạt.",
+        "zh": "鸡蛋分开蛋黄蛋白，打蛋白的盆和打蛋头要干净无油。蛋黄加10克白糖打到轻盈发白。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khuấy bơ đun chảy vào lòng đỏ, rồi thêm sữa và vani. Rây bột mì và bột nở vào làm hai lần, trộn đến khi mịn.",
+        "zh": "蛋黄里先拌入融化黄油，再加牛奶和香草精。面粉和泡打粉分两次筛进去，拌到顺滑。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh lòng trắng với chút muối ở tốc độ vừa. Khi nổi bọt to thì cho cream of tartar; bọt mịn lại thì cho đường từ từ, tăng tốc độ cao, đánh đến gần bông cứng, chóp hơi cong.",
+        "zh": "蛋白加一小撮盐，用中速打。出现大气泡时加塔塔粉；气泡变细后慢慢加糖，转高速打到接近硬性发泡、尖角微微弯曲。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn khoảng 1/3 lòng trắng vào hỗn hợp lòng đỏ cho loãng, rồi nhẹ tay trộn phần còn lại vừa đều là dừng.",
+        "zh": "先取约三分之一蛋白霜拌进蛋黄糊里稀释，再轻轻翻拌剩下的蛋白霜，刚拌匀就停。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để bột nghỉ khoảng 10 phút trong lúc làm nóng khuôn waffle; bột nghỉ cho bánh xốp và hơi dai. Muốn bánh nhẹ như bông lan thì bỏ bước nghỉ và làm nóng khuôn từ trước khi đánh lòng trắng.",
+        "zh": "面糊静置约10分钟，同时预热华夫饼机；静置过的华夫饼蓬松又带点嚼劲。想要像蛋糕一样轻软，就跳过静置，在打蛋白前先把机器预热好。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Quét một lớp bơ mỏng lên hai mặt khuôn, đổ bột vào, đóng nắp nướng 5–7 phút, khoảng phút thứ 4 mở xem màu. Lặp lại đến hết bột, ăn nóng.",
+        "zh": "上下烤盘刷一层薄黄油，倒入面糊，盖上烤5到7分钟，第4分钟左右看看上色情况。重复直到面糊用完，趁热吃。"
+      },
+      "timerSec": 360
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cần một khuôn waffle điện (máy kẹp sandwich cũng dùng được). Dùng vani lỏng loại tốt, vani bột dễ làm bánh bị đắng.",
+      "zh": "需要电华夫饼机（三明治机也可以）。用品质好的液体香草精，香草粉容易让饼发苦。"
+    },
+    {
+      "vi": "Ăn một mình: nướng hết rồi để nguội, gói kín cấp đông, khi ăn rã đông và hâm nóng lại.",
+      "zh": "一个人吃：全部烤好放凉，包紧冷冻，吃的时候解冻再加热。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dùng baking soda thay bột nở: không thay được trong công thức này.",
+      "zh": "用小苏打代替泡打粉，这个配方里不能这样换。"
+    },
+    {
+      "vi": "Âu hoặc lòng trắng dính dầu mỡ, lòng đỏ: lòng trắng không bông được.",
+      "zh": "盆里有油或蛋白里混了蛋黄，蛋白就打不发。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội hẳn, gói kín và cấp đông; rã đông rồi hâm nóng trước khi ăn.",
+    "zh": "完全放凉后包紧冷冻；吃前解冻并加热。"
+  },
+  "substitutions": [
+    {
+      "id": "cake_flour",
+      "with": {
+        "vi": "130 g bột mì đa dụng + 25 g bột bắp (hoặc chỉ bột mì đa dụng, bánh kém xốp hơn)",
+        "zh": "130克中筋面粉加25克玉米淀粉（或只用中筋面粉，口感没那么松软）"
+      }
+    },
+    {
+      "id": "cream_of_tartar",
+      "with": {
+        "vi": "Giấm hoặc nước cốt chanh",
+        "zh": "白醋或柠檬汁"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 3,
+    "treat": 2,
+    "lonely": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "leftovers"
+  ],
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "source": {
+    "title": "[VIDEO] Cách làm Waffle",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/video-cach-lam-waffle/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

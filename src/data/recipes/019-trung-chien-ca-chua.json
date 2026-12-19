@@ -1,0 +1,181 @@
+{
+  "id": "trung-chien-ca-chua",
+  "name": {
+    "vi": "Trứng chiên cà chua hành tây",
+    "zh": "越式番茄洋葱煎蛋"
+  },
+  "intlName": "Vietnamese omelet with tomatoes and onions",
+  "cuisine": "vn",
+  "dishType": "egg",
+  "description": {
+    "vi": "Trứng đánh với nước mắm, chiên cùng cà chua, hành tây và hành lá, xong trong 10 phút.",
+    "zh": "鸡蛋加鱼露打散，和西红柿、洋葱、小葱一起煎，10分钟就能上桌。"
+  },
+  "prepMin": 7,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "quả to",
+        "zh": "大个"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt khúc 5 cm",
+        "zh": "切成5厘米的段"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "loại nhỏ, thái mỏng",
+        "zh": "小个，切细丝"
+      }
+    },
+    {
+      "id": "tomato",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cỡ vừa, cắt múi cau",
+        "zh": "中等大小，切瓣"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đánh trứng với muối, tiêu và nước mắm.",
+        "zh": "鸡蛋加盐、黑胡椒粉和鱼露打散。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu ở lửa vừa, xào hành tây khoảng 1 phút cho thơm. Thêm cà chua, xào khoảng 1 phút đến khi hơi mềm.",
+        "zh": "中火热油，下洋葱炒约1分钟出香味。加入西红柿再炒约1分钟，炒到稍微变软。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Cho hành lá vào rồi đổ trứng đều khắp chảo. Sau 10–15 giây, dùng xẻng gạt mép trứng đã chín vào giữa cho phần trứng lỏng chảy ra ngoài.",
+        "zh": "放入葱段，再把蛋液均匀倒满锅。10到15秒后，用锅铲把边上凝固的蛋推向中间，让生蛋液流到外圈。"
+      },
+      "timerSec": 15
+    },
+    {
+      "text": {
+        "vi": "Chiên khoảng 2 phút đến khi mặt dưới vàng lấm tấm. Cắt làm 4 cho dễ lật, chiên mặt kia khoảng 30 giây.",
+        "zh": "煎约2分钟，到底面出现金黄斑点。用锅铲切成4块方便翻面，另一面再煎约30秒。"
+      },
+      "timerSec": 150
+    },
+    {
+      "text": {
+        "vi": "Ăn nóng với cơm trắng, chấm thêm nước mắm hoặc xì dầu.",
+        "zh": "趁热配白米饭，可以再蘸点鱼露或生抽。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nếu trứng dính chảo, rưới thêm chút dầu quanh mép.",
+      "zh": "如果粘锅，沿锅边再淋一点油。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Lửa quá to làm mặt dưới cháy trong khi bên trên còn sống.",
+      "zh": "火太大，底面煎焦了上面还是生的。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay.",
+    "zh": "现煎现吃最好。"
+  },
+  "substitutions": [
+    {
+      "id": "fish_sauce",
+      "with": {
+        "vi": "Xì dầu",
+        "zh": "生抽"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 3,
+    "no_motivation": 3,
+    "homesick": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Vietnamese Omelet with Tomatoes and Onions",
+    "publisher": "Delightful Plate (Sophie Pham)",
+    "url": "https://delightfulplate.com/pan-fried-eggs-and-tomatoes/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "yellow",
+    "red",
+    "green"
+  ]
+}

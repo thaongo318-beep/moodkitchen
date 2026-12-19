@@ -1,0 +1,150 @@
+{
+  "id": "overnight-oats",
+  "name": {
+    "vi": "Yến mạch ngâm qua đêm",
+    "zh": "隔夜燕麦杯"
+  },
+  "intlName": "Overnight oats",
+  "cuisine": "us",
+  "dishType": "snack",
+  "description": {
+    "vi": "Tối trộn sẵn yến mạch, sữa, đường nâu, quế và hạt chia trong hũ, sáng mở tủ lạnh là có bữa sáng mát lạnh, không cần bật bếp.",
+    "zh": "前一晚把燕麦片、牛奶、红糖、肉桂粉和奇亚籽在罐子里拌好，第二天早上打开冰箱就是一份冰凉的早餐，完全不用开火。"
+  },
+  "prepMin": 5,
+  "cookMin": 0,
+  "restMin": 480,
+  "difficulty": "easy",
+  "servings": 1,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "oats",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cinnamon",
+      "amount": 0.125,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chia_seeds",
+      "amount": 0.5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "unit": "pinch",
+      "scale": "taste"
+    }
+  ],
+  "tools": [
+    "jar"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho yến mạch, đường nâu, quế, hạt chia và muối vào hũ có nắp loại khoảng 240 ml.",
+        "zh": "把燕麦片、红糖、肉桂粉、奇亚籽和盐放进容量约240毫升的带盖罐子里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ sữa vào, khuấy hoặc lắc đều đến khi hạt chia và đường không còn vón cục.",
+        "zh": "倒入牛奶，搅拌或摇匀，直到奇亚籽和糖不再结块。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy nắp, để tủ lạnh ít nhất 15 phút và tối đa 12 giờ; để qua đêm là tiện nhất.",
+        "zh": "盖上盖子放进冰箱，至少冷藏15分钟，最多12小时，放一夜最方便。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi ăn mới thêm trái cây và đồ giòn lên trên. Đặc quá thì thêm chút sữa; loãng quá thì thêm ít yến mạch hoặc hạt chia và để thêm một lúc.",
+        "zh": "吃之前再加水果和坚果之类的配料。太稠就加一点牛奶；太稀就再加些燕麦片或奇亚籽，多放一会儿。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thử biến tấu chuối và óc chó: trước khi ăn, thêm khoảng 1/3 quả chuối thái hạt lựu và 1 thìa canh óc chó.",
+      "zh": "可以试试香蕉核桃口味：吃之前加上约三分之一根香蕉丁和1汤匙核桃。"
+    },
+    {
+      "vi": "Không thích vị yến mạch sống thì nướng yến mạch khoảng 10 phút ở 175°C trước khi ngâm.",
+      "zh": "不喜欢生燕麦的味道，可以先把燕麦放进烤箱，175°C烤约10分钟再泡。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dùng yến mạch cắt hạt hoặc yến mạch ăn liền: hai loại này hút nước khác nên kết cấu không ngon bằng yến mạch cán dẹt.",
+      "zh": "用钢切燕麦或即食燕麦：它们吸水的方式不一样，口感不如传统燕麦片。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ trong hộp kín ở tủ lạnh 4–5 ngày, ngon nhất trong 12 giờ đầu; chỉ thêm đồ ăn kèm khi chuẩn bị ăn.",
+    "zh": "密封冷藏可放4到5天，12小时内吃口感最好；配料等要吃的时候再加。"
+  },
+  "substitutions": [
+    {
+      "id": "milk",
+      "with": {
+        "vi": "Sữa thực vật (sữa đậu nành, sữa yến mạch)",
+        "zh": "植物奶（豆浆、燕麦奶）"
+      }
+    },
+    {
+      "id": "brown_sugar",
+      "with": {
+        "vi": "Chất ngọt khác, hoặc bỏ qua",
+        "zh": "其他甜味料，或者不加"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 3,
+    "no_appetite": 2,
+    "tired": 2,
+    "stressed": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer"
+  ],
+  "traits": [
+    "no_cook",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Overnight Oats (Base Recipe plus Variations)",
+    "publisher": "Budget Bytes (Jess Rice)",
+    "url": "https://www.budgetbytes.com/overnight-oats-base-recipe-plus-variations/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "brown"
+  ]
+}

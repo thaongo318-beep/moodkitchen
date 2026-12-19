@@ -1,0 +1,192 @@
+{
+  "id": "che-bap",
+  "name": {
+    "vi": "Chè bắp",
+    "zh": "越南椰汁玉米甜汤"
+  },
+  "intlName": "Che bap (Vietnamese sweet corn pudding)",
+  "cuisine": "vn",
+  "dishType": "dessert",
+  "description": {
+    "vi": "Chè bắp kiểu miền Nam: nước nấu từ lõi bắp và lá dứa, thêm nếp và bắp bào cho sánh, rưới nước cốt dừa béo thơm, ăn nóng hay lạnh đều được.",
+    "zh": "越南南部做法：用玉米芯和斑斓叶熬底，加入糯米和刨下的玉米粒煮到浓稠，淋上香浓椰浆，热吃冷吃都可以。"
+  },
+  "prepMin": 10,
+  "cookMin": 40,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "corn",
+      "amount": 1,
+      "unit": "piece"
+    },
+    {
+      "id": "glutinous_rice",
+      "amount": 50,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1/4 chén, ngâm nước",
+        "zh": "约1/4杯，提前泡水"
+      }
+    },
+    {
+      "id": "pandan",
+      "unit": "to_taste",
+      "note": {
+        "vi": "2–3 lá, thắt nút",
+        "zh": "2到3片，打个结"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 950,
+      "unit": "ml"
+    },
+    {
+      "id": "rock_sugar",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "2–3 thìa canh cho chè, thêm 1,5 thìa nhỏ cho nước cốt dừa",
+        "zh": "2到3汤匙煮甜汤，另加1.5茶匙调椰浆"
+      }
+    },
+    {
+      "id": "coconut_cream",
+      "amount": 240,
+      "unit": "ml"
+    },
+    {
+      "id": "tapioca_starch",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "hòa với 1 thìa nhỏ nước",
+        "zh": "用1茶匙水调开"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "grater",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm nếp trong nhiều nước trong lúc chuẩn bị các thứ khác.",
+        "zh": "糯米用足量的水泡着，同时准备其他材料。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dùng bàn bào bào hạt bắp ra khỏi lõi, để riêng phần bắp bào; giữ lại lõi.",
+        "zh": "用擦丝器把玉米粒从玉米芯上刨下来，放一边；玉米芯留着。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho lõi bắp, lá dứa và 950 ml nước vào nồi, đun lửa vừa đến sôi rồi để sôi liu riu 30 phút.",
+        "zh": "玉米芯、斑斓叶和950毫升水放进锅里，中火烧开后保持小火微沸30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Vớt bỏ lõi bắp và lá dứa. Cho nếp đã để ráo vào, khuấy đến khi sôi lại, nấu 10–15 phút đến khi hạt nếp nở hết, nhớ khuấy thường xuyên cho khỏi khê.",
+        "zh": "捞出玉米芯和斑斓叶，放入沥干的糯米，搅拌到重新沸腾，煮10到15分钟到米粒完全开花，要经常搅动以免粘锅。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Cho bắp bào vào, nấu thêm 10–15 phút, khuấy đều nhất là lúc gần xong, đến khi chè sánh như cháo yến mạch (đặc loãng tùy ý). Thêm đường phèn khuấy tan, nếm và chỉnh lại.",
+        "zh": "加入刨好的玉米，再煮10到15分钟，越到后面越要勤搅，煮到像燕麦粥那样浓稠（稀稠随个人喜好）。加冰糖搅到化开，尝一下再调整。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Nước cốt dừa: đun nước cốt dừa với 1,5 thìa nhỏ đường phèn đến khi lăn tăn, không để sôi bùng. Hòa bột năng với 1 thìa nhỏ nước, từ từ khuấy vào đến khi sánh, sôi lại thì tắt bếp.",
+        "zh": "椰浆淋汁：椰浆加1.5茶匙冰糖小火加热到微微冒泡，不要大滚。木薯淀粉用1茶匙水调开，慢慢搅进去直到变稠，再次微沸就关火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Múc chè ra chén, rưới nước cốt dừa lên. Ăn nóng, để nguội hay ăn lạnh đều được.",
+        "zh": "把甜汤盛到碗里，淋上椰浆。热的、常温的、冰的都好吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Không có lá dứa thì nhỏ vài giọt vani ngay trước khi tắt bếp.",
+      "zh": "没有斑斓叶的话，关火前滴几滴香草精。"
+    },
+    {
+      "vi": "Bài gốc còn một cách nấu kiểu miền Bắc không có nếp, nhưng cách có nếp này để lạnh vẫn giữ được độ ngon.",
+      "zh": "原文还有一种不加糯米的北方做法，不过加糯米的这种冷藏后口感依然很好。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Không khuấy ở những phút cuối: nếp và bắp dễ bén khê dưới đáy nồi.",
+      "zh": "最后几分钟不搅动，糯米和玉米很容易粘锅烧焦。"
+    }
+  ],
+  "storage": {
+    "vi": "Chè giữ tủ lạnh vẫn ngon và ăn lạnh được; nước cốt dừa để riêng, khi ăn mới rưới.",
+    "zh": "甜汤冷藏后依然好吃，可以冰着吃；椰浆单独存放，吃的时候再淋。"
+  },
+  "substitutions": [
+    {
+      "id": "rock_sugar",
+      "with": {
+        "vi": "Đường cát trắng",
+        "zh": "白砂糖"
+      }
+    },
+    {
+      "id": "tapioca_starch",
+      "with": {
+        "vi": "Bột bắp",
+        "zh": "玉米淀粉"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "sad": 2,
+    "treat": 2,
+    "homesick": 2
+  },
+  "weather": [
+    "hot",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Vietnamese Sweet Corn Pudding (Chè Bắp/Chè Ngô)",
+    "publisher": "Delightful Plate",
+    "url": "https://delightfulplate.com/vietnamese-sweet-corn-pudding/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "white"
+  ]
+}

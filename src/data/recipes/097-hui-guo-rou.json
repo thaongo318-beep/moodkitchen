@@ -1,0 +1,219 @@
+{
+  "id": "hui-guo-rou",
+  "name": {
+    "vi": "Thịt ba chỉ xào hai lần kiểu Tứ Xuyên",
+    "zh": "回锅肉"
+  },
+  "intlName": "Twice-cooked pork",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thịt ba chỉ luộc chín, thái lát mỏng rồi xào xém cạnh với tương đậu cay, tàu xì, tỏi tây và ớt. Đậm vị, cay thơm, rất hao cơm.",
+    "zh": "五花肉先煮熟再切薄片，下锅煸到微卷出油，配上豆瓣酱、豆豉、蒜苗和鲜辣椒一起炒，咸鲜微辣，特别下饭。"
+  },
+  "prepMin": 10,
+  "cookMin": 35,
+  "difficulty": "medium",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_belly",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "để nguyên miếng",
+        "zh": "整块"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "5 lát",
+        "zh": "5片"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "doubanjiang",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nên dùng loại tương đậu tằm cay có dầu đỏ",
+        "zh": "最好用红油豆瓣"
+      }
+    },
+    {
+      "id": "fermented_black_beans",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "loại khô, không phải loại ngâm nước muối; có thể rửa qua và băm",
+        "zh": "用干豆豉，不要泡在盐水里的那种；可以冲一下再剁碎"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát",
+        "zh": "切片"
+      }
+    },
+    {
+      "id": "leek_scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 cây tỏi tây nhỏ, cắt xéo; cách truyền thống dùng tỏi non",
+        "zh": "1根细的韭葱，斜刀切段；传统做法用青蒜"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 2,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "ớt đỏ tươi, cắt xéo",
+        "zh": "新鲜红辣椒，斜切"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "unit": "pinch"
+    }
+  ],
+  "tools": [
+    "pot",
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho miếng thịt và gừng vào nồi, đổ nước ngập thịt. Đun sôi lớn rồi hạ lửa nhỏ, luộc 30 phút (miếng to thì lâu hơn). Lấy đũa xiên thử, thịt vẫn hơi cứng một chút là được.",
+        "zh": "五花肉和姜片放进锅里，加水没过肉。大火烧开后转小火煮30分钟，肉块大就多煮一会儿。用筷子戳一下，还稍微有点阻力就可以了。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Vớt thịt ra, thả vào bát nước lạnh. Khi đủ nguội để cầm, thái ngang thành lát mỏng khoảng 4 mm (thịt nhiều mỡ thì thái mỏng hơn), rồi thấm thật khô bằng giấy bếp.",
+        "zh": "捞出五花肉，放进冷水里泡凉。不烫手了就横着切成4毫米左右的薄片，肥肉多的话切得更薄一点，再用厨房纸吸干水分。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun chảo ở lửa lớn đến khi bốc khói, cho dầu rồi cho thịt vào, đảo liên tục đến khi thịt hơi vàng. Gắp thịt ra đĩa, để lại dầu trong chảo.",
+        "zh": "炒锅大火烧到冒烟，倒油，下肉片不停翻炒，煸到肉片微微焦黄。把肉盛出来，油留在锅里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hạ lửa nhỏ, cho tương đậu cay, tàu xì và tỏi vào dầu, xào khoảng 30 giây cho thơm.",
+        "zh": "转小火，放入豆瓣酱、豆豉和蒜片，炒30秒左右炒出香味。"
+      },
+      "timerSec": 30
+    },
+    {
+      "text": {
+        "vi": "Tăng lửa lớn, trút thịt trở lại chảo. Cho tỏi tây, ớt, rượu, xì dầu và đường vào, xào đến khi tỏi tây và ớt vừa mềm nhưng còn hơi giòn. Bày ra ăn ngay.",
+        "zh": "转大火，把肉片倒回锅里，加入韭葱、辣椒、料酒、生抽和糖，炒到葱段和辣椒刚刚断生、还带点脆就出锅，趁热吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thấm khô thịt sau khi luộc và sau khi thái để dầu đỡ bắn.",
+      "zh": "肉煮好后和切片后都要吸干水分，下锅时才不容易溅油。"
+    },
+    {
+      "vi": "Chảo chống dính thì cho dầu vào trước rồi mới đun, đừng đun chảo không.",
+      "zh": "不粘锅不要空烧，先放油再加热。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào quá lâu ở bước cuối làm thịt khô và cứng.",
+      "zh": "最后一步炒太久，肉片会变干变柴。"
+    },
+    {
+      "vi": "Phi tương đậu, tàu xì và tỏi ở lửa lớn dễ bị cháy khét.",
+      "zh": "豆瓣酱、豆豉和蒜片用大火炒，很容易炒糊。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; phần thừa cho hộp kín để tủ lạnh, ăn trong 2 ngày.",
+    "zh": "现炒现吃最香，吃不完就密封冷藏，2天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "leek_scallion",
+      "with": {
+        "vi": "Tỏi non hoặc cần tây",
+        "zh": "青蒜或芹菜"
+      }
+    },
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Đậu phụ lăn bột bắp chiên vàng cho bản chay",
+        "zh": "豆腐裹淀粉煎黄，做成素版"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "happy": 2,
+    "treat": 2,
+    "try_new": 2
+  },
+  "weather": [
+    "cold",
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Twice Cooked Pork (Hui Guo Rou, 回锅肉)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/twice-cooked-pork-fast-version/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "red",
+    "green"
+  ]
+}

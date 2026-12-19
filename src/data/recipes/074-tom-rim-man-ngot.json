@@ -1,0 +1,165 @@
+{
+  "id": "tom-rim-man-ngot",
+  "name": {
+    "vi": "Tôm rim mặn ngọt",
+    "zh": "越式鱼露焖虾"
+  },
+  "intlName": "Vietnamese sweet and savory braised shrimp",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Tôm bóc vỏ xào săn rồi rim lửa nhỏ với nước mắm và đường đến khi gần cạn, rắc tiêu và tỏi phi.",
+    "zh": "虾去壳后先炒紧实，再加鱼露和糖小火焖到汤汁快收干，最后撒胡椒粉和炸蒜，咸甜下饭。"
+  },
+  "prepMin": 10,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "shrimp",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "tôm lớn, bóc vỏ, làm sạch",
+        "zh": "大虾，去壳去虾线"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "phần đầu trắng, thái nhỏ",
+        "zh": "只用葱白，切碎"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 50,
+      "unit": "ml",
+      "note": {
+        "vi": "một ít",
+        "zh": "少许"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "garlic",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "băm, phi vàng để rắc lên",
+        "zh": "切末炸黄，撒在上面"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Bóc vỏ tôm, bỏ chỉ đen và rửa sạch.",
+        "zh": "虾剥壳，挑去虾线，洗净。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phi thơm đầu hành với dầu, cho tôm vào đảo đến khi tôm săn lại.",
+        "zh": "锅里放油，把葱白炒香，下虾翻炒到虾身变紧实。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thêm ít nước, nước mắm và đường, hạ lửa nhỏ, đảo đều cho tôm thấm vị.",
+        "zh": "加少许水、鱼露和糖，转小火，边翻边焖，让虾吸收味道。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi nước rim cạn bớt thì gắp tôm ra đĩa, rắc tiêu xay và tỏi phi.",
+        "zh": "汤汁收得差不多时把虾盛出，撒上现磨胡椒粉和炸蒜。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Rim lửa nhỏ và đảo thường xuyên vì đường dễ cháy khi nước cạn.",
+      "zh": "保持小火并经常翻动，汤汁变少后糖很容易焦。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Rim quá lâu: tôm bị khô và cứng.",
+      "zh": "焖太久，虾肉会变干变硬。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2 ngày, hâm lại trên chảo với chút nước.",
+    "zh": "密封冷藏可放2天，回锅时加一点水加热。"
+  },
+  "substitutions": [
+    {
+      "id": "scallion",
+      "with": {
+        "vi": "Hành tím băm",
+        "zh": "红葱头末"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "treat": 2,
+    "happy": 2
+  },
+  "weather": [
+    "rainy",
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Tôm rim mặn ngọt",
+    "publisher": "Cookpad Vietnam (Annie Vo)",
+    "url": "https://cookpad.com/vn/cong-thuc/24872680",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "orange",
+    "red"
+  ]
+}

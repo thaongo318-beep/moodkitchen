@@ -1,0 +1,249 @@
+{
+  "colors": [
+    {
+      "id": "red",
+      "hex": "#d93a2b",
+      "ink": "#fff",
+      "name": {
+        "vi": "Đỏ",
+        "zh": "红色"
+      },
+      "meaning": {
+        "vi": "Năng lượng, nồng nhiệt",
+        "zh": "热情、充满能量"
+      },
+      "mood": {
+        "vi": "Hào hứng, muốn món đậm vị",
+        "zh": "兴奋，想吃浓郁的"
+      }
+    },
+    {
+      "id": "orange",
+      "hex": "#f08a24",
+      "ink": "#1f1300",
+      "name": {
+        "vi": "Cam",
+        "zh": "橙色"
+      },
+      "meaning": {
+        "vi": "Ấm áp, vui vẻ",
+        "zh": "温暖、开朗"
+      },
+      "mood": {
+        "vi": "Muốn ấm lòng, dễ chịu",
+        "zh": "想要暖心、舒服"
+      }
+    },
+    {
+      "id": "yellow",
+      "hex": "#f5c518",
+      "ink": "#2a2100",
+      "name": {
+        "vi": "Vàng",
+        "zh": "黄色"
+      },
+      "meaning": {
+        "vi": "Tươi sáng, lạc quan",
+        "zh": "明亮、乐观"
+      },
+      "mood": {
+        "vi": "Muốn vui lên",
+        "zh": "想让心情变好"
+      }
+    },
+    {
+      "id": "green",
+      "hex": "#3a9a4b",
+      "ink": "#fff",
+      "name": {
+        "vi": "Xanh lá",
+        "zh": "绿色"
+      },
+      "meaning": {
+        "vi": "Tươi mới, cân bằng",
+        "zh": "清新、平衡"
+      },
+      "mood": {
+        "vi": "Muốn nhẹ nhõm, thanh mát",
+        "zh": "想轻松、清爽一点"
+      }
+    },
+    {
+      "id": "blue",
+      "hex": "#2f6fd1",
+      "ink": "#fff",
+      "name": {
+        "vi": "Xanh dương",
+        "zh": "蓝色"
+      },
+      "meaning": {
+        "vi": "Bình tĩnh, mát mẻ",
+        "zh": "平静、凉爽"
+      },
+      "mood": {
+        "vi": "Muốn thư giãn, dịu lại",
+        "zh": "想放松、静下来"
+      }
+    },
+    {
+      "id": "purple",
+      "hex": "#7d4bb3",
+      "ink": "#fff",
+      "name": {
+        "vi": "Tím",
+        "zh": "紫色"
+      },
+      "meaning": {
+        "vi": "Lạ, sáng tạo",
+        "zh": "特别、有创意"
+      },
+      "mood": {
+        "vi": "Muốn thử điều mới",
+        "zh": "想尝试新东西"
+      }
+    },
+    {
+      "id": "pink",
+      "hex": "#ec7fa9",
+      "ink": "#2b0716",
+      "name": {
+        "vi": "Hồng",
+        "zh": "粉色"
+      },
+      "meaning": {
+        "vi": "Dịu dàng, ngọt ngào",
+        "zh": "温柔、甜美"
+      },
+      "mood": {
+        "vi": "Muốn được chiều chuộng",
+        "zh": "想宠爱自己"
+      }
+    },
+    {
+      "id": "white",
+      "hex": "#f7f5ef",
+      "ink": "#222",
+      "name": {
+        "vi": "Trắng",
+        "zh": "白色"
+      },
+      "meaning": {
+        "vi": "Nhẹ nhàng, sạch sẽ",
+        "zh": "素净、简单"
+      },
+      "mood": {
+        "vi": "Muốn món nhẹ bụng",
+        "zh": "想吃清淡的"
+      }
+    },
+    {
+      "id": "brown",
+      "hex": "#8a5a33",
+      "ink": "#fff",
+      "name": {
+        "vi": "Nâu",
+        "zh": "棕色"
+      },
+      "meaning": {
+        "vi": "Đầm ấm, quen thuộc",
+        "zh": "踏实、熟悉"
+      },
+      "mood": {
+        "vi": "Muốn được an ủi, no lâu",
+        "zh": "想被安慰、吃得踏实"
+      }
+    },
+    {
+      "id": "black",
+      "hex": "#262626",
+      "ink": "#fff",
+      "name": {
+        "vi": "Đen",
+        "zh": "黑色"
+      },
+      "meaning": {
+        "vi": "Sâu lắng, đậm đà",
+        "zh": "沉稳、浓郁"
+      },
+      "mood": {
+        "vi": "Muốn món đậm, khác thường",
+        "zh": "想吃浓郁、不寻常的"
+      }
+    }
+  ],
+  "wishes": [
+    {
+      "id": "energy",
+      "label": {
+        "vi": "Có thêm năng lượng",
+        "zh": "更有活力"
+      },
+      "colors": [
+        "red",
+        "orange",
+        "yellow"
+      ]
+    },
+    {
+      "id": "calm",
+      "label": {
+        "vi": "Bình tĩnh, thư thái",
+        "zh": "平静放松"
+      },
+      "colors": [
+        "blue",
+        "green",
+        "white"
+      ]
+    },
+    {
+      "id": "warm",
+      "label": {
+        "vi": "Ấm áp, được an ủi",
+        "zh": "温暖安心"
+      },
+      "colors": [
+        "brown",
+        "orange",
+        "red"
+      ]
+    },
+    {
+      "id": "cheerful",
+      "label": {
+        "vi": "Vui tươi hơn",
+        "zh": "更开心"
+      },
+      "colors": [
+        "yellow",
+        "pink",
+        "orange"
+      ]
+    },
+    {
+      "id": "fresh",
+      "label": {
+        "vi": "Nhẹ nhõm, tươi mới",
+        "zh": "清爽轻松"
+      },
+      "colors": [
+        "green",
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "pampered",
+      "label": {
+        "vi": "Được tự chiều mình",
+        "zh": "犒劳自己"
+      },
+      "colors": [
+        "pink",
+        "purple",
+        "brown",
+        "black"
+      ]
+    }
+  ]
+}

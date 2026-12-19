@@ -1,0 +1,144 @@
+{
+  "id": "iced-matcha-latte",
+  "name": {
+    "vi": "Matcha latte đá",
+    "zh": "冰抹茶拿铁"
+  },
+  "intlName": "Iced matcha latte",
+  "cuisine": "jp",
+  "dishType": "drink",
+  "description": {
+    "vi": "Bột matcha đánh tan với chút nước lạnh, đổ lên đá rồi thêm sữa: mát lạnh, vị trà xanh rõ, ngọt tùy ý. Pha trong 5 phút, không cần bật bếp.",
+    "zh": "抹茶粉用少量冷水搅开，倒在冰块上再加牛奶，冰凉爽口，茶味清晰，甜度随意。5分钟就能做好，不用开火。"
+  },
+  "prepMin": 5,
+  "cookMin": 0,
+  "difficulty": "easy",
+  "servings": 1,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "matcha",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "dùng ½ thìa cà phê nếu muốn vị nhẹ",
+        "zh": "想淡一点就用半茶匙"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 60,
+      "unit": "ml",
+      "note": {
+        "vi": "nước lạnh",
+        "zh": "冷水"
+      }
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste"
+    },
+    {
+      "id": "milk",
+      "amount": 180,
+      "unit": "ml",
+      "note": {
+        "vi": "loại sữa nào cũng được",
+        "zh": "任何奶都可以"
+      }
+    },
+    {
+      "id": "honey",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "hoặc siro phong, chất tạo ngọt khác",
+        "zh": "也可以用枫糖浆或其他甜味剂"
+      }
+    }
+  ],
+  "tools": [
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rây bột matcha vào bát nhỏ, thêm nước lạnh và đánh thật mạnh đến khi tan đều.",
+        "zh": "抹茶粉过筛到小碗里，加冷水，用力搅打到完全化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho đá vào ly, đổ phần matcha vào.",
+        "zh": "杯子里装满冰块，倒入抹茶液。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rót sữa lên trên, khuấy đều và thêm mật ong nếu thích ngọt. Có máy xay thì có thể xay matcha, nước và sữa đến khi nổi bọt rồi rót lên đá.",
+        "zh": "倒入牛奶搅匀，喜欢甜的话加点蜂蜜。也可以把抹茶粉、水和牛奶一起放进搅拌机打到起泡，再倒在冰块上。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Matcha rất dễ vón cục nên luôn rây trước khi cho nước; dùng chổi tre hoặc máy đánh sữa sẽ tan nhanh hơn.",
+      "zh": "抹茶很容易结块，加水前一定要先过筛；用茶筅或电动奶泡器更容易搅开。"
+    },
+    {
+      "vi": "Chọn loại matcha chỉ có trà xanh, không pha sẵn đường, để tự chỉnh độ ngọt.",
+      "zh": "选配料只有绿茶、不含糖的抹茶粉，甜度自己掌握。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ bột matcha thẳng vào sữa lạnh: bột vón cục, khó tan.",
+      "zh": "把抹茶粉直接倒进冷牛奶：会结成小疙瘩，很难化开。"
+    }
+  ],
+  "storage": {
+    "vi": "Pha xong uống ngay; để lâu đá tan làm nhạt vị.",
+    "zh": "现做现喝，放久了冰块融化，味道会变淡。"
+  },
+  "substitutions": [
+    {
+      "id": "milk",
+      "with": {
+        "vi": "Sữa yến mạch, sữa hạnh nhân hoặc sữa dừa",
+        "zh": "燕麦奶、杏仁奶或椰奶"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "irritated": 2,
+    "tired": 1,
+    "treat": 2
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "no_cook",
+    "beginner",
+    "solo"
+  ],
+  "source": {
+    "title": "Iced Matcha Latte",
+    "publisher": "Love and Lemons (Jeanine Donofrio)",
+    "url": "https://www.loveandlemons.com/iced-matcha-latte/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "white"
+  ]
+}

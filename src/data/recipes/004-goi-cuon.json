@@ -1,0 +1,291 @@
+{
+  "id": "goi-cuon",
+  "name": {
+    "vi": "Gỏi cuốn tôm thịt",
+    "zh": "越南鲜虾春卷"
+  },
+  "intlName": "Vietnamese fresh spring rolls",
+  "cuisine": "vn",
+  "dishType": "roll",
+  "description": {
+    "vi": "Bánh tráng cuốn tôm, thịt ba chỉ, bún và rau sống, chấm sốt tương đen bơ đậu phộng phi tỏi. Mát, nhẹ và nhiều rau.",
+    "zh": "用米纸卷上鲜虾、五花肉、米线和生菜香草，蘸蒜香海鲜花生酱吃，清爽不腻，蔬菜满满。"
+  },
+  "prepMin": 30,
+  "cookMin": 50,
+  "difficulty": "medium",
+  "servings": 5,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_belly",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "1 củ vừa, bổ đôi, để luộc thịt",
+        "zh": "1个中等大小，对半切开，煮肉用"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "cho vào nồi luộc thịt",
+        "zh": "放进煮肉的水里"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1.25,
+      "unit": "tsp",
+      "note": {
+        "vi": "1 thìa cà phê luộc thịt, 1/4 thìa luộc tôm",
+        "zh": "1茶匙煮肉，1/4茶匙煮虾"
+      }
+    },
+    {
+      "id": "shrimp",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "tôm cỡ vừa (31–35 con/pound), rã đông hẳn",
+        "zh": "中号虾（每磅31到35只），要完全解冻"
+      }
+    },
+    {
+      "id": "lettuce",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "1 cây xà lách lá",
+        "zh": "1棵散叶生菜"
+      }
+    },
+    {
+      "id": "mint_herbs",
+      "amount": 20,
+      "unit": "g",
+      "note": {
+        "vi": "nửa bó húng lủi",
+        "zh": "半把薄荷"
+      }
+    },
+    {
+      "id": "garlic_chives",
+      "amount": 20,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "nửa bó",
+        "zh": "半把"
+      }
+    },
+    {
+      "id": "rice_paper",
+      "amount": 10,
+      "unit": "piece",
+      "note": {
+        "vi": "mỗi cuốn một tờ",
+        "zh": "每卷一张"
+      }
+    },
+    {
+      "id": "rice_vermicelli",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1/3 gói bún khô sợi nhỏ hoặc bánh hỏi",
+        "zh": "约1/3包细干米粉"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ, để làm nước chấm",
+        "zh": "切末，做蘸酱用"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "hoisin",
+      "amount": 8,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "peanut_butter",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "2–3 thìa canh",
+        "zh": "2到3汤匙"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 120,
+      "unit": "ml",
+      "note": {
+        "vi": "cho nước chấm",
+        "zh": "调蘸酱用"
+      }
+    },
+    {
+      "id": "peanut",
+      "unit": "to_taste",
+      "note": {
+        "vi": "giã nhỏ, rắc lên nước chấm",
+        "zh": "碾碎，撒在蘸酱上"
+      }
+    },
+    {
+      "id": "chili_sauce",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "tương ớt tỏi kiểu sambal",
+        "zh": "蒜蓉辣椒酱"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho thịt ba chỉ, hành tây, đường và 1 thìa cà phê muối vào nồi nhỏ, đổ nước ngập thịt khoảng 2,5 cm. Đun sôi lửa lớn rồi hạ lửa vừa, luộc 25–30 phút đến khi xiên vào chỗ dày nhất thấy nước trong.",
+        "zh": "小锅里放入五花肉、洋葱、白糖和1茶匙盐，加水没过肉约2.5厘米。大火烧开后转中火煮25到30分钟，筷子扎最厚的地方流出清汁就熟了。"
+      },
+      "timerSec": 1500
+    },
+    {
+      "text": {
+        "vi": "Để thịt nguội trong bát có đậy nắp cho thịt khỏi thâm, rồi thái lát càng mỏng càng tốt.",
+        "zh": "把肉放进碗里盖上盖子放凉，这样肉不容易发暗，然后切成尽量薄的片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rã đông tôm hẳn trong bát nước. Soi tôm dưới đèn để thấy chỉ lưng, dùng tăm xiên qua khớp vỏ ngay dưới đường chỉ rồi từ từ kéo chỉ ra.",
+        "zh": "虾放在水里彻底解冻。对着灯光找到虾线，用牙签从虾线下方的壳缝扎进去，慢慢往上挑出虾线。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho tôm vào nồi nhỏ với 1/4 thìa cà phê muối và nước vừa ngập. Luộc lửa vừa lớn 1,5–2,5 phút đến khi tôm hết trong. Vớt ra, xả nước lạnh, bóc vỏ, bỏ đuôi và chẻ đôi theo chiều dọc.",
+        "zh": "虾放进小锅，加1/4茶匙盐和刚好没过虾的水，中大火煮1.5到2.5分钟，煮到不再透明。捞出过凉水，剥壳去尾，纵向对半切开。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Luộc bún theo hướng dẫn trên gói (2–10 phút tùy cỡ sợi), xả nước nguội rồi trải ra đĩa cho khỏi dính. Rửa sạch, để thật ráo xà lách và rau thơm, cắt vừa cuốn.",
+        "zh": "米粉按包装说明煮熟（根据粗细2到10分钟），用凉水冲一下，摊在盘子里以免粘连。生菜和香草洗净、充分沥干，切成合适的大小。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Làm nước chấm: phi tỏi băm với dầu ở lửa vừa đến khi thơm, thêm tương đen, bơ đậu phộng và nước, khuấy đều, đun sôi rồi tắt bếp. Thích cay thì thêm tương ớt. Múc ra chén, rắc đậu phộng giã; nước chấm sẽ đặc lại khi nguội.",
+        "zh": "做蘸酱：中火用油把蒜末炒香，加入海鲜酱、花生酱和清水搅匀，煮开后关火。爱吃辣可以加点辣椒酱。盛进小碗，撒上碾碎的花生。酱汁放凉后会变稠。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nhúng bánh tráng vào đĩa nước ấm 3–6 giây, vừa ngập là nhấc ra. Xếp bún ở phía dưới, rồi xà lách (chừa hai bên mép 2,5–4 cm) và rau thơm. Đặt thịt và tôm ở giữa, mặt tôm úp xuống. Gấp hai mép bên vào, đặt vài cọng hẹ để thò một đầu ra ngoài, gấp mép dưới lên và cuộn chặt tay.",
+        "zh": "米纸在温水里蘸3到6秒，刚浸没就拿出来。下方先放米粉，再放生菜（两侧各留2.5到4厘米的边）和香草。中间放肉片和虾，虾的一面朝下。两边往里折，放几根韭菜并让一头露在外面，再把下边折上来，稍微用力卷紧。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Tôm cỡ vừa dễ cuốn hơn; tôm sẽ co lại một chút khi chín.",
+      "zh": "中号虾更好卷，虾煮熟后会缩小一点。"
+    },
+    {
+      "vi": "Muốn nước chấm đặc hơn thì đun lâu thêm hoặc bớt nước. Tương ớt nên để riêng cho mỗi người tự thêm.",
+      "zh": "想要蘸酱更稠，可以多煮一会儿或少放点水。辣椒酱最好单独放，让每个人自己加。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nhúng bánh tráng quá lâu làm bánh dính và khó cuốn; bánh vẫn mềm thêm sau khi nhấc ra.",
+      "zh": "米纸泡太久会发黏、不好卷；拿出来以后它还会继续变软。"
+    },
+    {
+      "vi": "Cho quá nhiều nhân hoặc để các cuốn chạm nhau, bánh dễ rách và dính vào nhau.",
+      "zh": "馅料放太多，或者卷好的春卷挨在一起，米纸容易破、互相粘住。"
+    }
+  ],
+  "storage": {
+    "vi": "Chỉ cuốn trước vài giờ và không cho vào tủ lạnh vì bánh tráng sẽ cứng; cần để chờ thì phủ màng bọc thực phẩm, ngăn giữa các cuốn.",
+    "zh": "最多提前几个小时卷好，不要放冰箱，米纸会变硬；需要放一会儿的话盖上保鲜膜，每卷之间隔开。"
+  },
+  "substitutions": [
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Ức gà luộc, hoặc đậu phụ chiên nếu ăn chay",
+        "zh": "水煮鸡胸肉；吃素可用煎豆腐"
+      }
+    },
+    {
+      "id": "shrimp",
+      "with": {
+        "vi": "Bỏ tôm, cho thêm thịt hoặc đậu phụ",
+        "zh": "不放虾，多放些肉或豆腐"
+      }
+    },
+    {
+      "id": "rice_vermicelli",
+      "with": {
+        "vi": "Bánh hỏi, ít dính và dễ xếp hơn",
+        "zh": "越南米线饼（banh hoi），不太粘，更好摆"
+      }
+    }
+  ],
+  "moods": {
+    "try_new": 3,
+    "happy": 2,
+    "no_appetite": 2,
+    "homesick": 2,
+    "irritated": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Vietnamese Spring Rolls (Gỏi Cuốn) w/ Peanut Sauce",
+    "publisher": "Hungry Huy (Huy Vu)",
+    "url": "https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "green",
+    "pink"
+  ]
+}

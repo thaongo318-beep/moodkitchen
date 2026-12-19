@@ -1,0 +1,264 @@
+{
+  "id": "bun-thit-nuong",
+  "name": {
+    "vi": "Bún thịt nướng",
+    "zh": "越南烤猪肉米线"
+  },
+  "intlName": "Bun thit nuong (Vietnamese grilled pork with rice noodles)",
+  "cuisine": "vn",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Thịt nạc vai ướp hành tỏi, nước mắm, nước màu rồi nướng xém cạnh, xếp lên bún với rau sống, đồ chua, mỡ hành, đậu phộng và chan nước mắm chấm.",
+    "zh": "猪梅花肉用红葱头、大蒜、鱼露和焦糖色腌好后烤到边缘焦香，铺在米线上，配生菜香草、腌萝卜丝、葱油和花生碎，再浇上越式蘸汁。"
+  },
+  "prepMin": 20,
+  "cookMin": 25,
+  "restMin": 240,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_shoulder",
+      "amount": 680,
+      "unit": "g",
+      "note": {
+        "vi": "thái lát mỏng khoảng 5 mm",
+        "zh": "切成约5毫米厚的薄片"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "để ướp; ăn kèm thêm nước mắm chấm pha sẵn",
+        "zh": "用于腌肉；另备一碗调好的越式鱼露蘸汁"
+      }
+    },
+    {
+      "id": "caramel_sauce",
+      "amount": 0.5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "rice_vermicelli",
+      "unit": "to_taste",
+      "note": {
+        "vi": "1 gói bún khô sợi nhỏ hoặc vừa, mỗi tô khoảng 1 chén bún chín",
+        "zh": "一包细或中号干米线，每碗约1杯煮好的米线"
+      }
+    },
+    {
+      "id": "lettuce",
+      "unit": "to_taste",
+      "note": {
+        "vi": "mỗi tô khoảng 1 chén",
+        "zh": "每碗约1杯"
+      }
+    },
+    {
+      "id": "cucumber",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "loại nhỏ giòn, thái lát",
+        "zh": "小黄瓜，切片"
+      }
+    },
+    {
+      "id": "mint_herbs",
+      "unit": "to_taste",
+      "note": {
+        "vi": "kinh giới, tía tô, húng lủi",
+        "zh": "越南香蜂草、紫苏、薄荷"
+      }
+    },
+    {
+      "id": "pickled_daikon_carrot",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "làm sẵn thành mỡ hành",
+        "zh": "预先做成葱油"
+      }
+    },
+    {
+      "id": "peanut",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "giã dập",
+        "zh": "压碎"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái thịt thành lát mỏng khoảng 5 mm. Để thịt vào ngăn đá một lúc cho hơi cứng thì thái đều tay hơn.",
+        "zh": "把猪肉切成约5毫米厚的薄片。先放冷冻室冻一会儿，稍微变硬后更好切匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn hành tím, tỏi, đường, dầu ăn, nước mắm, nước màu và tiêu trong tô đến khi đường tan.",
+        "zh": "把红葱头末、蒜末、白糖、食用油、鱼露、焦糖色和黑胡椒放进碗里，搅拌到糖化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho thịt vào trộn thật đều, ướp ít nhất 4 tiếng trong tủ lạnh, để qua đêm càng ngon. Giữa chừng trộn lại một lần cho thấm đều.",
+        "zh": "放入肉片充分拌匀，放冰箱腌至少4小时，腌一夜更入味。中途再翻拌一次，让每片都腌透。"
+      },
+      "timerSec": 14400
+    },
+    {
+      "text": {
+        "vi": "Nướng than: dồn than nóng sang một bên, chừa khoảng một phần tư vỉ làm chỗ tránh lửa. Trải thịt thưa, nướng từng mẻ, cứ 1–2 phút trở một lần, đến khi thịt chín (lõi đạt ít nhất 63°C).",
+        "zh": "炭烤：把烧好的炭拨到一边，留出约四分之一的烤架作为避火区。肉片铺开别挤，分批烤，每1到2分钟翻一次，烤到熟透（中心温度至少63°C）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nếu dùng lò: nướng thịt ở 190°C khoảng 10–15 phút đến khi chín chừng 80%, rồi chuyển sang chế độ nướng mặt trên cho vàng xém, trở mặt giữa chừng và canh kỹ vì thịt dễ cháy.",
+        "zh": "用烤箱的话：190°C烤10到15分钟，到八成熟，再换成上火烤到表面金黄微焦，中途翻面。要盯着点，很容易烤糊。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Luộc bún theo hướng dẫn trên gói, xả qua nước và để ráo.",
+        "zh": "按包装说明把米线煮好，过一下水，沥干。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Mỗi tô cho khoảng 1 chén bún, 1 chén xà lách, ít rau thơm và chừng 3/4 trái dưa leo, xếp thịt nướng lên trên.",
+        "zh": "每碗放约1杯米线、1杯生菜、少许香草和大约四分之三根黄瓜，再把烤肉铺在上面。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rắc khoảng 1 thìa canh đồ chua, nửa thìa mỡ hành và nửa thìa đậu phộng. Chan nước mắm chấm từ từ trong lúc ăn cho vừa miệng.",
+        "zh": "每碗再放约1汤匙腌萝卜丝、半汤匙葱油和半汤匙花生碎。边吃边一点点浇鱼露蘸汁，咸淡自己掌握。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nạc vai có mỡ xen nên nướng không bị khô. Bài gốc gợi ý thêm 4–6 cuốn chả giò nếu thích.",
+      "zh": "梅花肉肥瘦相间，烤出来不柴。原文还建议每碗可以加一个炸春卷。"
+    },
+    {
+      "vi": "Bún luộc sẵn để tủ lạnh vẫn dùng được vài ngày, tiện cho bữa tối sau giờ làm.",
+      "zh": "米线可以提前煮好放冰箱，几天内都能用，下班后拿出来就能拼一碗。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xếp thịt chồng lên nhau trên vỉ: thịt ra nước, không xém cạnh.",
+      "zh": "肉片在烤架上叠在一起，会出水，烤不出焦边。"
+    }
+  ],
+  "storage": {
+    "vi": "Thịt đã ướp có thể chia túi cấp đông, rã đông trong tủ lạnh rồi nướng như bình thường.",
+    "zh": "腌好的生肉可以分袋冷冻，吃前放冷藏解冻，再照常烤。"
+  },
+  "substitutions": [
+    {
+      "id": "caramel_sauce",
+      "with": {
+        "vi": "Xì dầu đen (nước tương đậm màu) để lên màu",
+        "zh": "用老抽上色"
+      }
+    },
+    {
+      "id": "pork_shoulder",
+      "with": {
+        "vi": "Đùi gà, khi ướp thêm 2–3 thìa dầu cho mỗi 450 g thịt",
+        "zh": "鸡腿肉，每450克肉腌时多加2到3汤匙油"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "homesick": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Bún Thịt Nướng Recipe (Vietnamese Grilled Pork & Rice Noodles)",
+    "publisher": "Hungry Huy",
+    "url": "https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-bbq-pork-with-rice-vermicelli-vegetables/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "brown",
+    "green"
+  ]
+}

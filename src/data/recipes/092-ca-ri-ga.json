@@ -1,0 +1,291 @@
+{
+  "id": "ca-ri-ga",
+  "name": {
+    "vi": "Cà ri gà",
+    "zh": "越式椰香咖喱鸡"
+  },
+  "intlName": "Vietnamese chicken curry",
+  "cuisine": "vn",
+  "dishType": "curry",
+  "description": {
+    "vi": "Gà ướp bột cà ri, nấu cùng sả, khoai tây, cà rốt trong nước dùng gà, cuối cùng thêm nước cốt dừa cho béo, chấm bánh mì hay ăn với cơm đều hợp.",
+    "zh": "鸡块用咖喱粉腌过，和香茅、土豆、胡萝卜一起在鸡汤里炖，最后加椰浆增添香浓，蘸法棍或配米饭都合适。"
+  },
+  "prepMin": 120,
+  "cookMin": 60,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_thigh",
+      "amount": 900,
+      "unit": "g",
+      "note": {
+        "vi": "phần nào cũng được, nguồn thích đùi có xương; chặt miếng 5–7 cm",
+        "zh": "哪个部位都行，原文推荐带骨鸡腿；切成5到7厘米的块"
+      }
+    },
+    {
+      "id": "curry_powder",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nguồn ưa bột cà ri kiểu Việt",
+        "zh": "原文推荐越南咖喱粉"
+      }
+    },
+    {
+      "id": "onion_powder",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "potato",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "id": "carrot",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "củ vừa",
+        "zh": "中等大小"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt khúc 12 cm, chẻ dọc, đập dập",
+        "zh": "切成12厘米长段，纵向剖开，拍扁"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "băm",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "red_curry_paste",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "bay_leaf",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "hoặc bột ngọt",
+        "zh": "或味精"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 600,
+      "unit": "ml",
+      "note": {
+        "vi": "khoảng 480–720 ml",
+        "zh": "约480到720毫升"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "amount": 600,
+      "unit": "ml",
+      "note": {
+        "vi": "khoảng 480–720 ml, bằng lượng nước lọc",
+        "zh": "约480到720毫升，与清水等量"
+      }
+    },
+    {
+      "id": "coconut_cream",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "lime",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "nguồn dùng chanh vàng, thái lát",
+        "zh": "原文用黄柠檬，切片"
+      }
+    },
+    {
+      "id": "chili_sauce",
+      "amount": 0.25,
+      "unit": "tsp",
+      "optional": true,
+      "note": {
+        "vi": "loại tương ớt có giấm (sambal)",
+        "zh": "带酸味的辣椒酱（参巴酱）"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trộn bột cà ri, bột hành và muối, áo đều lên gà. Ướp trong tủ lạnh 2–4 tiếng.",
+        "zh": "咖喱粉、洋葱粉和盐拌匀，均匀裹在鸡块上，放冰箱腌2到4小时。"
+      },
+      "timerSec": 7200
+    },
+    {
+      "text": {
+        "vi": "Cắt khoai tây, cà rốt và hành tây thành miếng 4–5 cm.",
+        "zh": "土豆、胡萝卜和洋葱切成4到5厘米的块。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chiên sơ khoai tây và cà rốt trong dầu đến khi vàng nhẹ cho có lớp vỏ, chưa cần chín. Nếu dùng nồi chiên không dầu: phủ chút dầu, 200°C khoảng 13 phút, dừng trước khi chín tới 80%.",
+        "zh": "土豆和胡萝卜下油锅炸到表面微黄，形成一层外皮就行，不用炸熟。用空气炸锅的话：裹一点油，200°C约13分钟，不到八成熟就停。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trong nồi lớn ở lửa vừa lớn, áp chảo gà từng mẻ nhỏ cho săn vàng các mặt, chưa cần chín. Gắp bỏ phần bột cà ri bị cháy.",
+        "zh": "大锅中大火，把鸡块分小批煎到各面上色、表面定型，不用煎熟。锅里烧焦的咖喱粉渣要清掉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lau nồi nếu có cặn cháy. Phi hành tây và sả ở lửa lớn 5–10 phút, thêm tỏi, sốt cà ri đỏ và paprika, đảo khoảng 3 phút đến khi thơm. Sốt đặc quá thì thêm chút nước, hạ lửa vừa và thêm dầu nếu cần.",
+        "zh": "锅里有焦渣先擦干净。大火炒洋葱和香茅5到10分钟，加入蒜、红咖喱酱和红椒粉，炒约3分钟到出香。酱太稠就加点水，转中火，需要时补点油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho gà trở lại nồi cùng lá nguyệt quế, đường và hạt nêm. Đổ nước lọc và nước dùng gà theo tỉ lệ 1:1 sao cho ngập trên mặt nguyên liệu khoảng 1 cm. Đậy nắp, đun sôi rồi hạ lửa cho sôi nhẹ.",
+        "zh": "鸡块放回锅里，加香叶、白糖和鸡精。清水和鸡汤按1比1倒入，没过食材约1厘米。盖上锅盖烧开，再转小一点保持微沸。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Sau 5 phút nếm lại, thêm muối, đường, bột cà ri hoặc sốt cà ri cho vừa. Cho khoai và cà rốt vào, thiếu nước thì thêm nước lọc và nước dùng theo tỉ lệ cũ.",
+        "zh": "微沸5分钟后尝味，用盐、糖、咖喱粉或咖喱酱调整。放入土豆和胡萝卜，汤不够就按原来的比例补清水和鸡汤。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Đun sôi lại rồi để lửa liu riu đến khi gà chín (74°C) và rau củ mềm. Cho nước cốt dừa vào, đun sôi lên thì tắt bếp. Ăn với bánh mì hoặc cơm, vắt chanh và thêm tương ớt tùy thích.",
+        "zh": "再次烧开后转小火慢炖，炖到鸡肉熟透（74°C）、蔬菜变软。倒入椰浆，烧开后关火。配法棍或米饭，按口味挤点柠檬汁、加点辣椒酱。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nước cốt dừa cho vào cuối cùng để nước cà ri giữ màu đẹp.",
+      "zh": "椰浆最后再放，咖喱汤的颜色才好看。"
+    },
+    {
+      "vi": "Khoai và cà rốt đã đủ no, nên chỉ cần ăn kèm ít cơm.",
+      "zh": "土豆和胡萝卜已经很顶饱，配一点点米饭就够了。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Bỏ qua bước chiên sơ khoai và cà rốt: rau củ dễ nát vụn khi ninh.",
+      "zh": "省掉先炸土豆和胡萝卜这一步，炖的时候容易煮散。"
+    }
+  ],
+  "storage": {
+    "vi": "Cà ri để tủ lạnh qua đêm thường đậm vị hơn, đun sôi lại trước khi ăn.",
+    "zh": "咖喱冷藏放一夜往往更入味，吃前重新煮开。"
+  },
+  "substitutions": [
+    {
+      "id": "coconut_cream",
+      "with": {
+        "vi": "Kem tươi béo",
+        "zh": "淡奶油"
+      }
+    },
+    {
+      "id": "red_curry_paste",
+      "with": {
+        "vi": "Sốt cà ri vàng hoặc xanh (màu kém tươi hơn)",
+        "zh": "黄咖喱酱或绿咖喱酱（颜色没那么红亮）"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 2,
+    "homesick": 2,
+    "lonely": 2,
+    "sad": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Vietnamese Chicken Curry Recipe (Cà Ri Gà)",
+    "publisher": "Hungry Huy",
+    "url": "https://www.hungryhuy.com/vietnamese-chicken-curry-recipe/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "orange"
+  ]
+}

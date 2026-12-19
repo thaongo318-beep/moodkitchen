@@ -1,0 +1,202 @@
+{
+  "id": "nom-dua-chuot-thit-luoc",
+  "name": {
+    "vi": "Nộm dưa chuột thịt luộc",
+    "zh": "越式凉拌黄瓜白切肉"
+  },
+  "intlName": "Vietnamese cucumber and boiled pork salad",
+  "cuisine": "vn",
+  "dishType": "salad",
+  "description": {
+    "vi": "Dưa chuột giòn mát trộn thịt ba chỉ luộc thái mỏng, nước trộn chua ngọt có tỏi ớt, rắc rau húng và mùi.",
+    "zh": "爽脆的黄瓜片拌上切得薄薄的白切五花肉，淋酸甜蒜辣汁，再撒上薄荷和香菜，清爽开胃。"
+  },
+  "prepMin": 20,
+  "cookMin": 20,
+  "restMin": 15,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "cucumber",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "bài gốc ghi \"3_4 quả\", có thể hiểu là 3–4 quả",
+        "zh": "原食谱写“3_4个”，可理解为3到4根"
+      }
+    },
+    {
+      "id": "pork_belly",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "loại ít mỡ",
+        "zh": "选偏瘦的"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "ớt sừng; bài gốc ghi \"1_2 quả\"; nửa quả băm, phần còn lại thái sợi",
+        "zh": "牛角椒；原食谱写“1_2个”；半个切末，其余切丝"
+      }
+    },
+    {
+      "id": "garlic",
+      "unit": "to_taste",
+      "note": {
+        "vi": "1 củ, đập dập, băm nhỏ",
+        "zh": "一头，拍碎切末"
+      }
+    },
+    {
+      "id": "ginger",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "1 nhánh; bài gốc có liệt kê nhưng không ghi dùng ở bước nào",
+        "zh": "一小块；原食谱列了但没说在哪一步用"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "unit": "to_taste",
+      "note": {
+        "vi": "nước trộn theo tỉ lệ 1:1:1",
+        "zh": "调汁按1:1:1的比例"
+      }
+    },
+    {
+      "id": "sugar",
+      "unit": "to_taste"
+    },
+    {
+      "id": "lime",
+      "unit": "to_taste",
+      "note": {
+        "vi": "nước cốt",
+        "zh": "挤汁"
+      }
+    },
+    {
+      "id": "mint_herbs",
+      "unit": "to_taste",
+      "note": {
+        "vi": "rau húng",
+        "zh": "越南薄荷"
+      }
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "note": {
+        "vi": "rau mùi",
+        "zh": "香菜"
+      }
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste",
+      "note": {
+        "vi": "để ngâm dưa chuột",
+        "zh": "泡黄瓜用"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Luộc chín thịt ba chỉ, để nguội rồi thái thật mỏng. Dưa chuột bỏ ruột, thái lát dày khoảng 1–2 mm và ngâm vào nước đá.",
+        "zh": "五花肉煮熟，放凉后切成薄片。黄瓜去瓤，切成1到2毫米厚的片，泡进冰水里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha nước trộn với nước mắm, đường và nước cốt chanh theo tỉ lệ 1:1:1, nếm rồi chỉnh theo độ mặn của mắm và độ chua của chanh. Cho tỏi băm và nửa quả ớt băm vào.",
+        "zh": "鱼露、白糖、青柠汁按1:1:1调成拌汁，再根据鱼露的咸度和青柠的酸度尝味调整。加入蒜末和半个辣椒末。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Ướp thịt với một phần nước trộn khoảng 15 phút cho thấm. Thái sợi phần ớt còn lại, cho vào cùng thịt.",
+        "zh": "先用一部分拌汁把肉片腌约15分钟入味。剩下的辣椒切丝，和肉片放在一起。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Thái nhỏ rau húng và rau mùi. Khoảng 10 phút trước khi ăn, vớt dưa chuột để ráo, cho vào cùng thịt, bóp nhẹ tay và thêm dần nước trộn cho vừa. Lúc dọn ra mới cho rau thơm vào trộn đều.",
+        "zh": "薄荷和香菜切碎。吃前约10分钟，把黄瓜捞出沥干，和肉片放在一起，轻轻抓拌，一点点加拌汁到合口味。上桌前再放香草拌匀。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bỏ ruột dưa chuột và ngâm nước đá giúp dưa giòn hơn, không bị ra nhiều nước.",
+      "zh": "黄瓜去瓤再泡冰水，口感更脆，也不容易出水。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Trộn dưa chuột quá sớm làm dưa ra nước, nộm bị nhạt và mềm.",
+      "zh": "黄瓜拌得太早会出水，凉拌菜变淡变软。"
+    }
+  ],
+  "storage": {
+    "vi": "Nộm nên ăn ngay sau khi trộn; nếu muốn chuẩn bị trước thì để riêng thịt, dưa và nước trộn trong tủ lạnh, dùng trong 1 ngày.",
+    "zh": "拌好后要马上吃；想提前准备的话，把肉、黄瓜和拌汁分开冷藏，一天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Ức gà luộc xé sợi",
+        "zh": "煮熟撕成丝的鸡胸肉"
+      }
+    },
+    {
+      "id": "lime",
+      "with": {
+        "vi": "Giấm gạo",
+        "zh": "米醋"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 3,
+    "homesick": 2,
+    "irritated": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Nộm dưa chuột thịt luộc",
+    "publisher": "Cookpad Vietnam (Nhà Vân)",
+    "url": "https://cookpad.com/vn/cong-thuc/17040559",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "white"
+  ]
+}

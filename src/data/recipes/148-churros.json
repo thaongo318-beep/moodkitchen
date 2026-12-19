@@ -1,0 +1,190 @@
+{
+  "id": "churros",
+  "name": {
+    "vi": "Bánh churros chấm sô cô la",
+    "zh": "西班牙油条"
+  },
+  "intlName": "Churros",
+  "cuisine": "other",
+  "dishType": "snack",
+  "group": "baking",
+  "description": {
+    "vi": "Bột churros trộn bằng nước sôi, bắt qua đui sao rồi chiên giòn, lăn đường quế và chấm sốt sô cô la. Món ăn vặt Tây Ban Nha, xong trong khoảng 20 phút.",
+    "zh": "面团用开水烫成，用星形裱花嘴挤进油锅炸到酥脆，裹上肉桂糖，蘸巧克力酱吃。西班牙小吃，二十分钟左右就能做好。"
+  },
+  "prepMin": 5,
+  "cookMin": 15,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "all_purpose_flour",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "bột mì thường, không dùng bột tự nở (1 cốc)",
+        "zh": "普通面粉，不要用自发粉（1杯）"
+      }
+    },
+    {
+      "id": "baking_powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "id": "water",
+      "amount": 250,
+      "unit": "ml",
+      "note": {
+        "vi": "nước sôi",
+        "zh": "开水"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "1 thìa canh trộn bột, thêm khoảng 500 ml để chiên ngập 5 cm",
+        "zh": "1汤匙和面，另备约500毫升炸用，油深约5厘米"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 55,
+      "unit": "g",
+      "note": {
+        "vi": "đường cát mịn (1/4 cốc) để lăn",
+        "zh": "细砂糖（1/4杯），用来裹"
+      }
+    },
+    {
+      "id": "cinnamon",
+      "amount": 2,
+      "unit": "tsp",
+      "note": {
+        "vi": "bột quế",
+        "zh": "肉桂粉"
+      }
+    },
+    {
+      "id": "chocolate_chips",
+      "amount": 90,
+      "unit": "g",
+      "note": {
+        "vi": "loại dùng làm bánh (1/2 cốc)",
+        "zh": "烘焙用巧克力（1/2杯）"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 125,
+      "unit": "ml",
+      "note": {
+        "vi": "1/2 cốc",
+        "zh": "1/2杯"
+      }
+    }
+  ],
+  "tools": [
+    "bowl",
+    "pot",
+    "microwave"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trộn đường và bột quế trong một đĩa sâu lòng để lăn bánh.",
+        "zh": "白糖和肉桂粉在浅盘里混合，用来裹油条。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn bột mì, bột nở và muối. Đổ 1 thìa canh dầu và 250 ml nước sôi vào, trộn vừa quyện thành khối bột đặc, dẻo (không lỏng). Cho vào túi bắt kem gắn đui sao 8 mm.",
+        "zh": "面粉、泡打粉和盐混合，倒入1汤匙油和250毫升开水，拌到刚好成团，面团应该稠而黏，不是稀的。装进套了8毫米星形花嘴的裱花袋。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu sâu khoảng 5 cm trong nồi nhỏ hoặc chảo sâu lòng trên lửa vừa lớn đến 170°C (thả miếng bánh mì nhỏ vào, khoảng 20 giây vàng là được).",
+        "zh": "小锅或深炒锅里倒约5厘米深的油，中大火烧到170°C（丢一小块面包进去，约20秒变金黄就可以）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Bắt từng đoạn dài khoảng 15 cm vào dầu, dùng kéo cắt sát mặt dầu, mỗi mẻ 3–4 chiếc. Chiên 2–3 phút, thỉnh thoảng lăn, đến khi vàng giòn.",
+        "zh": "直接往油里挤约15厘米长的面条，用剪刀贴着油面剪断，每次炸3到4根。炸2到3分钟，偶尔翻动，炸到金黄酥脆。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Vớt ra giấy thấm dầu, lăn ngay qua đường quế.",
+        "zh": "捞出放在吸油纸上，趁热裹上肉桂糖。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Sốt sô cô la: cho sô cô la và kem vào bát chịu nhiệt, quay lò vi sóng từng đợt 30 giây, khuấy giữa các lần đến khi mịn. Để 5 phút cho sánh lại rồi chấm churros nóng.",
+        "zh": "巧克力酱：巧克力和淡奶油放进耐热碗，用微波炉每次加热30秒，中间搅一搅，直到顺滑。静置5分钟稍微变稠，蘸着热油条吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng chảo sâu lòng (wok) để tốn ít dầu hơn. Không có túi bắt kem thì múc từng viên bột thả vào dầu, thành churros viên tròn.",
+      "zh": "用炒锅炸更省油。没有裱花袋的话，可以一勺一勺把面团舀进油里，炸成圆球。"
+    },
+    {
+      "vi": "Churros giòn khoảng 20 phút rồi mềm dần, nên chiên xong ăn ngay; dùng sô cô la làm bánh để sốt chảy mịn.",
+      "zh": "油条刚炸好约20分钟内最脆，之后会慢慢变软，最好现炸现吃；巧克力要用烘焙用的，才能化得顺滑。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dầu chưa đủ nóng: churros bên trong sống, dẻo như bột nhão.",
+      "zh": "油温不够，油条里面不熟，像生面团一样黏。"
+    }
+  ],
+  "storage": {
+    "vi": "Muốn làm trước thì đừng lăn đường, để nguội rồi cho hộp kín ở nhiệt độ phòng (không để tủ lạnh); khi ăn nướng lại 180°C khoảng 5 phút cho giòn rồi mới lăn đường.",
+    "zh": "想提前做的话先别裹糖，放凉后密封常温保存（不要放冰箱）；吃前用180°C烤箱烤约5分钟回脆，再裹肉桂糖。"
+  },
+  "substitutions": [],
+  "moods": {
+    "treat": 3,
+    "happy": 3,
+    "try_new": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "student"
+  ],
+  "colors": [
+    "brown",
+    "yellow"
+  ],
+  "source": {
+    "title": "Churros Recipe",
+    "publisher": "RecipeTin Eats",
+    "url": "https://www.recipetineats.com/spanish-churros-recipe/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

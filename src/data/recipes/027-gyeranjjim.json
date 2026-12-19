@@ -1,0 +1,144 @@
+{
+  "id": "gyeranjjim",
+  "name": {
+    "vi": "Trứng hấp kiểu Hàn",
+    "zh": "韩式鸡蛋羹"
+  },
+  "intlName": "Gyeranjjim (Korean steamed eggs)",
+  "cuisine": "kr",
+  "dishType": "egg",
+  "description": {
+    "vi": "Trứng đánh với nước và mắm, hấp hoặc quay lò vi sóng đến khi phồng mềm như mây.",
+    "zh": "鸡蛋加水和鱼露打匀，蒸或用微波炉加热到蓬松柔软。"
+  },
+  "prepMin": 7,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "water",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn dùng mắm tép Hàn (saeujeot) hoặc nước mắm",
+        "zh": "原食谱用韩式虾酱或鱼露"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    }
+  ],
+  "tools": [
+    "bowl",
+    "pot",
+    "microwave"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đánh tan trứng với nước và nước mắm, thêm phần lớn hành lá, chừa lại một ít để rắc.",
+        "zh": "鸡蛋加清水和鱼露打匀，放入大部分葱花，留一点最后撒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cách lò vi sóng: đổ trứng vào bát chịu nhiệt, đậy nắp, quay khoảng 5 phút. Lò mỗi nhà mỗi khác, kiểm tra sau 3–4 phút.",
+        "zh": "微波炉做法：蛋液倒进耐热碗，盖上盖子，加热约5分钟。每台微波炉不一样，3到4分钟时先看一下。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Cách hấp: đặt bát trứng vào nồi có nước sôi lăn tăn, đậy nắp, hấp khoảng 15 phút đến khi trứng đông và phồng.",
+        "zh": "蒸锅做法：把碗放进水微微沸腾的锅里，盖上锅盖蒸约15分钟，蒸到蛋液凝固膨起。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Rắc phần hành còn lại, ăn nóng với cơm.",
+        "zh": "撒上剩下的葱花，趁热配米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nguồn không ghi số phần ăn; lượng này đủ cho khoảng 2 người ăn kèm cơm.",
+      "zh": "原食谱没有写份数，这个量大约够2人配饭吃。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Hấp lửa quá lớn làm trứng rỗ và chai.",
+      "zh": "火太大，蛋羹会起蜂窝、口感变老。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn nóng, ngay sau khi làm.",
+    "zh": "刚做好趁热吃最好。"
+  },
+  "substitutions": [
+    {
+      "id": "fish_sauce",
+      "with": {
+        "vi": "Muối, khoảng ½ thìa cà phê",
+        "zh": "盐，约½茶匙"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 3,
+    "no_motivation": 3,
+    "sad": 1,
+    "lonely": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "cold",
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student",
+    "one_pot"
+  ],
+  "source": {
+    "title": "Steamed eggs (Gyeranjjim)",
+    "publisher": "Maangchi",
+    "url": "https://www.maangchi.com/recipe/gyeranjjim",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "yellow",
+    "green"
+  ]
+}

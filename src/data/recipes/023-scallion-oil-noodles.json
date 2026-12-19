@@ -1,0 +1,165 @@
+{
+  "id": "scallion-oil-noodles",
+  "name": {
+    "vi": "Mì trộn dầu hành Thượng Hải",
+    "zh": "葱油拌面"
+  },
+  "intlName": "Shanghai scallion oil noodles",
+  "cuisine": "cn",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Hành lá phi chậm đến vàng giòn, pha với xì dầu thành sốt thơm, trộn với mì nóng.",
+    "zh": "小葱小火慢慢熬到焦香，再和酱油调成葱油汁，拌上刚煮好的面条。"
+  },
+  "prepMin": 12,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 6,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "oil",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "scallion",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "cắt khúc 5–7 cm",
+        "zh": "切成5到7厘米的段"
+      }
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 4,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "wheat_noodles",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "mì sợi nhỏ, tươi hoặc khô",
+        "zh": "细面条，鲜面或干面都可以"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "wok",
+    "knife",
+    "board",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa sạch và để hành thật ráo nước, tách phần trắng và phần xanh.",
+        "zh": "小葱洗净，一定要沥干水分，把葱白和葱绿分开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho dầu và phần hành trắng vào chảo, đun lửa vừa nhỏ. Khi hành trắng hơi vàng thì thêm phần xanh, đun liu riu khoảng 15 phút đến khi hành sẫm màu và giòn, nhưng không cháy.",
+        "zh": "锅里放油和葱白，中小火加热。葱白微黄后放入葱绿，继续小火熬约15分钟，直到葱变成深褐色、焦脆但不糊。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Cho xì dầu đen, xì dầu và đường vào, khuấy khi sốt sủi bọt, đun thêm khoảng 1 phút cho đường tan. Tắt bếp.",
+        "zh": "加入老抽、生抽和糖，边冒泡边搅，再煮约1分钟让糖化开，然后关火。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Luộc mì theo hướng dẫn trên gói, để ráo.",
+        "zh": "按包装说明把面条煮好，沥干。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Mỗi phần mì trộn với khoảng 1 thìa canh sốt dầu hành, thêm hoặc bớt theo khẩu vị, ăn ngay khi mì còn nóng.",
+        "zh": "每份面拌入约1汤匙葱油汁，按口味增减，趁热吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Sốt dầu hành để được lâu, làm một mẻ có thể ăn nhiều bữa.",
+      "zh": "葱油汁能放比较久，一次熬一锅，可以吃好几顿。"
+    },
+    {
+      "vi": "Nấu cho một người: 75 g mì và 1 thìa canh sốt.",
+      "zh": "一个人吃：75克面配1汤匙葱油汁。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Hành còn ướt cho vào dầu sẽ bắn dầu và không giòn được.",
+      "zh": "葱没沥干就下油锅，会溅油，也熬不脆。"
+    }
+  ],
+  "storage": {
+    "vi": "Sốt dầu hành để nguội, cho vào lọ sạch, giữ tủ lạnh khoảng 1 tuần.",
+    "zh": "葱油汁放凉后装入干净的瓶子，冷藏可放约一周。"
+  },
+  "substitutions": [
+    {
+      "id": "wheat_noodles",
+      "with": {
+        "vi": "Mì trứng hoặc mì gói bỏ gói gia vị",
+        "zh": "鸡蛋面，或不放调料包的方便面"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "no_motivation": 2,
+    "lonely": 2,
+    "homesick": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "student",
+    "solo",
+    "leftovers",
+    "beginner"
+  ],
+  "source": {
+    "title": "Scallion Oil Noodles (葱油拌面)",
+    "publisher": "The Woks of Life (Judy Leung)",
+    "url": "https://thewoksoflife.com/soy-scallion-noodles-cong-ban-mian/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown"
+  ]
+}

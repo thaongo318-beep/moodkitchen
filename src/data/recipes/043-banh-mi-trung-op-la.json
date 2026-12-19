@@ -1,0 +1,174 @@
+{
+  "id": "banh-mi-trung-op-la",
+  "name": {
+    "vi": "Bánh mì kẹp trứng ốp la",
+    "zh": "越南法棍夹煎蛋"
+  },
+  "intlName": "Vietnamese fried egg banh mi",
+  "cuisine": "vn",
+  "dishType": "bread",
+  "description": {
+    "vi": "Ổ bánh mì giòn phết tương ớt, kẹp dưa leo, trứng ốp la lòng đào, rau răm và ớt, rưới chút nước tương. Mười phút cho một bữa nhanh.",
+    "zh": "酥脆的越南法棍抹上辣椒酱，夹黄瓜片、溏心煎蛋、叻沙叶和辣椒，再淋一点酱油，十分钟搞定一顿快手饭。"
+  },
+  "prepMin": 5,
+  "cookMin": 5,
+  "difficulty": "easy",
+  "servings": 1,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "bread",
+      "unit": "to_taste",
+      "note": {
+        "vi": "1 ổ bánh mì Việt Nam",
+        "zh": "一个越南法棍"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "id": "cucumber",
+      "unit": "to_taste",
+      "note": {
+        "vi": "vài lát",
+        "zh": "几片"
+      }
+    },
+    {
+      "id": "vn_coriander",
+      "unit": "to_taste",
+      "note": {
+        "vi": "một ít",
+        "zh": "少许"
+      }
+    },
+    {
+      "id": "chili",
+      "unit": "to_taste",
+      "note": {
+        "vi": "ớt sừng, thái nhỏ",
+        "zh": "牛角椒，切碎"
+      }
+    },
+    {
+      "id": "chili_sauce",
+      "unit": "to_taste",
+      "note": {
+        "vi": "tác giả dùng ớt rim tự làm",
+        "zh": "原作者用的是自制辣椒酱"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "unit": "to_taste"
+    },
+    {
+      "id": "salt",
+      "unit": "pinch"
+    },
+    {
+      "id": "black_pepper",
+      "unit": "pinch"
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái lát dưa leo, rửa rau răm, thái ớt sừng tùy độ cay. Chiên trứng ốp la sao cho lòng đỏ vẫn còn mềm.",
+        "zh": "黄瓜切片，叻沙叶洗净，牛角椒按口味切碎。煎两个荷包蛋，蛋黄保持溏心。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xẻ dọc ổ bánh mì, phết tương ớt vào bên trong rồi xếp dưa leo.",
+        "zh": "法棍纵向切开，里面抹上辣椒酱，铺上黄瓜片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đặt trứng vào, thêm rau răm và ớt, rắc muối, tiêu và rưới một chút nước tương. Ăn ngay khi bánh còn giòn.",
+        "zh": "放入煎蛋，加叻沙叶和辣椒，撒少许盐和胡椒粉，再淋一点酱油。趁面包还脆赶紧吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nướng lại bánh mì vài phút trong lò hoặc chảo khô cho vỏ giòn hơn.",
+      "zh": "面包放烤箱或干锅里烘几分钟，外皮会更脆。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Ép bánh quá mạnh khi kẹp làm vỡ lòng đỏ, trứng chảy ra ngoài.",
+      "zh": "夹的时候按得太用力，蛋黄会破，流得到处都是。"
+    }
+  ],
+  "storage": {
+    "vi": "Món này nên ăn ngay, không để dành vì bánh sẽ mềm và trứng nguội.",
+    "zh": "这道要现做现吃，放久了面包会变软，鸡蛋也凉了。"
+  },
+  "substitutions": [
+    {
+      "id": "vn_coriander",
+      "with": {
+        "vi": "Ngò rí hoặc hành lá",
+        "zh": "香菜或葱花"
+      }
+    },
+    {
+      "id": "chili_sauce",
+      "with": {
+        "vi": "Tương ớt sriracha",
+        "zh": "是拉差辣椒酱"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 3,
+    "tired": 2,
+    "homesick": 2,
+    "happy": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "humid",
+    "hot"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Bánh Mì Việt Nam Kẹp Trứng Ốp-la",
+    "publisher": "Cookpad Vietnam (Dory)",
+    "url": "https://cookpad.com/vn/cong-thuc/15545217",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "yellow",
+    "green"
+  ]
+}

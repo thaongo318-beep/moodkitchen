@@ -1,0 +1,222 @@
+{
+  "id": "bo-luc-lac",
+  "name": {
+    "vi": "Bò lúc lắc",
+    "zh": "越南骰子牛肉"
+  },
+  "intlName": "Vietnamese shaking beef",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thịt bò cắt hạt lựu áp chảo thật nhanh, sốt bơ tỏi mặn ngọt, ăn kèm xà lách và cà chua.",
+    "zh": "牛肉切成骰子块大火快煎，裹上蒜香黄油咸甜酱汁，配生菜和西红柿一起吃。"
+  },
+  "prepMin": 17,
+  "cookMin": 10,
+  "restMin": 10,
+  "difficulty": "medium",
+  "servings": 3,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "beef",
+      "amount": 900,
+      "unit": "g",
+      "note": {
+        "vi": "thăn ngoại (sirloin), cắt khối 2,5 cm",
+        "zh": "西冷部位，切成2.5厘米的方块"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa ướp, 2 thìa cho sốt",
+        "zh": "1茶匙腌肉，2茶匙调酱汁"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "garlic",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "băm; 2 tép ướp, 1 tép làm sốt",
+        "zh": "切末；2瓣腌肉，1瓣做酱汁"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "loại nhỏ, cắt múi cau",
+        "zh": "小个，切瓣"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "honey",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "rice_vinegar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lettuce",
+      "unit": "to_taste"
+    },
+    {
+      "id": "tomato",
+      "unit": "to_taste"
+    },
+    {
+      "id": "cucumber",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "lime",
+      "amount": 4,
+      "unit": "tsp",
+      "optional": true,
+      "note": {
+        "vi": "nước cốt, pha với muối tiêu để chấm",
+        "zh": "挤汁，和盐、胡椒调成蘸料"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ướp bò với 1 thìa cà phê đường, muối, tiêu và 2 tép tỏi băm, để ít nhất 10 phút.",
+        "zh": "牛肉加1茶匙糖、盐、黑胡椒粉和2瓣蒜末拌匀，腌至少10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Trộn xì dầu, nước mắm, mật ong, giấm gạo và 2 thìa cà phê đường thành sốt, thêm đường dần cho vừa miệng.",
+        "zh": "把生抽、鱼露、蜂蜜、米醋和2茶匙糖调成酱汁，糖可以一点点加，调到合口味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu thật nóng trong chảo lớn, áp chảo bò theo từng mẻ, lắc chảo liên tục. Tổng thời gian không quá khoảng 3 phút nếu muốn bò tái vừa. Gắp bò ra.",
+        "zh": "大锅把油烧得很热，牛肉分批下锅煎，边煎边晃动锅子。想要五分熟，总共不超过约3分钟。煎好后盛出。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Cũng chảo đó, cho bơ vào, xào hành tây và tép tỏi còn lại 1–2 phút cho thơm. Đổ sốt và bò vào, đảo đều cho bò áo sốt.",
+        "zh": "同一口锅放入黄油，下洋葱和剩下的蒜末炒1到2分钟出香味。倒入酱汁和牛肉，翻匀让牛肉裹上酱汁。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Bày bò lên đĩa xà lách, cà chua, dưa leo. Có thể chấm muối tiêu chanh.",
+        "zh": "把牛肉盛在生菜、西红柿和黄瓜上。可以蘸青柠盐胡椒汁吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Chiên từng mẻ nhỏ để chảo luôn nóng, bò mới xém cạnh mà bên trong vẫn mềm.",
+      "zh": "每次少放一点，锅保持高温，牛肉表面才会焦香、里面依然嫩。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ hết bò vào một lần làm chảo nguội, thịt ra nước và dai.",
+      "zh": "一次倒入全部牛肉，锅温下降，肉会出水变老。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay. Thừa thì giữ tủ lạnh 1 ngày, hâm thật nhanh để bò không dai.",
+    "zh": "现做现吃最好。剩下的冷藏1天内吃完，快速回热以免牛肉变老。"
+  },
+  "substitutions": [
+    {
+      "id": "butter",
+      "with": {
+        "vi": "Dầu ăn, nếu không ăn được sữa",
+        "zh": "食用油（不吃奶制品时）"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "homesick": 2
+  },
+  "weather": [
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Vietnamese Shaking Beef Recipe (Bò Lúc Lắc)",
+    "publisher": "Vicky Pham",
+    "url": "https://www.vickypham.com/blog/vietnamese-shaking-beef-recipe-thit-bo-luc-lac",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown",
+    "green",
+    "red"
+  ]
+}

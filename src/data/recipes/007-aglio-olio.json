@@ -1,0 +1,204 @@
+{
+  "id": "aglio-olio",
+  "name": {
+    "vi": "Mì Ý tỏi dầu ô liu",
+    "zh": "蒜香橄榄油意面"
+  },
+  "intlName": "Spaghetti aglio e olio",
+  "cuisine": "it",
+  "dishType": "pasta",
+  "description": {
+    "vi": "Mì Ý đơn giản nhất: tỏi phi vàng nhạt trong dầu ô liu, thêm chút ớt khô và ngò tây. Ít nguyên liệu mà vẫn thơm ngon.",
+    "zh": "最简单的意面：蒜片在橄榄油中煎至微黄，再加一点干辣椒碎和欧芹。食材不多，却香气十足。"
+  },
+  "prepMin": 8,
+  "cookMin": 17,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "spaghetti",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "amount": 3,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "2 thìa cho nước luộc mì, 1 thìa cho sốt; muối hạt to, dùng muối mịn thì giảm một nửa",
+        "zh": "2茶匙放煮面水，1茶匙放酱汁；这是粗盐的量，用细盐减半"
+      }
+    },
+    {
+      "id": "olive_oil",
+      "amount": 120,
+      "unit": "ml",
+      "note": {
+        "vi": "dầu ô liu nguyên chất",
+        "zh": "特级初榨橄榄油"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 6,
+      "unit": "piece",
+      "note": {
+        "vi": "tép to, thái lát mỏng",
+        "zh": "大瓣，切薄片"
+      }
+    },
+    {
+      "id": "chili_flakes",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste",
+      "optional": true
+    },
+    {
+      "id": "parsley",
+      "amount": 5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 125,
+      "unit": "ml",
+      "note": {
+        "vi": "nước luộc mì giữ lại để làm sốt",
+        "zh": "留出来的煮面水，做酱汁用"
+      }
+    },
+    {
+      "id": "parmesan",
+      "unit": "to_taste",
+      "note": {
+        "vi": "bào nhỏ, rắc khi ăn",
+        "zh": "擦成细末，吃的时候撒"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "knife",
+    "board",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun sôi 4 lít nước, cho 2 thìa cà phê muối và mì vào. Luộc theo thời gian trên bao bì trừ đi 1 phút.",
+        "zh": "烧开4升水，放入2茶匙盐和意面，按包装上的时间减1分钟来煮。"
+      },
+      "timerSec": 660
+    },
+    {
+      "text": {
+        "vi": "Khoảng 4 phút trước khi mì chín, đun nóng dầu ô liu trong chảo sâu lòng cỡ lớn (khoảng 30 cm) ở lửa vừa. Cho tỏi vào phi nhẹ 2–3 phút đến khi vàng thật nhạt, thêm ớt khô vụn và đảo thêm 20–30 giây.",
+        "zh": "意面出锅前约4分钟，大号深口平底锅（约30厘米）倒入橄榄油，中火加热。下蒜片小火慢煎2到3分钟，到颜色微微发黄，再加干辣椒碎煎20到30秒。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Ngay trước khi đổ mì ra rổ, múc riêng khoảng 250 ml nước luộc mì, rồi chắt ráo mì.",
+        "zh": "沥面之前先舀出约250毫升煮面水备用，再把意面沥干。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho mì, 125 ml nước luộc mì và 1 thìa cà phê muối còn lại vào chảo. Đảo đều ở lửa vừa lớn khoảng 1–1,5 phút, đến khi đáy chảo không còn đọng nước hay dầu và sốt bám đều sợi mì. Mì bị bết thì thêm chút nước luộc mì rồi đảo lại.",
+        "zh": "把意面、125毫升煮面水和剩下的1茶匙盐放进锅里，中大火翻拌约1到1.5分钟，直到锅底不再积水积油、酱汁都挂在面上。面条发黏的话，再加一点煮面水拌一拌。"
+      },
+      "timerSec": 75
+    },
+    {
+      "text": {
+        "vi": "Cho ngò tây vào đảo nhanh, dọn ra ngay và rắc nhiều phô mai Parmesan.",
+        "zh": "加入欧芹快速拌匀，马上装盘，撒上多多的帕玛森奶酪。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dầu chính là nước sốt, nên dùng dầu ô liu ngon và đừng bớt lượng dầu.",
+      "zh": "油就是这道面的酱汁，要用好一点的橄榄油，也别减少用量。"
+    },
+    {
+      "vi": "Không có chảo lớn thì phi tỏi trong nồi nhỏ, rồi trộn mì với dầu tỏi và nước luộc mì ngay trong nồi luộc mì.",
+      "zh": "没有大平底锅的话，可以用小锅煎蒜，再把意面、蒜油和煮面水倒回煮面的锅里拌匀。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Phi tỏi lửa to hoặc để tỏi chuyển nâu làm tỏi đắng, cả đĩa mì bị ám vị đắng.",
+      "zh": "大火煎蒜或把蒜煎成褐色，蒜会发苦，整盘面都带苦味。"
+    },
+    {
+      "vi": "Bỏ qua nước luộc mì: tinh bột trong nước giúp dầu và mì quyện thành sốt.",
+      "zh": "不加煮面水：水里的淀粉能让油和面融合成酱汁。"
+    }
+  ],
+  "storage": {
+    "vi": "Còn thừa để tủ lạnh trong hộp kín 3–4 ngày; sốt ít nên để qua đêm mì sẽ hơi khô.",
+    "zh": "剩下的装入密封盒冷藏可放3到4天；酱汁不多，放一夜面会有点干。"
+  },
+  "substitutions": [
+    {
+      "id": "parsley",
+      "with": {
+        "vi": "3 thìa canh lá hẹ tây băm, hoặc 2 thìa canh ngò tây khô",
+        "zh": "3汤匙细香葱碎，或2汤匙干欧芹"
+      }
+    },
+    {
+      "id": "chili_flakes",
+      "with": {
+        "vi": "Một nhúm tiêu đen nếu không ăn cay",
+        "zh": "不吃辣的话，换成一小撮黑胡椒"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 2,
+    "treat": 2,
+    "stressed": 2,
+    "tired": 2,
+    "try_new": 1,
+    "happy": 1
+  },
+  "weather": [
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Aglio e Olio (Spaghetti with garlic olive oil)",
+    "publisher": "RecipeTin Eats (Nagi Maehashi)",
+    "url": "https://www.recipetineats.com/aglio-e-olio-garlic-spaghetti/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "yellow",
+    "green"
+  ]
+}

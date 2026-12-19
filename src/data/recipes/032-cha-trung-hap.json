@@ -1,0 +1,197 @@
+{
+  "id": "cha-trung-hap",
+  "name": {
+    "vi": "Chả trứng hấp",
+    "zh": "越式蒸蛋肉饼"
+  },
+  "intlName": "Vietnamese steamed egg and pork meatloaf",
+  "cuisine": "vn",
+  "dishType": "egg",
+  "description": {
+    "vi": "Thịt xay trộn trứng, mộc nhĩ và miến rồi hấp chín, mặt phết lòng đỏ vàng óng, ăn kèm cơm tấm hay cơm nhà.",
+    "zh": "猪肉末拌上鸡蛋、木耳和粉丝蒸熟，表面刷一层蛋黄，金黄好看，配米饭吃。"
+  },
+  "prepMin": 45,
+  "cookMin": 35,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "ground_pork",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "egg",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "nguồn dùng trứng vịt, khoảng 500 g",
+        "zh": "原食谱用鸭蛋，约500克"
+      }
+    },
+    {
+      "id": "wood_ear",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "glass_noodles",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "shallot",
+      "amount": 10,
+      "unit": "g",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 5,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 7,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 2,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "msg",
+      "amount": 2,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "id": "annatto_oil",
+      "amount": 3,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "giúp mặt chả có màu vàng cam",
+        "zh": "让表面颜色更金黄"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "để tráng khuôn",
+        "zh": "用来抹模具"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ướp thịt xay với hành tím, hạt nêm, bột ngọt (nếu dùng), nước mắm và tiêu khoảng 30 phút.",
+        "zh": "猪肉末加红葱头末、鸡精、味精（可不放）、鱼露和胡椒粉拌匀，腌约30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Ngâm mộc nhĩ và miến cho mềm. Mộc nhĩ thái nhỏ, miến cắt ngắn.",
+        "zh": "木耳和粉丝分别泡软。木耳切碎，粉丝剪短。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Tách riêng 1 lòng đỏ để phết mặt. Cho phần trứng còn lại, mộc nhĩ và miến vào thịt, trộn thật đều.",
+        "zh": "留出1个蛋黄最后刷表面。把其余的蛋液、木耳和粉丝加入肉末中，充分拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Tráng một lớp dầu mỏng vào khuôn, đổ hỗn hợp vào. Đun sôi nước trong nồi hấp.",
+        "zh": "模具里薄薄抹一层油，倒入肉蛋糊。蒸锅里的水烧开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hấp khoảng 25 phút. Đánh lòng đỏ để riêng với dầu điều, phết đều lên mặt chả, đậy nắp hấp thêm 10 phút.",
+        "zh": "蒸约25分钟。把留出的蛋黄和胭脂树籽油打匀，刷在表面，盖上锅盖再蒸10分钟。"
+      },
+      "timerSec": 1500
+    },
+    {
+      "text": {
+        "vi": "Lấy chả ra để nguội bớt, úp ra đĩa, cắt miếng và ăn với cơm.",
+        "zh": "取出稍微放凉，倒扣在盘子上，切块配米饭。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bài gốc ghi 5 quả trứng nhưng phần cách làm dùng 4 lòng đỏ, 5 lòng trắng và 1 lòng đỏ để phết, tức là khoảng 6 quả. Nếu trứng nhỏ, bạn có thể dùng 6 quả.",
+      "zh": "原文配料写5个鸡蛋，但做法里用了4个蛋黄、5个蛋白，再加1个蛋黄刷表面，相当于约6个蛋。鸡蛋小的话可以用6个。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Hấp lửa quá lớn làm mặt chả rỗ và bị nứt.",
+      "zh": "火太大，表面会起蜂窝、开裂。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2–3 ngày, hấp lại hoặc quay lò vi sóng trước khi ăn.",
+    "zh": "密封冷藏可放2到3天，吃前再蒸一下或用微波炉加热。"
+  },
+  "substitutions": [
+    {
+      "id": "annatto_oil",
+      "with": {
+        "vi": "Bỏ qua, mặt chả sẽ có màu vàng nhạt",
+        "zh": "不放，表面颜色会淡一些"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "lonely": 2,
+    "sad": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Chả trứng hấp",
+    "publisher": "Cookpad Vietnam (Kim Dung)",
+    "url": "https://cookpad.com/vn/cong-thuc/14164182",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "orange"
+  ]
+}

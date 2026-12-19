@@ -1,0 +1,133 @@
+{
+  "id": "dau-que-xao-toi",
+  "name": {
+    "vi": "Đậu que xào tỏi",
+    "zh": "越式蒜香炒四季豆"
+  },
+  "intlName": "Garlic stir-fried green beans",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Đậu que xào nhanh với tỏi phi và một thìa nước mắm, xanh giòn, 10 phút là xong một đĩa rau cho bữa tối một người.",
+    "zh": "四季豆配蒜末和一勺鱼露快炒，翠绿爽脆，10分钟就能给一个人的晚饭添一盘菜。"
+  },
+  "prepMin": 5,
+  "cookMin": 5,
+  "difficulty": "easy",
+  "servings": 1,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "green_beans",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "tước xơ, cắt đôi",
+        "zh": "撕去老筋，切成两段"
+      }
+    },
+    {
+      "id": "garlic",
+      "unit": "to_taste",
+      "note": {
+        "vi": "vài tép, băm nhỏ (bài gốc không ghi lượng)",
+        "zh": "几瓣，切末（原食谱没写用量）"
+      }
+    },
+    {
+      "id": "olive_oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Bẻ bỏ hai đầu đậu que, tước sợi xơ dọc hai bên, cắt đôi cho dễ ăn rồi rửa sạch.",
+        "zh": "四季豆掰掉两头，撕掉两侧的老筋，切成两段方便入口，洗净。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho tỏi băm và dầu vào chảo, phi khoảng 30 giây đến khi thơm rồi cho đậu vào.",
+        "zh": "锅里放油和蒜末，煸约30秒出香味，放入四季豆。"
+      },
+      "timerSec": 30
+    },
+    {
+      "text": {
+        "vi": "Nêm nước mắm, xào thêm 2–3 phút đến khi đậu xanh bóng và chín thì tắt bếp.",
+        "zh": "加鱼露，再翻炒2到3分钟，四季豆颜色翠绿、炒熟后关火。"
+      },
+      "timerSec": 180
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nếm thử một miếng trước khi tắt bếp: đậu que phải chín hẳn, không còn vị sống.",
+      "zh": "关火前尝一根：四季豆一定要炒熟，不能有生豆味。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Phi tỏi quá lâu trước khi cho đậu vào làm tỏi cháy đắng.",
+      "zh": "蒜末煸太久才下豆子，蒜会焦发苦。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; còn thừa thì để tủ lạnh và dùng trong 1–2 ngày.",
+    "zh": "现炒现吃最好，剩下的冷藏，1到2天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "olive_oil",
+      "with": {
+        "vi": "Dầu ăn thường",
+        "zh": "普通食用油"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 3,
+    "tired": 2,
+    "homesick": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Đậu que xào tỏi",
+    "publisher": "Cookpad Vietnam (minh!)",
+    "url": "https://cookpad.com/vn/cong-thuc/1241487",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green"
+  ]
+}

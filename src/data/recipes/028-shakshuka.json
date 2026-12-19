@@ -1,0 +1,226 @@
+{
+  "id": "shakshuka",
+  "name": {
+    "vi": "Shakshuka (trứng sốt cà chua)",
+    "zh": "北非番茄烩蛋"
+  },
+  "intlName": "Shakshuka",
+  "cuisine": "other",
+  "dishType": "egg",
+  "description": {
+    "vi": "Trứng chín trong sốt cà chua, ớt chuông và gia vị kiểu Bắc Phi, nấu trong một chảo.",
+    "zh": "鸡蛋在番茄、甜椒和北非香料熬成的酱汁里慢慢焖熟，一口锅就能完成。"
+  },
+  "prepMin": 7,
+  "cookMin": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "olive_oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "onion",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "bell_pepper",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "băm",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 0.5,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "bỏ hạt, thái nhỏ",
+        "zh": "去籽切碎"
+      }
+    },
+    {
+      "id": "paprika",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cumin",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "id": "mixed_herbs",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "canned_tomato",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "tomato_paste",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "spinach",
+      "unit": "to_taste",
+      "note": {
+        "vi": "hai nắm",
+        "zh": "两把"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "2–4 quả",
+        "zh": "2到4个"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "pinch",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun dầu ô liu trong chảo có nắp, xào hành tây, ớt chuông, tỏi và ớt khoảng 5 phút đến khi mềm.",
+        "zh": "带盖的平底锅里加热橄榄油，放入洋葱、甜椒、蒜末和辣椒，炒约5分钟至变软。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Cho ớt bột, thì là Ai Cập và lá thơm khô vào đảo khoảng 1 phút cho thơm.",
+        "zh": "加入红椒粉、孜然粉和混合干香草，翻炒约1分钟出香味。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Đổ cà chua hộp và cà chua cô đặc vào, đun liu riu khoảng 10 phút cho sốt sánh lại. Nếu sốt chua quá thì thêm một nhúm đường.",
+        "zh": "倒入番茄罐头和番茄膏，小火煮约10分钟让酱汁变稠。太酸的话加一小撮糖。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Cho rau chân vịt vào, khuấy đến khi rau vừa rũ xuống.",
+        "zh": "放入菠菜，翻拌到菠菜刚刚变软。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dùng thìa tạo vài hõm trong sốt, đập trứng vào từng hõm. Đậy nắp, nấu lửa nhỏ khoảng 5–8 phút đến khi lòng trắng chín. Rắc tiêu đen.",
+        "zh": "用勺子在酱汁里压出几个小坑，把鸡蛋分别打进去。盖上锅盖，小火煮约5到8分钟，直到蛋白凝固。撒上黑胡椒。"
+      },
+      "timerSec": 420
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Ăn kèm bánh mì để chấm sốt.",
+      "zh": "配面包蘸酱汁吃最好。"
+    },
+    {
+      "vi": "Nấu cho một người: dùng nửa lượng sốt và 1–2 quả trứng, phần sốt còn lại để tủ lạnh.",
+      "zh": "一个人吃：用一半酱汁配1到2个鸡蛋，剩下的酱汁放冰箱。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Không đậy nắp khiến mặt trứng còn sống trong khi đáy đã khô.",
+      "zh": "不盖锅盖，蛋的上面还是生的，锅底却已经熬干了。"
+    }
+  ],
+  "storage": {
+    "vi": "Phần sốt chưa cho trứng giữ tủ lạnh được 3 ngày; trứng nên nấu khi ăn.",
+    "zh": "没加蛋的酱汁可冷藏3天，鸡蛋最好吃的时候再煮。"
+  },
+  "substitutions": [
+    {
+      "id": "canned_tomato",
+      "with": {
+        "vi": "Khoảng 500 g cà chua tươi chín, thái nhỏ",
+        "zh": "约500克熟透的新鲜西红柿，切碎"
+      }
+    },
+    {
+      "id": "spinach",
+      "with": {
+        "vi": "Bỏ qua, hoặc dùng cải bó xôi non",
+        "zh": "不放，或用嫩菠菜苗"
+      }
+    }
+  ],
+  "moods": {
+    "try_new": 3,
+    "happy": 2,
+    "treat": 1,
+    "no_motivation": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner"
+  ],
+  "source": {
+    "title": "Shakshuka",
+    "publisher": "British Heart Foundation",
+    "url": "https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/recipe-finder/shakshuka",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "red",
+    "white",
+    "yellow"
+  ]
+}

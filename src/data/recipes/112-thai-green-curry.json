@@ -1,0 +1,222 @@
+{
+  "id": "thai-green-curry",
+  "name": {
+    "vi": "Cà ri xanh gà kiểu Thái",
+    "zh": "泰式绿咖喱鸡"
+  },
+  "intlName": "Thai green curry with chicken",
+  "cuisine": "th",
+  "dishType": "curry",
+  "description": {
+    "vi": "Đùi gà nấu trong nước cốt dừa với sốt cà ri xanh, lá chanh, cà Thái và húng quế: béo, cay nhẹ, thơm mùi lá. Chan lên cơm lài nóng.",
+    "zh": "鸡腿肉在椰浆里和绿咖喱酱、青柠叶、泰国小圆茄、罗勒一起炖煮，椰香浓郁，微辣清香。浇在茉莉香米饭上吃。"
+  },
+  "prepMin": 10,
+  "cookMin": 25,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "coconut_cream",
+      "amount": 420,
+      "unit": "ml",
+      "note": {
+        "vi": "nước cốt dừa: 180 ml để xào sốt cà ri, 240 ml nấu chung",
+        "zh": "椰浆：180毫升用来炒咖喱酱，240毫升用来炖煮"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "amount": 240,
+      "unit": "ml",
+      "note": {
+        "vi": "loại không muối",
+        "zh": "无盐的"
+      }
+    },
+    {
+      "id": "chicken_thigh",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "bỏ da, cắt miếng 2,5 cm",
+        "zh": "去皮，切成2.5厘米的块"
+      }
+    },
+    {
+      "id": "green_curry_paste",
+      "amount": 3.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn dùng đường thốt nốt băm nhỏ; đường nâu nhạt thay được",
+        "zh": "原食谱用切碎的椰糖，也可以用浅色红糖"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1½–2 thìa canh, nêm dần",
+        "zh": "1.5到2汤匙，边尝边加"
+      }
+    },
+    {
+      "id": "makrut_lime_leaf",
+      "amount": 5,
+      "unit": "piece"
+    },
+    {
+      "id": "thai_eggplant",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "cắt miếng vừa ăn, ngâm nước đến lúc nấu",
+        "zh": "切成小块，下锅前泡在水里"
+      }
+    },
+    {
+      "id": "thai_basil",
+      "amount": 20,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1 chén lá",
+        "zh": "约一杯叶子"
+      }
+    },
+    {
+      "id": "bell_pepper",
+      "amount": 0.25,
+      "unit": "piece",
+      "note": {
+        "vi": "thái sợi",
+        "zh": "切丝"
+      }
+    },
+    {
+      "id": "cooked_rice",
+      "unit": "to_taste",
+      "note": {
+        "vi": "cơm gạo lài để ăn kèm",
+        "zh": "配茉莉香米饭"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho khoảng 180 ml nước cốt dừa vào nồi đáy dày, đun sôi ở lửa vừa. Cho sốt cà ri xanh vào xào 3–5 phút, khuấy liên tục đến khi dầu dừa tách ra. Nếu sốt bám đáy, thêm chút nước cốt dừa hoặc nước dùng.",
+        "zh": "厚底锅里倒约180毫升椰浆，中火煮滚。加入绿咖喱酱，不停翻炒3到5分钟，直到椰油析出。酱粘锅的话加一点椰浆或高汤。"
+      },
+      "timerSec": 240
+    },
+    {
+      "text": {
+        "vi": "Cho gà vào đảo cho áo đều sốt. Thêm nước dùng, phần nước cốt dừa còn lại, đường và 1 thìa canh nước mắm.",
+        "zh": "放入鸡肉，翻拌让每块都裹上咖喱酱。加入高汤、剩下的椰浆、糖和1汤匙鱼露。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vò nhẹ lá chanh, xé miếng, bỏ gân giữa rồi thả vào nồi. Đun lăn tăn 10–15 phút đến khi gà mềm.",
+        "zh": "青柠叶揉一揉，撕成块，去掉中间的硬梗，放进锅里。小火炖10到15分钟，直到鸡肉软嫩。"
+      },
+      "timerSec": 720
+    },
+    {
+      "text": {
+        "vi": "Vớt cà ra khỏi nước, cho vào nồi, ấn chìm và khuấy khoảng 1 phút, rồi để yên nấu thêm khoảng 2 phút, đến khi xiên dĩa vào còn hơi cưỡng lại. Đừng nấu quá mềm.",
+        "zh": "茄子捞出沥水，放进锅里压入汤中，搅拌约1分钟，再静置煮约2分钟，叉子插进去还有一点阻力就好，别煮得太烂。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Tắt bếp, cho ớt chuông vào cho chín tới bằng hơi nóng, rồi cho húng quế vào khuấy đến khi lá héo. Nếm và thêm nước mắm nếu cần. Ăn với cơm lài.",
+        "zh": "关火，放入甜椒丝用余温烫熟，再拌入罗勒叶到变软。尝一下，不够咸再加鱼露。配茉莉香米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Mỗi hãng sốt cà ri cay mặn khác nhau: nấu vài phút rồi nếm và chỉnh lượng sốt.",
+      "zh": "不同牌子的咖喱酱咸辣差别很大，煮几分钟后尝一尝再调整用量。"
+    },
+    {
+      "vi": "Lá chanh để tạo mùi, nhắc người ăn đừng nhai miếng lá to.",
+      "zh": "青柠叶是用来增香的，大片的叶子提醒大家别吃下去。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Hâm lại quá lâu khi trong nồi có cà: cà bị nhũn.",
+      "zh": "有茄子的咖喱回锅加热太久，茄子会烂掉。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ trong tủ lạnh đến 1 tuần, hâm bằng lò vi sóng vừa đủ nóng.",
+    "zh": "冷藏可放一周，用微波炉加热到刚热就好。"
+  },
+  "substitutions": [
+    {
+      "id": "thai_eggplant",
+      "with": {
+        "vi": "Một hộp măng tre, cho vào đun khoảng 1 phút",
+        "zh": "一罐竹笋，下锅煮约1分钟"
+      }
+    },
+    {
+      "id": "chicken_thigh",
+      "with": {
+        "vi": "Ức gà thái lát dày khoảng 1 cm, ướp 1 thìa canh nước mắm, cho vào sau cà 1 phút và nấu khoảng 2 phút",
+        "zh": "鸡胸肉切成约1厘米厚的片，用1汤匙鱼露腌一下，等茄子下锅1分钟后放入，煮约2分钟"
+      }
+    }
+  ],
+  "moods": {
+    "try_new": 3,
+    "treat": 2,
+    "happy": 2,
+    "irritated": 1
+  },
+  "weather": [
+    "rainy",
+    "cool",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Authentic Thai Green Curry Chicken",
+    "publisher": "Hot Thai Kitchen (Pailin Chongchitnant)",
+    "url": "https://hot-thai-kitchen.com/green-curry-new-2/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "white"
+  ]
+}

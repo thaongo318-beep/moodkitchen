@@ -1,0 +1,166 @@
+{
+  "id": "canh-rau-ngot-thit-bam",
+  "name": {
+    "vi": "Canh rau ngót thịt băm",
+    "zh": "守宫木肉末汤"
+  },
+  "intlName": "Katuk leaf soup with minced pork",
+  "cuisine": "vn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Canh rau ngót xanh mướt nấu với thịt băm xào tỏi, nước trong, vị ngọt nhẹ, món canh quen thuộc của bữa cơm nhà.",
+    "zh": "守宫木叶配蒜香肉末煮成的清汤，汤色清亮，口感清甜，是越南家常饭桌上最常见的汤之一。"
+  },
+  "prepMin": 15,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "katuk",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "tuốt lấy lá, rửa sạch",
+        "zh": "摘下叶子洗净"
+      }
+    },
+    {
+      "id": "ground_pork",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "đập dập, băm nhỏ",
+        "zh": "拍碎切末"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "unit": "to_taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "unit": "to_taste"
+    },
+    {
+      "id": "msg",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    },
+    {
+      "id": "water",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ cho một nồi canh",
+        "zh": "够煮一锅汤的量"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Tuốt lá rau ngót, rửa sạch, để ráo. Ướp thịt băm với một chút nước mắm và bột ngọt (nếu dùng) khoảng 10 phút.",
+        "zh": "守宫木摘叶洗净沥干。肉末加少许鱼露和味精（可不放）拌匀，腌约10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Cho ít dầu vào nồi, đun nóng rồi phi tỏi đến khi vàng thơm. Cho thịt vào đảo nhanh tay đến khi săn lại, xúc ra bát.",
+        "zh": "锅里放少许油烧热，下蒜末炒到金黄出香。放入肉末快速翻炒到变色，盛到碗里备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thêm chút dầu vào nồi, xào rau ngót đến khi rau mềm. Đổ nước vào, nêm hạt nêm và nước mắm cho vừa ăn.",
+        "zh": "锅里再加一点油，下守宫木叶炒软。加水，用鸡精和鱼露调味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi nước sôi, cho thịt vào lại, đợi canh sôi lần nữa thì tắt bếp và múc ra ăn nóng.",
+        "zh": "水开后把肉末倒回锅里，再次煮开就关火，趁热盛出。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Rau ngót chín rất nhanh, nấu vừa mềm là được để lá còn xanh.",
+      "zh": "守宫木叶很快就熟，煮软即可，叶子才能保持翠绿。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đun canh quá lâu sau khi cho thịt vào làm rau thâm và nước đục.",
+      "zh": "肉末回锅后煮太久，菜叶会发黑，汤也会变浑。"
+    }
+  ],
+  "storage": {
+    "vi": "Canh rau ngon nhất khi ăn ngay; nếu còn thừa, để tủ lạnh và dùng hết trong ngày.",
+    "zh": "青菜汤现煮现吃最好，剩下的冷藏后当天吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "katuk",
+      "with": {
+        "vi": "Cải bó xôi hoặc mồng tơi",
+        "zh": "菠菜或木耳菜"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "with": {
+        "vi": "Một chút muối",
+        "zh": "少许盐"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "tired": 2,
+    "no_appetite": 2,
+    "sad": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "Canh rau ngót thịt băm",
+    "publisher": "Cookpad Vietnam (Thu Mèo)",
+    "url": "https://cookpad.com/vn/cong-thuc/6203425",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "suan-rong-xi-lan-hua",
+  "name": {
+    "vi": "Bông cải xanh sốt tỏi",
+    "zh": "蒜蓉西兰花"
+  },
+  "intlName": "Broccoli with garlic sauce",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Bông cải xanh và cà rốt chần sơ, đảo nhanh với sốt tỏi dầu hào sánh nhẹ; khoảng 6 phút là xong.",
+    "zh": "西兰花和胡萝卜焯水后，裹上薄薄一层蒜蓉蚝油汁，翠绿爽脆，六七分钟就能出锅。"
+  },
+  "prepMin": 2,
+  "cookMin": 4,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "broccoli",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 cây cỡ vừa; cắt bông nhỏ, cuống gọt vỏ ngoài rồi thái lát dày",
+        "zh": "中等大小1颗，切小朵；粗梗削掉外皮后切厚片"
+      }
+    },
+    {
+      "id": "carrot",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 củ nhỏ, gọt vỏ, thái lát xéo mỏng",
+        "zh": "小的1根，去皮斜切薄片"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 1000,
+      "unit": "ml",
+      "scale": "fixed",
+      "note": {
+        "vi": "để chần; thêm 5 thìa canh cho bát sốt",
+        "zh": "焯水用；另备5汤匙调碗汁"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "cho vào nước chần; thêm khoảng 1/8 thìa cà phê cho bát sốt",
+        "zh": "焯水用；另备约1/8茶匙调碗汁"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cornstarch",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "white_pepper",
+      "unit": "pinch"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "đập dập, băm thô",
+        "zh": "拍碎后粗粗剁一下"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "wok",
+    "knife",
+    "board",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa bông cải, cắt thành bông vừa ăn; gọt lớp vỏ ngoài của cuống rồi thái lát dày. Cà rốt gọt vỏ, thái lát xéo mỏng.",
+        "zh": "西兰花洗净切成小朵，粗梗削掉外面一层皮后切厚片。胡萝卜去皮，斜切成薄片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi bùng nồi nước, thêm 1 thìa cà phê muối. Chần bông cải 1–1,5 phút, thêm cà rốt chần tiếp 1 phút, rồi vớt ra để ráo.",
+        "zh": "一锅水烧到大开，加1茶匙盐。先放西兰花焯1到1.5分钟，再放胡萝卜片焯1分钟，一起捞出沥干。"
+      },
+      "timerSec": 150
+    },
+    {
+      "text": {
+        "vi": "Trong lúc chần, pha bát sốt: dầu hào, bột bắp, khoảng 1/8 thìa cà phê muối, tiêu trắng và 5 thìa canh nước.",
+        "zh": "焯水的同时调碗汁：蚝油、淀粉、约1/8茶匙盐、白胡椒粉和5汤匙清水。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu ở lửa vừa, cho tỏi vào phi khoảng 15 giây.",
+        "zh": "锅中倒油中火加热，下蒜蓉煸约15秒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hạ lửa nhỏ. Bột bắp hay lắng xuống đáy, nên khuấy lại bát sốt rồi mới đổ vào, vừa đổ vừa đảo đến khi sốt sánh.",
+        "zh": "转小火。碗汁里的淀粉容易沉底，先搅匀再倒进锅里，边倒边推，直到汤汁变稠。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho rau đã chần vào, đảo nhanh cho sốt bám đều.",
+        "zh": "倒入焯好的西兰花和胡萝卜，快速翻匀，让每块都挂上汁。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Đừng bỏ cuống bông cải: gọt vỏ ngoài đi là ăn ngon không kém phần bông.",
+      "zh": "西兰花梗别扔，削掉外皮后一样好吃。"
+    },
+    {
+      "vi": "Sốt đặc quá thì thêm chút nước rồi khuấy đều.",
+      "zh": "汁太稠的话加一点水搅开就行。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ sốt khi lửa to làm sốt đặc quá nhanh và vón cục; đặc nhanh quá thì nhấc chảo khỏi bếp.",
+      "zh": "倒碗汁时火太大，芡汁会一下子变稠结块；稠得太快就把锅端离火。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; có thể chần rau và pha sốt trước, sát giờ ăn mới đảo.",
+    "zh": "现做现吃最好；也可以提前焯好菜、调好汁，吃之前再下锅翻炒。"
+  },
+  "substitutions": [
+    {
+      "id": "oyster_sauce",
+      "with": {
+        "vi": "Dầu hào chay hoặc sốt nấm chay",
+        "zh": "素蚝油或香菇素炒汁"
+      }
+    },
+    {
+      "id": "broccoli",
+      "with": {
+        "vi": "Súp lơ trắng, cải thìa, cải làn hoặc đậu que (chỉnh lại thời gian chần)",
+        "zh": "菜花、小油菜、芥蓝或四季豆，焯水时间相应调整"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "no_appetite": 2,
+    "no_motivation": 2,
+    "irritated": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Broccoli with Garlic Sauce (蒜蓉西兰花)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/broccoli-with-garlic-sauce/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "orange"
+  ]
+}

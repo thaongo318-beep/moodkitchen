@@ -1,0 +1,258 @@
+{
+  "id": "zha-jiang-mian",
+  "name": {
+    "vi": "Mì trộn sốt tương thịt kiểu Bắc Kinh",
+    "zh": "炸酱面"
+  },
+  "intlName": "Zhajiangmian (fried sauce noodles)",
+  "cuisine": "cn",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Thịt ba chỉ om với tương đậu nành và tương ngọt thành sốt đậm đà, chan lên mì cùng dưa leo, củ cải và giá; sốt nấu một lần ăn được nhiều bữa.",
+    "zh": "五花肉丁加黄豆酱和甜面酱慢慢熬成浓香的炸酱，浇在面条上，配黄瓜丝、小萝卜片和豆芽拌着吃；酱一次多做点，能吃好几顿。"
+  },
+  "prepMin": 10,
+  "cookMin": 25,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_belly",
+      "amount": 280,
+      "unit": "g",
+      "note": {
+        "vi": "cắt hạt lựu 1 cm, có bì thì giữ lại; hoặc dùng thịt xay",
+        "zh": "切成1厘米见方的丁，有皮可以留着；也可以用肉末"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "scallion",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ, chia làm hai phần",
+        "zh": "切葱花，分成两份"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "star_anise",
+      "amount": 1,
+      "unit": "piece"
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "yellow_bean_paste",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sweet_bean_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 160,
+      "unit": "ml"
+    },
+    {
+      "id": "cucumber",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 quả to, thái sợi",
+        "zh": "大的1根，切丝"
+      }
+    },
+    {
+      "id": "red_radish",
+      "amount": 8,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát mỏng",
+        "zh": "切薄片"
+      }
+    },
+    {
+      "id": "edamame",
+      "amount": 75,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1/2 cốc",
+        "zh": "约半杯"
+      }
+    },
+    {
+      "id": "bean_sprouts",
+      "amount": 200,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 2 cốc",
+        "zh": "约2杯"
+      }
+    },
+    {
+      "id": "wheat_noodles",
+      "amount": 340,
+      "unit": "g",
+      "note": {
+        "vi": "4 phần; mì khô khoảng 85 g mỗi phần, mì tươi cũng được",
+        "zh": "4人份；干面每份约85克，鲜面也可以"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "wok",
+    "knife",
+    "board",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thịt ba chỉ cắt hạt lựu khoảng 1 cm, có bì thì cứ để nguyên.",
+        "zh": "五花肉切成1厘米左右的丁，带皮的话不用去掉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu ở lửa vừa, cho một nửa hành (phần lá xanh), gừng và hoa hồi vào phi thơm.",
+        "zh": "锅中倒油中火加热，放入一半葱花（葱绿部分）、姜末和八角，炒出香味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho thịt vào xào đến khi chuyển màu trắng. Thêm rượu, tương đậu nành và tương ngọt, đảo đều rồi đổ nước vào.",
+        "zh": "下肉丁炒到变白，加入料酒、黄豆酱和甜面酱炒匀，再倒入清水。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy nắp, om lửa nhỏ 20 phút (15 phút nếu dùng thịt xay).",
+        "zh": "盖上锅盖，小火炖20分钟（用肉末的话炖15分钟）。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Mở nắp, tăng lửa lớn, đun đến khi sốt sánh lại, cho phần hành còn lại vào rồi để riêng.",
+        "zh": "开盖转大火收汁，酱汁变浓稠后撒入剩下的葱花，盛出备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trong lúc om sốt, thái sợi dưa leo, thái lát mỏng củ cải. Chần đậu nành non 1 phút (2 phút nếu đông lạnh), thêm giá chần khoảng 20 giây rồi vớt cả ra.",
+        "zh": "炖酱的时候把黄瓜切丝、小萝卜切薄片。毛豆焯1分钟（冷冻的焯2分钟），再放豆芽焯约20秒，一起捞出。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Luộc mì trong chính nồi nước đó (thiếu thì thêm nước) đến khi chín hẳn. Để ráo rồi tráng nhanh qua nước lạnh vài giây cho bớt nhớt; nước máy không uống được thì bỏ qua bước tráng.",
+        "zh": "用同一锅水煮面（水不够就再加点），煮到全熟后捞出，过几秒冷水冲掉表面的淀粉。如果自来水不能直接喝，这一步可以省略。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chia mì ra bát, chan sốt thịt, xếp rau lên trên, trộn đều rồi ăn.",
+        "zh": "面条分到碗里，浇上炸酱，码上菜码，拌匀开吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nấu sốt gấp đôi, chia phần nhỏ cất tủ lạnh hoặc tủ đông; tối đi làm về chỉ cần luộc mì.",
+      "zh": "炸酱可以一次多做一些，分成小份冷藏或冷冻，下班回家煮个面就能开吃。"
+    },
+    {
+      "vi": "Rau ăn kèm đổi tùy thích: cải thảo, cà rốt, cần tây đều hợp.",
+      "zh": "菜码可以随意换，白菜、胡萝卜、芹菜都很搭。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Thu sốt chưa đủ sánh thì sốt loãng, trộn mì bị nhạt.",
+      "zh": "汁收得不够，炸酱太稀，拌出来的面就没味道。"
+    }
+  ],
+  "storage": {
+    "vi": "Sốt để nguội, chia phần nhỏ, giữ tủ lạnh đến 1 tuần hoặc tủ đông đến 3 tháng; rã đông trong tủ lạnh rồi hâm nóng.",
+    "zh": "炸酱放凉后分成小份，冷藏可放1周，冷冻可放3个月，吃之前放冷藏室解冻再加热。"
+  },
+  "substitutions": [
+    {
+      "id": "sweet_bean_sauce",
+      "with": {
+        "vi": "Tương đen hoisin",
+        "zh": "海鲜酱"
+      }
+    },
+    {
+      "id": "yellow_bean_paste",
+      "with": {
+        "vi": "Tương đậu cay Tứ Xuyên hoặc tương đen Hàn Quốc (chunjang)",
+        "zh": "郫县豆瓣酱或韩式黑酱"
+      }
+    },
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Thịt bò, gà hoặc cừu; bản chay dùng đậu phụ khô hoặc nấm hương",
+        "zh": "牛肉、鸡肉或羊肉；素食版可以用豆腐干或香菇"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "lonely": 2,
+    "tired": 1,
+    "treat": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Zha Jiang Mian (Fried Sauce Noodles, 炸酱面)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/zha-jiang-mian/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "green",
+    "white"
+  ]
+}

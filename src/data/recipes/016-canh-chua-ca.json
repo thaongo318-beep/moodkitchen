@@ -1,0 +1,227 @@
+{
+  "id": "canh-chua-ca",
+  "name": {
+    "vi": "Canh chua cá",
+    "zh": "越南酸鱼汤"
+  },
+  "intlName": "Vietnamese sweet and sour fish soup",
+  "cuisine": "vn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Canh chua miền Nam với me, cà chua, đậu bắp và giá, vị chua ngọt thanh, hợp ngày nóng.",
+    "zh": "越南南部的酸汤，用罗望子、西红柿、秋葵和豆芽煮成，酸甜清爽，适合炎热天气。"
+  },
+  "prepMin": 7,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "fish",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "cắt khúc 2,5 cm, giữ da",
+        "zh": "切成2.5厘米的鱼段，保留鱼皮"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "tép to, băm nhỏ",
+        "zh": "大瓣，切末"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 960,
+      "unit": "ml"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "tamarind",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "bột me; hoặc 20 g me vắt",
+        "zh": "罗望子粉；或20克罗望子果肉"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "tomato",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "quả to, khoảng 225 g, cắt múi",
+        "zh": "大个，约225克，切瓣"
+      }
+    },
+    {
+      "id": "okra",
+      "unit": "to_taste",
+      "note": {
+        "vi": "khoảng 2 cốc (cup) sau khi cắt",
+        "zh": "切好后约2杯"
+      }
+    },
+    {
+      "id": "bean_sprouts",
+      "unit": "to_taste",
+      "note": {
+        "vi": "khoảng 1 cốc (cup)",
+        "zh": "约1杯"
+      }
+    },
+    {
+      "id": "thai_basil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "khoảng ¼ cốc, thái nhỏ; hoặc ngò om",
+        "zh": "约¼杯，切碎；也可用越南水芹"
+      }
+    },
+    {
+      "id": "chili",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rửa cá dưới nước lạnh, cắt khúc khoảng 2,5 cm, giữ nguyên da và xương sống.",
+        "zh": "鱼用冷水冲洗，切成约2.5厘米的段，保留鱼皮和中骨。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phi tỏi với dầu trong nồi đến khi vàng, múc ra một nửa để rắc lúc ăn.",
+        "zh": "锅中放油，把蒜末炸到金黄，盛出一半留到最后撒在汤上。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cẩn thận đổ nước vào nồi, đun đến khi lăn tăn. Thả cá vào nấu khoảng 10 phút, vớt bọt.",
+        "zh": "小心地倒入清水，煮到微微冒泡。放入鱼段煮约10分钟，撇去浮沫。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Nêm nước mắm, đường, me, hạt nêm và muối. Nếu dùng me vắt thì lọc qua rây, bỏ hạt và xơ.",
+        "zh": "加入鱼露、糖、罗望子、鸡精和盐调味。如果用罗望子果肉，要用滤网过滤，去掉籽和筋。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho cà chua và đậu bắp vào, nấu không quá 2 phút rồi tắt bếp. Thả giá vào, hơi nóng sẽ làm giá chín vừa.",
+        "zh": "放入西红柿和秋葵，煮不超过2分钟就关火。再放入豆芽，用余温烫熟即可。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Rắc rau thơm, ớt và phần tỏi phi để dành. Ăn với cơm và một chén nước mắm nhỏ.",
+        "zh": "撒上香草、辣椒和留下的炸蒜。配米饭，再备一小碟鱼露蘸着吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nếm sau khi nêm: canh nên chua ngọt hài hòa, chua quá thì thêm chút đường.",
+      "zh": "调味后尝一下，酸和甜要平衡，太酸就再加一点糖。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nấu rau quá lâu, đậu bắp nhớt và giá mềm nhũn.",
+      "zh": "蔬菜煮太久，秋葵会变得黏糊，豆芽也会软塌。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất trong ngày. Thừa thì giữ tủ lạnh 1 ngày, hâm sôi lại trước khi ăn.",
+    "zh": "当天吃最好。剩下的冷藏1天，吃前重新煮开。"
+  },
+  "substitutions": [
+    {
+      "id": "okra",
+      "with": {
+        "vi": "Bạc hà (dọc mùng) gọt vỏ, thái lát",
+        "zh": "去皮切片的芋头梗"
+      }
+    },
+    {
+      "id": "tamarind",
+      "with": {
+        "vi": "Nước cốt chanh, cho vào lúc cuối",
+        "zh": "青柠汁，最后再加"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "no_appetite": 2,
+    "happy": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "summer",
+    "spring"
+  ],
+  "traits": [
+    "one_pot"
+  ],
+  "source": {
+    "title": "Vietnamese Sweet and Sour Fish Soup (Canh Chua Ca)",
+    "publisher": "Vicky Pham",
+    "url": "https://vickypham.com/blog/vietnamese-sour-catfish-soup-canh-chua/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "orange",
+    "green",
+    "red"
+  ]
+}

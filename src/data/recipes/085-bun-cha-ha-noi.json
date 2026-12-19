@@ -1,0 +1,321 @@
+{
+  "id": "bun-cha-ha-noi",
+  "name": {
+    "vi": "Bún chả Hà Nội",
+    "zh": "河内烤肉饼米线"
+  },
+  "intlName": "Bun cha Hanoi (grilled pork patties with rice noodles)",
+  "cuisine": "vn",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Chả thịt băm thơm sả nướng xém thả vào bát nước chấm chua ngọt có đu đủ ngâm, ăn cùng bún và rổ rau sống.",
+    "zh": "加了香茅的猪肉饼烤到微焦，泡进酸甜的鱼露蘸汁里，配腌青木瓜，蘸着米线和生菜香草一起吃。"
+  },
+  "prepMin": 40,
+  "cookMin": 15,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "ground_pork",
+      "amount": 680,
+      "unit": "g",
+      "note": {
+        "vi": "loại nhiều mỡ, ít nhất 20% mỡ",
+        "zh": "要带肥的肉馅，肥肉至少两成"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 210,
+      "unit": "ml",
+      "scale": "taste",
+      "note": {
+        "vi": "2 thìa canh cho thịt, 180 ml cho nước chấm",
+        "zh": "2汤匙拌肉，180毫升调蘸汁"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "roasted_rice_powder",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "msg",
+      "amount": 0.5,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "lemongrass",
+      "amount": 4,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 10,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ; 4 tép cho thịt, 6 tép cho nước chấm",
+        "zh": "切末；4瓣拌肉，6瓣放蘸汁"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "củ nhỏ, băm nhỏ",
+        "zh": "小个，切末"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tsp",
+      "note": {
+        "vi": "thoa tay khi vo chả",
+        "zh": "团肉饼时抹手"
+      }
+    },
+    {
+      "id": "green_papaya",
+      "amount": 260,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 2 chén, thái lát mỏng",
+        "zh": "约2杯，切薄片"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 2,
+      "unit": "tsp",
+      "note": {
+        "vi": "để bóp đu đủ",
+        "zh": "腌木瓜用"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 13,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa canh cho đu đủ, 3/4 chén cho nước chấm",
+        "zh": "1汤匙腌木瓜，3/4杯调蘸汁"
+      }
+    },
+    {
+      "id": "rice_vinegar",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "giấm trắng",
+        "zh": "白醋"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 240,
+      "unit": "ml",
+      "note": {
+        "vi": "nước nóng",
+        "zh": "热水"
+      }
+    },
+    {
+      "id": "lime",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nước cốt, khoảng 1 quả",
+        "zh": "挤汁，约1个"
+      }
+    },
+    {
+      "id": "coconut_water",
+      "amount": 480,
+      "unit": "ml",
+      "note": {
+        "vi": "nguồn dùng soda dừa (Coco Rico)",
+        "zh": "原文用椰子味汽水（Coco Rico）"
+      }
+    },
+    {
+      "id": "chili",
+      "amount": 2,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "ớt hiểm, thái lát",
+        "zh": "小米辣，切圈"
+      }
+    },
+    {
+      "id": "rice_vermicelli",
+      "amount": 400,
+      "unit": "g",
+      "note": {
+        "vi": "bún khô sợi vừa, luộc theo hướng dẫn trên gói",
+        "zh": "中号干米线，按包装说明煮"
+      }
+    },
+    {
+      "id": "lettuce",
+      "unit": "to_taste"
+    },
+    {
+      "id": "cucumber",
+      "unit": "to_taste"
+    },
+    {
+      "id": "mint_herbs",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trộn thịt băm với nước mắm, dầu hào, đường nâu, tiêu, thính, bột ngọt (nếu dùng), sả, 4 tép tỏi và hành tím cho thật đều.",
+        "zh": "肉馅加鱼露、蚝油、红糖、黑胡椒、炒米粉、味精（可不放）、香茅末、4瓣蒜末和红葱头末，充分拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thoa chút dầu vào tay, vo hỗn hợp thành khoảng 32 viên chả nhỏ, ấn hơi dẹt.",
+        "zh": "手上抹点油，把肉馅团成约32个小肉饼，稍微压扁。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng trên than khoảng 8 phút mỗi mặt đến khi xém nhẹ (kẹp vỉ cho dễ trở), hoặc áp chảo lửa lớn khoảng 5 phút mỗi mặt.",
+        "zh": "用炭火每面烤约8分钟，烤到微焦（用夹网更好翻面）；或者用平底锅大火每面煎约5分钟。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Làm đu đủ ngâm: bóp đu đủ với muối, để 30 phút, xả nước lạnh rồi vắt thật ráo. Trộn với 1 thìa canh đường và giấm.",
+        "zh": "腌木瓜：青木瓜片加盐抓匀，放30分钟，用冷水冲洗后挤干水分，再拌入1汤匙糖和白醋。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Pha nước chấm: khuấy 3/4 chén đường vào nước nóng cho tan hết, thêm 180 ml nước mắm, nước cốt chanh, soda dừa, 6 tép tỏi và ớt. Nếm và chỉnh lại.",
+        "zh": "调蘸汁：把3/4杯糖放进热水里搅到完全溶化，加入180毫升鱼露、青柠汁、椰子汽水、6瓣蒜末和辣椒，尝一下再调整。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Luộc bún theo hướng dẫn trên gói và để ráo.",
+        "zh": "按包装说明煮好米线，沥干。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Mỗi người một bát: cho chả và đu đủ vào, chan ngập nước chấm. Bún và đĩa xà lách, dưa leo, rau thơm để riêng. Khi ăn xé rau vào bát, gắp bún nhúng vào nước chấm rồi ăn cùng chả.",
+        "zh": "每人一碗：放入肉饼和腌木瓜，倒满蘸汁。米线和生菜、黄瓜、香草另外装盘。吃的时候把菜撕进碗里，夹米线在蘸汁里涮一下，和肉饼一起吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Không có thính thì rang gạo trong chảo khô rồi xay, hoặc bỏ qua. Không có đu đủ xanh thì dùng su hào, xoài xanh hoặc đồ chua.",
+      "zh": "没有炒米粉，可以把大米干锅炒香后磨碎，或者直接不放。没有青木瓜，可以换成苤蓝、青芒果或腌萝卜丝。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dùng thịt quá nạc làm chả khô và bở. Nếu nước chấm bị mặn, thêm soda dừa, nước lọc hoặc chanh.",
+      "zh": "肉馅太瘦，肉饼又干又散。蘸汁偏咸的话，加点椰子汽水、清水或青柠汁。"
+    }
+  ],
+  "storage": {
+    "vi": "Chả thừa giữ trong hộp kín ở tủ lạnh, hâm nóng lại rồi chan nước chấm như lúc mới làm.",
+    "zh": "剩下的肉饼密封冷藏，吃前热一下，再浇上蘸汁就和刚做好时一样。"
+  },
+  "substitutions": [
+    {
+      "id": "ground_pork",
+      "with": {
+        "vi": "Thịt gà xay",
+        "zh": "鸡肉馅"
+      }
+    },
+    {
+      "id": "green_papaya",
+      "with": {
+        "vi": "Su hào, xoài xanh hoặc đồ chua",
+        "zh": "苤蓝、青芒果或腌萝卜丝"
+      }
+    },
+    {
+      "id": "roasted_rice_powder",
+      "with": {
+        "vi": "Bỏ qua",
+        "zh": "不放"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "happy": 2,
+    "treat": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Northern Vietnam Vermicelli Noodles with Grilled Pork Meatballs (Bun Cha Hanoi)",
+    "publisher": "Vicky Pham",
+    "url": "https://vickypham.com/blog/bun-cha-hanoi/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "white",
+    "green"
+  ]
+}

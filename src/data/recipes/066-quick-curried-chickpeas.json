@@ -1,0 +1,180 @@
+{
+  "id": "quick-curried-chickpeas",
+  "name": {
+    "vi": "Đậu gà sốt cà ri nhanh",
+    "zh": "快手咖喱鹰嘴豆"
+  },
+  "intlName": "Quick curried chickpeas",
+  "cuisine": "in",
+  "dishType": "curry",
+  "description": {
+    "vi": "Đậu gà đóng hộp hầm với sốt cà chua, hành, tỏi và bột cà ri đến khi sệt lại, thêm ngò tươi. Rẻ, nấu một nồi ăn được nhiều bữa.",
+    "zh": "罐头鹰嘴豆和番茄酱汁、洋葱、大蒜、咖喱粉一起炖到浓稠，再拌入新鲜香菜。便宜实惠，一锅能吃好几顿。"
+  },
+  "prepMin": 10,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 6,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "olive_oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái hạt lựu",
+        "zh": "切丁"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "chickpeas",
+      "amount": 850,
+      "unit": "g",
+      "note": {
+        "vi": "2 hộp loại 425 g, chắt bỏ nước",
+        "zh": "2罐，每罐425克，沥干"
+      }
+    },
+    {
+      "id": "tomato_sauce",
+      "amount": 570,
+      "unit": "g",
+      "note": {
+        "vi": "1 hộp",
+        "zh": "1罐"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 240,
+      "unit": "ml"
+    },
+    {
+      "id": "curry_powder",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "note": {
+        "vi": "khoảng nửa bó, nhặt lá, thái sơ",
+        "zh": "约半把，摘叶粗切"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho dầu ô liu vào nồi lớn, xào hành tây và tỏi ở lửa vừa đến khi mềm, khoảng 3–5 phút.",
+        "zh": "大锅里倒橄榄油，中火把洋葱丁和蒜末炒软，大约3到5分钟。"
+      },
+      "timerSec": 240
+    },
+    {
+      "text": {
+        "vi": "Thêm đậu gà, sốt cà chua, nước và bột cà ri, khuấy đều rồi đun ở lửa vừa đến khi lăn tăn sôi.",
+        "zh": "加入鹰嘴豆、番茄酱汁、清水和咖喱粉，搅匀后中火煮到微微冒泡。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trong lúc chờ, rửa ngò, nhặt lá, thái sơ rồi cho vào nồi.",
+        "zh": "等待时把香菜洗净，摘下叶子粗切一下，放进锅里。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun liu riu đến khi sốt sệt lại, tổng cộng khoảng 20 phút, vài phút khuấy một lần để sốt không bám đáy. Kéo muỗng qua đáy nồi mà sốt không chảy lấp lại ngay là được. Ăn nóng.",
+        "zh": "小火炖到酱汁变稠，前后一共约20分钟，每隔几分钟搅一下，免得粘锅。用勺子在锅底划一道，酱汁不会马上合拢就好了。趁热吃。"
+      },
+      "timerSec": 900
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Sốt cà chua ở đây là loại sốt cà chua xay mịn đóng hộp, không phải tương cà chấm.",
+      "zh": "这里用的是罐装的顺滑番茄酱汁，不是蘸薯条的番茄沙司。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Để nồi sôi mà không khuấy: sốt đặc dần nên rất dễ khét đáy.",
+      "zh": "炖的时候不搅拌：酱汁越来越稠，很容易糊底。"
+    }
+  ],
+  "storage": {
+    "vi": "Chia hộp cấp đông được, tác giả cho biết món này giữ đông rất tốt.",
+    "zh": "可以分装冷冻，作者说这道菜冷冻后效果很好。"
+  },
+  "substitutions": [
+    {
+      "id": "olive_oil",
+      "with": {
+        "vi": "Dầu ăn thường",
+        "zh": "普通食用油"
+      }
+    },
+    {
+      "id": "cilantro",
+      "with": {
+        "vi": "Bỏ qua nếu không ăn được ngò",
+        "zh": "不爱吃香菜可以不放"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 2,
+    "lonely": 2,
+    "tired": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Quick Curried Chickpeas",
+    "publisher": "Budget Bytes (Beth Moncel)",
+    "url": "https://www.budgetbytes.com/quick-curried-chick-peas/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "orange",
+    "green"
+  ]
+}

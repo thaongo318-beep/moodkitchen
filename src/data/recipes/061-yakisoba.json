@@ -1,0 +1,250 @@
+{
+  "id": "yakisoba",
+  "name": {
+    "vi": "Mì xào Nhật (yakisoba)",
+    "zh": "日式炒面"
+  },
+  "intlName": "Yakisoba (Japanese stir-fried noodles)",
+  "cuisine": "jp",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Mì hấp sẵn xào cùng thịt ba chỉ, bắp cải, cà rốt và nấm hương, áo đều lớp sốt chua ngọt đậm đà kiểu Nhật.",
+    "zh": "预蒸好的面条和五花肉、卷心菜、胡萝卜、香菇一起炒，裹上酸甜浓郁的日式炒面酱汁。"
+  },
+  "prepMin": 10,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "yakisoba_noodles",
+      "amount": 480,
+      "unit": "g",
+      "note": {
+        "vi": "3 vắt (1 túi loại 3 phần)",
+        "zh": "3份（一袋3人份）"
+      }
+    },
+    {
+      "id": "pork_belly",
+      "amount": 340,
+      "unit": "g",
+      "note": {
+        "vi": "thái lát mỏng, cắt miếng khoảng 2,5 cm",
+        "zh": "切薄片，再切成约2.5厘米的块"
+      }
+    },
+    {
+      "id": "cabbage",
+      "amount": 230,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng ¼ cái nhỏ, cắt miếng",
+        "zh": "约四分之一个小的，切块"
+      }
+    },
+    {
+      "id": "shiitake",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "khoảng 40 g, bỏ chân, thái lát mũ nấm",
+        "zh": "约40克，去蒂切片"
+      }
+    },
+    {
+      "id": "carrot",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "thái sợi",
+        "zh": "切丝"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 140,
+      "unit": "g",
+      "note": {
+        "vi": "½ củ, thái lát",
+        "zh": "半个，切丝"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt khúc",
+        "zh": "切段"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black_pepper",
+      "unit": "to_taste"
+    },
+    {
+      "id": "worcestershire",
+      "amount": 60,
+      "unit": "ml",
+      "scale": "taste"
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 4,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "ketchup",
+      "amount": 4,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "aonori",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "rắc lên khi ăn",
+        "zh": "出锅后撒"
+      }
+    },
+    {
+      "id": "beni_shoga",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "ăn kèm",
+        "zh": "配着吃"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Để thịt vào ngăn đá khoảng 10 phút cho dễ thái, rồi cắt miếng khoảng 2,5 cm. Thái lát hành tây, thái sợi cà rốt, cắt bắp cải, cắt khúc hành lá và thái lát nấm.",
+        "zh": "五花肉放进冷冻室约10分钟，稍微冻硬更好切，然后切成约2.5厘米的块。洋葱切丝，胡萝卜切丝，卷心菜切块，小葱切段，香菇切片。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Pha sốt: khuấy sốt Worcestershire, dầu hào, tương cà, xì dầu và đường đến khi đường tan, nếm rồi chỉnh vị.",
+        "zh": "调酱汁：把伍斯特酱、蚝油、番茄沙司、生抽和白糖搅拌到糖化开，尝一下再调整。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu ở lửa vừa, cho các vắt mì vào làm nóng một mặt, lật lại làm nóng mặt kia, dùng đũa gỡ tơi sợi mì rồi gắp ra đĩa.",
+        "zh": "中火热油，放入面饼，一面煎热后翻面再煎另一面，用筷子轻轻拨散，盛出备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trải thịt thành một lớp trong chảo, rắc tiêu, xào đến khi thịt hết màu hồng.",
+        "zh": "五花肉在锅里铺成一层，撒黑胡椒，炒到肉完全变色。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lần lượt cho hành tây, cà rốt, rồi bắp cải và nấm, cuối cùng là hành lá; xào mỗi thứ đến khi mềm.",
+        "zh": "依次下洋葱、胡萝卜，再下卷心菜和香菇，最后放小葱，每样都炒到变软。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Gạt thịt và rau sang một bên, cho mì vào, rưới sốt rồi đảo đều. Thiếu vị thì thêm sốt. Bày ra đĩa, rắc aonori và ăn kèm gừng đỏ nếu có.",
+        "zh": "把肉和菜拨到锅边，放入面条，淋上酱汁翻炒均匀，味道不够再加点酱汁。装盘后喜欢的话撒青海苔粉，配红姜丝吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cho rau vào theo từng đợt, loại cứng trước loại mềm sau, để rau chín vừa đều.",
+      "zh": "蔬菜分批下锅，先硬后软，熟得更均匀。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ cả vắt mì vào xào khi chưa gỡ tơi: sợi mì dễ gãy và vón cục.",
+      "zh": "面饼没拨散就直接下锅炒，面条容易断，还会结成坨。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín tối đa 3 ngày, hâm lại bằng lò vi sóng.",
+    "zh": "密封冷藏最多3天，用微波炉加热。"
+  },
+  "substitutions": [
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Thịt gà thái mỏng",
+        "zh": "切薄的鸡肉"
+      }
+    },
+    {
+      "id": "shiitake",
+      "with": {
+        "vi": "Loại nấm khác bạn có sẵn",
+        "zh": "手边现有的其他蘑菇"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "try_new": 2,
+    "happy": 2,
+    "no_appetite": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Yakisoba (Japanese Stir-Fried Noodles)",
+    "publisher": "Just One Cookbook (Namiko Chen)",
+    "url": "https://www.justonecookbook.com/yakisoba/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "green"
+  ]
+}

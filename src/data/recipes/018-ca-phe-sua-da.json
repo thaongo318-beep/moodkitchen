@@ -1,0 +1,144 @@
+{
+  "id": "ca-phe-sua-da",
+  "name": {
+    "vi": "Cà phê sữa đá",
+    "zh": "越南冰炼乳咖啡"
+  },
+  "intlName": "Vietnamese iced coffee",
+  "cuisine": "vn",
+  "dishType": "drink",
+  "description": {
+    "vi": "Cà phê nhỏ giọt qua phin, khuấy với sữa đặc và rót lên đá, một ly cho buổi sáng.",
+    "zh": "用越南滴滤壶慢慢滴出的咖啡，加炼乳搅匀再倒在冰块上，一杯就够一个早上。"
+  },
+  "prepMin": 7,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 1,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "coffee",
+      "amount": 4,
+      "unit": "tsp",
+      "note": {
+        "vi": "loại xay cho phin",
+        "zh": "适合滴滤壶的研磨度"
+      }
+    },
+    {
+      "id": "condensed_milk",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 240,
+      "unit": "ml",
+      "note": {
+        "vi": "nước vừa sôi",
+        "zh": "刚烧开的水"
+      }
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "phin",
+    "kettle"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun sôi nước. Rót một ít nước sôi qua phin xuống ly để làm nóng cả hai, rồi đổ nước này đi.",
+        "zh": "把水烧开。先倒一点开水穿过滴滤壶流进杯子，把壶和杯子都烫热，然后倒掉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho cà phê vào phin. Phin có vít thì vặn nắp ép đến khi hơi cứng tay rồi vặn thêm chưa tới 1/8 vòng; phin không vít thì đặt nắp ép lên mặt cà phê.",
+        "zh": "把咖啡粉放进滴滤壶。带螺丝的壶，把压板拧到稍有阻力，再多拧不到八分之一圈；没有螺丝的，直接把压板放在咖啡粉上。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rót một chút nước cho cà phê ngấm và nở ra, chờ khoảng 30 giây.",
+        "zh": "先倒一点水让咖啡粉湿润膨胀，等约30秒。"
+      },
+      "timerSec": 30
+    },
+    {
+      "text": {
+        "vi": "Rót đầy nước, đậy nắp và chờ cà phê nhỏ giọt 3–5 phút. Nhỏ quá nhanh thì lần sau vặn chặt hơn, không nhỏ thì nới ra.",
+        "zh": "把水加满，盖上盖子，等咖啡滴3到5分钟。滴得太快下次拧紧一点，不滴就拧松一点。"
+      },
+      "timerSec": 240
+    },
+    {
+      "text": {
+        "vi": "Khuấy sữa đặc vào sau khi pha xong để chỉnh độ ngọt. Để nguội bớt rồi rót lên ly đá.",
+        "zh": "咖啡滴好后再加炼乳搅匀，方便调整甜度。稍微放凉后倒在装满冰块的杯子里。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Tác giả nguồn thích khoảng 1 thìa cà phê sữa; người thích ngọt dùng 2–3 thìa.",
+      "zh": "原作者喜欢只放约1茶匙炼乳，喜欢甜的可放2到3茶匙。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Rót đá ngay khi cà phê còn rất nóng làm đá tan nhanh, cà phê loãng.",
+      "zh": "咖啡太烫就倒在冰上，冰化得快，咖啡会变淡。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên uống ngay sau khi pha.",
+    "zh": "建议现泡现喝。"
+  },
+  "substitutions": [
+    {
+      "id": "condensed_milk",
+      "with": {
+        "vi": "Sữa tươi và đường",
+        "zh": "牛奶加糖"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "tired": 2,
+    "no_motivation": 1,
+    "happy": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "beginner"
+  ],
+  "source": {
+    "title": "How To Make Vietnamese Coffee (Cà Phê Sữa Đá)",
+    "publisher": "Hungry Huy (Huy Vu)",
+    "url": "https://www.hungryhuy.com/vietnamese-coffee-recipe-cafe-sua-da-recipe/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown"
+  ]
+}

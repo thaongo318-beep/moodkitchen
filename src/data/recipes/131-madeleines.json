@@ -1,0 +1,242 @@
+{
+  "id": "madeleines",
+  "name": {
+    "vi": "Bánh madeleine (bánh con sò)",
+    "zh": "玛德琳蛋糕"
+  },
+  "intlName": "Madeleines",
+  "cuisine": "fr",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "description": {
+    "vi": "Bánh bơ nhỏ hình vỏ sò, thơm bơ, mật ong và vỏ chanh vàng; vỏ ngoài vàng ruộm, ruột mềm xốp. Mẻ này được khoảng 20 cái.",
+    "zh": "小巧的贝壳形黄油蛋糕，带着黄油、蜂蜜和柠檬皮的香气，外皮金黄，里面松软。一炉约20个。"
+  },
+  "prepMin": 30,
+  "cookMin": 15,
+  "restMin": 60,
+  "difficulty": "medium",
+  "servings": 5,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "all_purpose_flour",
+      "amount": 70,
+      "unit": "g",
+      "note": {
+        "vi": "rây mịn",
+        "zh": "过筛"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 20,
+      "unit": "g",
+      "note": {
+        "vi": "rây mịn",
+        "zh": "过筛"
+      }
+    },
+    {
+      "id": "baking_powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "khoảng 2–3 g",
+        "zh": "约2到3克"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "pinch",
+      "note": {
+        "vi": "một nhúm rất nhỏ",
+        "zh": "极少的一小撮"
+      }
+    },
+    {
+      "id": "butter",
+      "amount": 80,
+      "unit": "g",
+      "note": {
+        "vi": "bơ lạt, không thay bằng bơ thực vật hay dầu ăn; thêm chút bơ để quét khuôn",
+        "zh": "无盐黄油，不能用人造黄油或植物油代替；另备少许抹模具"
+      }
+    },
+    {
+      "id": "honey",
+      "amount": 10,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "id": "milk",
+      "amount": 10,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa tươi không đường, hoặc nước lọc",
+        "zh": "无糖牛奶，也可以用清水"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "chỉ lấy vỏ, bào thật nhuyễn",
+        "zh": "只用表皮，擦成极细的碎屑"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "khoảng 60 g mỗi quả cả vỏ",
+        "zh": "带壳每个约60克"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 60,
+      "unit": "g",
+      "note": {
+        "vi": "đường hạt mịn",
+        "zh": "细砂糖"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mixer",
+    "bowl",
+    "mold",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Rây bột mì, bột bắp, bột nở và muối vào bát, đánh đều cho hòa lẫn.",
+        "zh": "把面粉、玉米淀粉、泡打粉和盐筛进碗里，搅匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun chảy bơ (lò vi sóng hoặc cách thủy), cho mật ong, sữa và vỏ chanh vào khuấy đều, giữ ấm.",
+        "zh": "黄油用微波炉或隔水加热化开，加入蜂蜜、牛奶和柠檬皮屑拌匀，保温备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh trứng với đường ở tốc độ thấp đến khi đường tan, rồi tăng lên tốc độ cao nhất. Đánh đến khi hỗn hợp nở gấp khoảng 3 lần và bọt khí nhỏ dần, rồi hạ tốc độ đánh tiếp đến khi thật đặc, mịn, nhấc que lên chảy thành dải như dải lụa. Với máy cầm tay 450 W, nguồn đánh gần 15 phút (8–9 phút tốc độ cao, 5–6 phút tốc độ thấp nhất).",
+        "zh": "鸡蛋加糖先低速打到糖溶化，再调到最高速，打到体积膨胀到约3倍、气泡逐渐变细，然后调低速继续打，直到蛋糊非常浓稠细腻，提起打蛋头能像缎带一样流下。原作者用450瓦手持打蛋器，前后打了将近15分钟（高速8到9分钟，最低速5到6分钟）。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Cho vani vào bơ ấm. Để máy ở tốc độ thấp nhất, cho bơ vào từng thìa, mỗi lần cách nhau khoảng 10 giây (tổng khoảng 2 phút), rồi đánh thêm 20–30 giây. Nếu hỗn hợp loãng ra trước khi hết bơ, đánh thêm 30–60 giây cho đặc lại.",
+        "zh": "把香草精倒进温热的黄油里。打蛋器调到最低速，黄油一勺一勺加入，每次间隔约10秒（总共约2分钟），加完再打20到30秒。如果黄油还没加完蛋糊就变稀，再多打30到60秒让它变稠。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rây bột vào làm 2–3 lần, mỗi lần dùng phới dẹt trộn nhẹ từ dưới lên (hoặc dùng máy ở tốc độ thấp nhất nếu chưa quen), vét kỹ thành và đáy bát.",
+        "zh": "粉类分2到3次筛进去，每次用刮刀从底部往上轻轻翻拌（不熟练的话可以用打蛋器最低速拌），注意刮净碗边和碗底。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rây lại hỗn hợp bột một lần nữa, đậy kín và để tủ lạnh 60–90 phút cho bột đặc lại.",
+        "zh": "面糊再过筛一次，盖好放冰箱冷藏60到90分钟，让它变稠。"
+      },
+      "timerSec": 3600
+    },
+    {
+      "text": {
+        "vi": "Quét một lớp bơ mỏng vào khuôn, rắc chút bột mì rồi gõ bỏ phần thừa (khuôn silicon cũng nên làm). Làm nóng lò 180°C, bật cả hai thanh nhiệt, 10–15 phút.",
+        "zh": "模具刷一层薄黄油，撒少许面粉再磕掉多余的（硅胶模也要这样做）。烤箱上下火预热到180°C，预热10到15分钟。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ bột vào khuôn, không quá 2/3 mỗi ô. Nướng 175–180°C trong 10–12 phút đến khi bánh vàng đều, mép hơi nâu. Đừng nướng quá lâu kẻo bánh khô.",
+        "zh": "面糊倒进模具，每格不超过三分之二。175到180°C烤10到12分钟，烤到表面金黄、边缘微微上色。别烤过头，否则会干。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Để bánh trong khuôn 5–7 phút rồi lấy ra, để nguội hẳn trên giá.",
+        "zh": "蛋糕在模具里放5到7分钟再脱模，放在晾架上彻底晾凉。"
+      },
+      "timerSec": 300
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bước đánh trứng là quan trọng nhất: đánh chưa đủ là nguyên nhân hay gặp nhất khiến bánh chắc, khô. Rây và để lạnh bột giúp bánh nở và nhẹ hơn.",
+      "zh": "打蛋是最关键的一步：打发不够是蛋糕发硬发干最常见的原因。面糊过筛再冷藏，烤出来更蓬松轻盈。"
+    },
+    {
+      "vi": "Muốn làm ít, có thể chia đôi mọi nguyên liệu (1 quả trứng), được khoảng 10 cái; một bạn đọc trên trang nguồn đã làm nửa công thức.",
+      "zh": "想少做一点，可以所有材料减半（用1个鸡蛋），大约做10个；原网页下有读者做过半份。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nướng nhiệt quá cao trong thời gian ngắn thì ruột chưa chín, còn nhiệt quá thấp mà nướng lâu thì bánh khô. Lò nhỏ có thể cần hạ nhiệt một chút.",
+      "zh": "温度太高、时间太短，中间会不熟；温度太低、烤得太久，蛋糕会干。小烤箱可能需要把温度调低一点。"
+    }
+  ],
+  "storage": {
+    "vi": "Nguồn không hướng dẫn bảo quản; bánh ngon nhất khi ăn trong ngày, để nguội rồi cho vào hộp kín.",
+    "zh": "原食谱没有写保存方法；当天吃最好，晾凉后装进密封盒。"
+  },
+  "substitutions": [
+    {
+      "id": "milk",
+      "with": {
+        "vi": "Nước lọc (nguồn cho phép)",
+        "zh": "清水（原食谱说可以）"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "lonely": 2,
+    "sad": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Bánh con sò – Madeleines",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/madeleine/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

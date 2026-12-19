@@ -1,0 +1,259 @@
+{
+  "id": "gong-bao-ji-ding",
+  "name": {
+    "vi": "Gà xào Cung Bảo",
+    "zh": "宫保鸡丁"
+  },
+  "intlName": "Kung pao chicken",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Gà thái hạt lựu xào với ớt khô, hoa tiêu, hành và đậu phộng giòn trong sốt chua ngọt; món Tứ Xuyên nổi tiếng, chưa đến 20 phút là xong.",
+    "zh": "鸡丁配干辣椒、花椒、葱段和香脆的花生米，酸甜中带点麻辣，经典川菜，不到20分钟就能做好。"
+  },
+  "prepMin": 10,
+  "cookMin": 6,
+  "difficulty": "medium",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_thigh",
+      "amount": 310,
+      "unit": "g",
+      "note": {
+        "vi": "cắt hạt lựu khoảng 2 cm",
+        "zh": "切成约2厘米的丁"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 3,
+      "unit": "tsp",
+      "note": {
+        "vi": "1 thìa cà phê ướp gà, 2 thìa cà phê cho bát sốt",
+        "zh": "1茶匙腌鸡丁，2茶匙调碗汁"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "1 thìa canh ướp gà, 1 thìa canh cho bát sốt",
+        "zh": "1汤匙腌鸡丁，1汤匙调碗汁"
+      }
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "peanut",
+      "amount": 50,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1/3 cốc; đậu phộng sống thì rang trước",
+        "zh": "约1/3杯；用生花生的话要先焙熟"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried_chili",
+      "amount": 10,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "cắt đôi, bỏ hạt",
+        "zh": "剪成两半，去籽"
+      }
+    },
+    {
+      "id": "sichuan_pepper",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguyên hạt",
+        "zh": "整粒"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 6,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt khúc",
+        "zh": "切段"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "thái lát",
+        "zh": "切片"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 8,
+      "unit": "piece",
+      "note": {
+        "vi": "8 lát",
+        "zh": "8片"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Gà cắt hạt lựu khoảng 2 cm, thêm 1 thìa cà phê bột bắp và 1 thìa canh nước, trộn đến khi không còn thấy nước, rồi trộn với dầu mè.",
+        "zh": "鸡肉切成约2厘米的丁，加1茶匙淀粉和1汤匙清水抓匀，抓到看不见水分，再拌入香油备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rang đậu phộng ở lửa nhỏ, thỉnh thoảng đảo, đến khi vàng nhẹ thì trút ra đĩa cho nguội.",
+        "zh": "花生米放进锅里小火慢慢焙，时不时翻一下，微微上色后盛出放凉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha bát sốt: xì dầu, xì dầu đen, giấm đen, rượu, đường, 2 thìa cà phê bột bắp và 1 thìa canh nước, khuấy đều.",
+        "zh": "调碗汁：生抽、老抽、陈醋、料酒、白糖、2茶匙淀粉和1汤匙清水搅匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng chảo ở lửa lớn, cho dầu, rồi cho ớt khô và hoa tiêu vào xào đến khi dậy mùi.",
+        "zh": "炒锅大火烧热，倒油，下干辣椒和花椒炒出香味。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho gà vào xào 30 giây, thêm hành, tỏi, gừng và xào tiếp đến khi gà hết màu hồng. Đừng xào quá tay; không chắc thì cắt thử một miếng.",
+        "zh": "下鸡丁翻炒30秒，再放入葱段、蒜片和姜片，继续炒到鸡肉完全变色。别炒过头，拿不准就切开一块看看。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khuấy lại bát sốt rồi đổ vào, đảo cho sốt bám đều gà; sốt vừa sánh lại (khoảng 20 giây) thì tắt bếp.",
+        "zh": "碗汁搅匀后倒入，翻炒让每块鸡丁都裹上酱汁，汤汁一变稠（大约20秒）就关火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn đậu phộng vào, múc ra ăn ngay với cơm trắng.",
+        "zh": "最后拌入花生米，马上盛出，配白米饭趁热吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Đùi gà thơm và mềm hơn; dùng ức gà thì canh thời gian kỹ để thịt không bị khô.",
+      "zh": "鸡腿肉更香更嫩；用鸡胸肉的话要掌握好火候，不然容易发柴。"
+    },
+    {
+      "vi": "Cho đậu phộng vào sau cùng để giữ độ giòn.",
+      "zh": "花生米最后再放，才能保持酥脆。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Lúc cho gà vào mà ớt khô đã sẫm màu thì ớt sẽ cháy đắng; ớt còn đỏ là vừa.",
+      "zh": "下鸡丁时干辣椒如果已经发黑，后面肯定会炒糊发苦；辣椒还红着的时候下鸡丁正好。"
+    }
+  ],
+  "storage": {
+    "vi": "Để hộp kín trong tủ lạnh 1–2 ngày; đậu phộng sẽ mềm đi.",
+    "zh": "密封冷藏可以放1到2天，不过花生米会回软。"
+  },
+  "substitutions": [
+    {
+      "id": "peanut",
+      "with": {
+        "vi": "Hạt điều",
+        "zh": "腰果"
+      }
+    },
+    {
+      "id": "chicken_thigh",
+      "with": {
+        "vi": "Ức gà",
+        "zh": "鸡胸肉"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "treat": 2,
+    "try_new": 2,
+    "homesick": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Kung Pao Chicken, the Authentic Way (宫保鸡丁)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://www.redhousespice.com/kung-pao-chicken/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "red"
+  ]
+}

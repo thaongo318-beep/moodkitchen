@@ -1,0 +1,21 @@
+/* Kiểu dáng riêng cho trang chỉnh sửa (chỉ dùng khi chạy npm run dev) */
+.mk-editor { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
+.mk-tabs { display: flex; gap: 8px; margin: 16px 0; }
+.mk-tabs button { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.mk-tabs button[aria-selected="true"] { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+.mk-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.mk-preview { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px; margin: 12px 0; background: var(--bg); border: 1px dashed var(--border); border-radius: var(--radius); }
+.mk-group { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); margin: 16px 0; padding: 8px 16px 12px; }
+.mk-group legend { font-weight: 600; padding: 0 6px; }
+.mk-row { display: grid; grid-template-columns: minmax(220px, 1fr) auto minmax(160px, 260px) auto; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--surface-2); }
+.mk-row label { display: flex; flex-direction: column; }
+.mk-row small { color: var(--muted); }
+.mk-row input[type="text"], .mk-filter { border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font: inherit; }
+.mk-row input[type="color"] { width: 44px; height: 32px; border: 0; background: none; padding: 0; }
+.mk-filter { width: 100%; margin: 8px 0 12px; }
+.mk-table { width: 100%; border-collapse: collapse; }
+.mk-table th, .mk-table td { border-bottom: 1px solid var(--border); padding: 6px; vertical-align: top; text-align: left; }
+.mk-table td:first-child { width: 22%; word-break: break-all; }
+.mk-table textarea { width: 100%; font: inherit; border: 1px solid var(--border); border-radius: 8px; padding: 6px; }
+.mk-table tr.changed td { background: var(--warn-bg); }
+@media (max-width: 700px) { .mk-row { grid-template-columns: 1fr auto; } }

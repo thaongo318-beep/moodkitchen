@@ -1,0 +1,193 @@
+{
+  "id": "suon-nuong-sa",
+  "name": {
+    "vi": "Sườn nướng sả",
+    "zh": "越式香茅烤猪排"
+  },
+  "intlName": "Vietnamese grilled lemongrass pork chops",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Sườn cốt lết ướp sả, tỏi, nước mắm, dầu hào và mật ong, nướng thơm rồi quét mỡ hành, chính là miếng sườn quen thuộc trên đĩa cơm tấm.",
+    "zh": "带骨猪排用香茅、大蒜、鱼露、蚝油和蜂蜜腌好，烤香后刷上葱油，就是越南碎米饭上那块熟悉的烤排骨。"
+  },
+  "prepMin": 120,
+  "cookMin": 20,
+  "difficulty": "easy",
+  "servings": 6,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_chop",
+      "amount": 900,
+      "unit": "g",
+      "note": {
+        "vi": "có xương, khoảng 6 miếng",
+        "zh": "带骨，约6块"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "honey",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemongrass",
+      "amount": 4,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm thật nhỏ",
+        "zh": "切细末"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái mỏng, tách phần trắng và phần lá",
+        "zh": "切细，葱白和葱绿分开"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "chia đôi",
+        "zh": "分两次用"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "bowl",
+    "microwave",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ướp sườn với nước mắm, dầu hào, đường, mật ong, tiêu, sả, tỏi, phần hành trắng và 1 thìa canh dầu. Để ít nhất 2 tiếng, qua đêm trong tủ lạnh càng đậm vị.",
+        "zh": "猪排加鱼露、蚝油、白糖、蜂蜜、黑胡椒、香茅末、蒜末、葱白和1汤匙油抓匀，腌至少2小时，冷藏腌一夜更入味。"
+      },
+      "timerSec": 7200
+    },
+    {
+      "text": {
+        "vi": "Nướng trên vỉ ở lửa vừa lớn (khoảng 200°C): miếng dày trên 2,5 cm khoảng 10 phút mỗi mặt, miếng mỏng khoảng 8 phút mỗi mặt.",
+        "zh": "在烤架上用中大火（约200°C）烤：厚度超过2.5厘米的每面约10分钟，薄一些的每面约8分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Làm mỡ hành: cho phần lá hành và 1 thìa canh dầu còn lại vào bát dùng được trong lò vi sóng, quay mức cao 1 phút.",
+        "zh": "做葱油：把葱绿和剩下的1汤匙油放进可微波的碗里，高火转1分钟。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Quét mỡ hành lên sườn. Ăn với cơm trắng, dưa leo, cà chua và trứng ốp la như gợi ý của bài gốc.",
+        "zh": "把葱油刷在猪排上。照原文的建议，配白米饭、黄瓜、番茄和一个煎蛋。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cắt vài đường vào dải mỡ viền quanh miếng sườn trước khi ướp để sườn không bị cong khi nướng.",
+      "zh": "腌之前在猪排边缘那圈肥肉上剪几刀，烤的时候就不会卷起来。"
+    },
+    {
+      "vi": "Bài gốc cho biết có thể làm trên bếp với chảo, vị giống hệt, chỉ thiếu mùi khói than.",
+      "zh": "原文说也可以用平底锅在灶上做，味道一样，只是少了炭火的烟熏味。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Băm cả phần ngọn sả xanh: sả bị xơ, ăn vướng. Chỉ dùng 2/3 phần gốc trắng và xanh nhạt.",
+      "zh": "把香茅上面的青叶也剁进去，会有很多粗纤维。只用靠根部白色和浅绿的三分之二。"
+    }
+  ],
+  "storage": {
+    "vi": "Sườn ướp để tủ lạnh được 1–3 ngày; sườn nướng thừa thái lát kẹp bánh mì hoặc ăn với bún.",
+    "zh": "腌好的生猪排可冷藏1到3天；烤好吃不完的切片夹法棍或配米线。"
+  },
+  "substitutions": [
+    {
+      "id": "honey",
+      "with": {
+        "vi": "Sữa đặc (thay mật ong hoặc đường)",
+        "zh": "炼乳（代替蜂蜜或白糖）"
+      }
+    },
+    {
+      "id": "pork_chop",
+      "with": {
+        "vi": "Gà, đậu phụ hoặc thịt bò với cùng nước ướp",
+        "zh": "用同样的腌料腌鸡肉、豆腐或牛肉"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "homesick": 2
+  },
+  "weather": [
+    "hot",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Vietnamese Grilled Pork Chop with Lemongrass (Sườn Nướng Sả)",
+    "publisher": "Vicky Pham",
+    "url": "https://www.vickypham.com/blog/classic-grilled-lemongrass-pork-chop",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown"
+  ]
+}

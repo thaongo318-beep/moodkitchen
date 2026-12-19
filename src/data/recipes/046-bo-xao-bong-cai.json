@@ -1,0 +1,217 @@
+{
+  "id": "bo-xao-bong-cai",
+  "name": {
+    "vi": "Bò xào bông cải sốt dầu hào",
+    "zh": "蚝油西兰花炒牛肉"
+  },
+  "intlName": "Beef and broccoli in oyster sauce",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thịt bò ướp nhanh 5 phút, xào cùng bông cải chần sơ còn xanh giòn, đảo với dầu hào. 15 phút là có món mặn ăn với cơm.",
+    "zh": "牛肉快速腌5分钟，和焯过水、依然翠绿爽脆的西兰花一起炒，再用蚝油翻匀，15分钟就有一道下饭菜。"
+  },
+  "prepMin": 8,
+  "cookMin": 7,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "beef",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "phi lê, cắt miếng vừa ăn",
+        "zh": "里脊，切成适口块"
+      }
+    },
+    {
+      "id": "broccoli",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "tách thành bông nhỏ",
+        "zh": "切成小朵"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "thêm một chút khi xào xong",
+        "zh": "出锅前再撒一点"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "note": {
+        "vi": "cho vào nước chần",
+        "zh": "焯水时加"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 500,
+      "unit": "ml",
+      "note": {
+        "vi": "để chần bông cải",
+        "zh": "焯西兰花用"
+      }
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste",
+      "note": {
+        "vi": "pha một bát nước đá",
+        "zh": "准备一碗冰水"
+      }
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ướp thịt bò với đường, hạt nêm, nước mắm, hành tím băm và tiêu khoảng 5 phút.",
+        "zh": "牛肉加白糖、鸡精、鱼露、红葱头末和胡椒粉拌匀，腌约5分钟。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Đun sôi 500 ml nước với chút muối, chần bông cải khoảng 2 phút, vớt ra ngâm nước đá 2 phút rồi để ráo.",
+        "zh": "500毫升水加少许盐烧开，西兰花焯约2分钟，捞出泡冰水2分钟，再沥干。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Đun nóng 1 thìa canh dầu, xào thịt bò đến khi chín. Cho bông cải vào đảo nhanh ở lửa lớn.",
+        "zh": "锅里烧热1汤匙油，下牛肉炒熟。放入西兰花，大火快速翻炒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thêm dầu hào, đảo đều rồi nếm lại (dầu hào đã mặn nên nêm thêm ít thôi). Rắc tiêu và ngò rí, ăn không hoặc với cơm.",
+        "zh": "加入蚝油翻匀，尝一下味道（蚝油本身偏咸，补盐要少）。撒上胡椒粉和香菜，可以直接吃，也可以配米饭。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Ngâm bông cải vào nước đá ngay sau khi chần để giữ màu xanh và độ giòn.",
+      "zh": "西兰花焯完马上泡冰水，能保持翠绿和脆度。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào bò quá lâu trước khi cho rau vào làm thịt bị dai.",
+      "zh": "放西兰花之前牛肉炒太久，肉会变老。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 1–2 ngày, hâm nhanh bằng chảo.",
+    "zh": "密封冷藏可放1到2天，用平底锅快速回热。"
+  },
+  "substitutions": [
+    {
+      "id": "broccoli",
+      "with": {
+        "vi": "Bông cải trắng (súp lơ trắng)",
+        "zh": "菜花"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "with": {
+        "vi": "Một chút muối",
+        "zh": "少许盐"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "treat": 2,
+    "homesick": 1,
+    "happy": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo"
+  ],
+  "source": {
+    "title": "Bò xào bông cải sốt dầu hào",
+    "publisher": "Cookpad Vietnam (Huỳnh Uyên Vũ)",
+    "url": "https://cookpad.com/vn/cong-thuc/13364760",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "brown"
+  ]
+}

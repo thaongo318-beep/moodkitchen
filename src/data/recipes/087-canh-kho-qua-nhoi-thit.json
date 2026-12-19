@@ -1,0 +1,225 @@
+{
+  "id": "canh-kho-qua-nhoi-thit",
+  "name": {
+    "vi": "Canh khổ qua nhồi thịt",
+    "zh": "越式苦瓜酿肉汤"
+  },
+  "intlName": "Vietnamese stuffed bitter melon soup",
+  "cuisine": "vn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Khổ qua nhồi thịt băm trộn mộc nhĩ, miến, ninh liu riu trong nước dùng trong đến khi mềm, vị đắng nhẹ, ăn với cơm.",
+    "zh": "苦瓜里塞满拌了木耳和粉丝的猪肉馅，用清汤小火慢煮到软，带一点回甘的苦味，配米饭吃。"
+  },
+  "prepMin": 5,
+  "cookMin": 30,
+  "restMin": 15,
+  "difficulty": "medium",
+  "servings": 5,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "bitter_melon",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "trái vừa, dài khoảng 25 cm",
+        "zh": "中等大小，长约25厘米"
+      }
+    },
+    {
+      "id": "ground_pork",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "id": "wood_ear",
+      "amount": 4,
+      "unit": "tbsp",
+      "note": {
+        "vi": "loại khô",
+        "zh": "干木耳"
+      }
+    },
+    {
+      "id": "glass_noodles",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "shallot",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm thật nhỏ",
+        "zh": "切细末"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái mỏng, tách phần trắng và phần lá",
+        "zh": "切细，葱白和葱绿分开"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 4,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "một nửa cho nhân, một nửa nêm canh",
+        "zh": "一半拌馅，一半调汤"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1.5,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1/2 thìa nhỏ cho nhân, 1 thìa nhỏ nêm canh",
+        "zh": "半茶匙拌馅，1茶匙调汤"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1.25,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1/4 thìa nhỏ cho nhân, 1 thìa nhỏ nêm canh",
+        "zh": "1/4茶匙拌馅，1茶匙调汤"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa nhỏ cho nhân, 2 thìa nhỏ nêm canh",
+        "zh": "1茶匙拌馅，2茶匙调汤"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 1400,
+      "unit": "ml"
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm mộc nhĩ và miến trong nước ấm 15 phút. Vớt ra, rửa sạch và băm nhỏ cả hai.",
+        "zh": "木耳和粉丝用温水泡15分钟，捞出洗净，都切碎。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Trộn thịt băm với mộc nhĩ, miến, hành tím, 1/2 thìa nhỏ hạt nêm, 1/4 thìa nhỏ muối, 2 thìa nhỏ nước mắm, 1 thìa nhỏ đường, tiêu và phần hành trắng cho thật đều.",
+        "zh": "肉馅加木耳碎、粉丝碎、红葱头末、半茶匙鸡精、1/4茶匙盐、2茶匙鱼露、1茶匙糖、胡椒粉和葱白，充分拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cắt khổ qua làm đôi (hoặc thành khúc ngắn nếu thích), dùng thìa nạo bỏ hạt và lớp ruột trắng, giữ nguyên phần đáy. Nhồi chặt nhân vào, phần nhân thừa vo thành viên nhỏ.",
+        "zh": "苦瓜切成两段（也可以切成小段），用勺子挖掉籽和白瓤，底部保留完整。把肉馅塞紧，多余的肉馅团成小丸子。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi 1,4 lít nước, nhẹ tay thả khổ qua và thịt viên vào. Hạ lửa, ninh liu riu khoảng 30 phút đến khi khổ qua mềm và chuyển sang màu xanh sẫm.",
+        "zh": "烧开1.4升水，轻轻放入酿苦瓜和肉丸。转小火慢煮约30分钟，煮到苦瓜变软、颜色转成暗绿色。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Nêm canh với phần hạt nêm, nước mắm, muối và đường còn lại, cho từng chút và nếm dần. Rắc hành lá và chút tiêu, ăn với cơm nóng.",
+        "zh": "用剩下的鸡精、鱼露、盐和糖调味，一点点加，边加边尝。撒上葱绿和少许胡椒粉，配热米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thìa kim loại nhỏ có mép mỏng là dụng cụ nạo ruột khổ qua dễ nhất.",
+      "zh": "用边缘薄的小金属勺挖苦瓜瓤最顺手。"
+    },
+    {
+      "vi": "Ninh lâu giúp khổ qua bớt đắng nhưng vẫn còn vị đắng rõ. Muốn dịu hơn có thể thay bằng bí đao.",
+      "zh": "煮久了苦味会减轻，但还是挺明显的。想要更温和，可以换成冬瓜。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nêm hết gia vị một lần ngay từ đầu: canh dễ bị mặn. Nên nêm từ từ ở cuối.",
+      "zh": "一开始就把调料全倒进去，汤容易咸。最后再慢慢调味。"
+    }
+  ],
+  "storage": {
+    "vi": "Canh cấp đông được; để sang hôm sau hâm lại trên bếp còn đậm vị hơn.",
+    "zh": "这道汤可以冷冻；隔天在灶上热一热，味道更浓。"
+  },
+  "substitutions": [
+    {
+      "id": "ground_pork",
+      "with": {
+        "vi": "Thịt gà xay hoặc đậu phụ",
+        "zh": "鸡肉馅或豆腐"
+      }
+    },
+    {
+      "id": "bitter_melon",
+      "with": {
+        "vi": "Bí đao hoặc bầu",
+        "zh": "冬瓜或葫芦瓜"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "lonely": 2,
+    "tired": 1,
+    "no_appetite": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Vietnamese Stuffed Bitter Melon Soup (Canh Khổ Qua Nhồi Thịt)",
+    "publisher": "Vicky Pham",
+    "url": "https://www.vickypham.com/blog/stuffed-bitter-melon-soup",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "green"
+  ]
+}

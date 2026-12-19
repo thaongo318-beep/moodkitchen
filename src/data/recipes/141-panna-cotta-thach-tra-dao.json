@@ -1,0 +1,211 @@
+{
+  "id": "panna-cotta-thach-tra-dao",
+  "name": {
+    "vi": "Panna cotta thạch trà đào",
+    "zh": "蜜桃茶冻意式奶冻"
+  },
+  "intlName": "Panna cotta with peach tea jelly",
+  "cuisine": "it",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Lớp panna cotta sữa và kem thơm vỏ cam, mềm rung rinh, nằm trên lớp thạch trà đào với miếng đào ngâm. Chỉ cần bếp và tủ lạnh.",
+    "zh": "加了橙皮屑的牛奶淡奶油意式奶冻，软嫩会晃，下面是一层裹着黄桃块的桃子茶冻。只要灶台和冰箱就能做。"
+  },
+  "prepMin": 20,
+  "cookMin": 15,
+  "restMin": 300,
+  "difficulty": "medium",
+  "servings": 8,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "canned_peach",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "tính cả nước ngâm; giữ lại 50 ml nước đường cho thạch",
+        "zh": "连糖水一起的重量；留50毫升糖水做茶冻"
+      }
+    },
+    {
+      "id": "peach_tea",
+      "amount": 1,
+      "unit": "piece"
+    },
+    {
+      "id": "water",
+      "amount": 300,
+      "unit": "ml",
+      "note": {
+        "vi": "nước sôi",
+        "zh": "开水"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 75,
+      "unit": "g",
+      "scale": "taste",
+      "note": {
+        "vi": "30 g cho thạch, 40–45 g cho panna cotta, nêm thêm tùy khẩu vị",
+        "zh": "30克做茶冻，40到45克做奶冻，可按口味再加"
+      }
+    },
+    {
+      "id": "gelatin",
+      "amount": 27,
+      "unit": "g",
+      "note": {
+        "vi": "12 g cho thạch, 15 g cho panna cotta",
+        "zh": "12克做茶冻，15克做奶冻"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "sữa tươi có đường",
+        "zh": "有糖牛奶"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "loại từ 30% béo trở lên",
+        "zh": "乳脂30%以上"
+      }
+    },
+    {
+      "id": "orange",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "chỉ bào lấy vỏ thật mịn",
+        "zh": "只刨细细的橙皮屑"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "grater",
+    "mold"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Tách đào ra khỏi nước ngâm, giữ lại nước đường. Hãm túi trà trong 300 ml nước sôi khoảng 15 phút rồi bỏ túi trà, khuấy vào 50 ml nước đào và 30 g đường.",
+        "zh": "黄桃和糖水分开，糖水留着。茶包用300毫升开水泡约15分钟后取出，加入50毫升黄桃糖水和30克白糖拌匀。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Ngâm 12 g gelatin vào nước lạnh cho mềm. Đun nước trà đến sôi, tắt bếp, vắt ráo gelatin cho vào khuấy tan. Để nguội đến khi chỉ còn hơi ấm, thỉnh thoảng khuấy.",
+        "zh": "12克吉利丁用冷水泡软。茶汤煮开后关火，挤干吉利丁放进去搅到完全溶化。放到只剩微温，期间偶尔搅一下。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xếp đào vào khuôn, rót thạch trà còn ấm vào cho ngập, để tủ lạnh 1–2 tiếng đến khi đông.",
+        "zh": "黄桃块摆进模具，倒入微温的茶冻液没过黄桃，冷藏1到2小时至凝固。"
+      },
+      "timerSec": 3600
+    },
+    {
+      "text": {
+        "vi": "Bào vỏ cam thật mịn, tránh phần cùi trắng vì bị đắng. Ngâm 15 g gelatin cho mềm.",
+        "zh": "橙皮刨成细屑，别刨到白色内皮，会发苦。另取15克吉利丁泡软。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sữa, kem, vỏ cam và 40–45 g đường trên lửa vừa, vừa đun vừa khuấy đến khi nóng gần sôi (khoảng 75–80°C) thì tắt bếp, không để sôi. Vắt gelatin cho vào khuấy tan, để nguội hẳn, thỉnh thoảng khuấy cho khỏi đóng váng.",
+        "zh": "牛奶、淡奶油、橙皮屑和40到45克白糖一起中火加热，边加热边搅，烧到快开（约75到80°C）就关火，不要煮沸。挤干吉利丁放进去搅化，放到完全凉透，偶尔搅一下以免结皮。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi thạch đã đông và panna cotta đã nguội, múc nhẹ panna cotta lên trên lớp thạch cho đầy khuôn. Để tủ lạnh ít nhất 4 tiếng.",
+        "zh": "茶冻凝固、奶冻液凉透后，把奶冻液轻轻舀到茶冻上直到装满模具。冷藏至少4小时。"
+      },
+      "timerSec": 14400
+    },
+    {
+      "text": {
+        "vi": "Lấy ra khỏi khuôn: nhúng khuôn vào nước ấm 8–10 giây rồi úp ngược ra đĩa.",
+        "zh": "脱模：模具在温水里浸8到10秒，再倒扣在盘子上。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Có thể đổ vào các cốc thủy tinh nhỏ thay cho khuôn, vừa đẹp vừa tiện ăn dần từng cốc.",
+      "zh": "可以直接倒进透明小玻璃杯代替模具，好看，也方便一次吃一杯。"
+    },
+    {
+      "vi": "Phải dùng gelatin; bột rau câu hay bột thạch không cho độ mềm rung như panna cotta. Không có cam thì dùng vỏ chanh vàng.",
+      "zh": "一定要用吉利丁，琼脂或果冻粉做不出意式奶冻那种软嫩晃动的口感。没有橙子可以用柠檬皮。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đun sôi hỗn hợp sữa và kem: dễ bị tách nước.",
+      "zh": "把牛奶淡奶油煮沸，容易油水分离。"
+    },
+    {
+      "vi": "Nhúng khuôn vào nước sôi hoặc ngâm quá lâu khi lấy bánh: panna cotta bị chảy.",
+      "zh": "脱模时用开水泡或泡太久，奶冻会化掉。"
+    }
+  ],
+  "storage": {
+    "vi": "Đậy kín, giữ trong tủ lạnh; trang gốc không ghi thời hạn nên ăn trong vài ngày.",
+    "zh": "密封冷藏；原文没写保存期限，建议几天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "orange",
+      "with": {
+        "vi": "Vỏ chanh vàng bào",
+        "zh": "柠檬皮屑"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "try_new": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "fridge_only",
+    "solo",
+    "leftovers"
+  ],
+  "colors": [
+    "white",
+    "orange"
+  ],
+  "source": {
+    "title": "[VIDEO] Cách làm PANNA COTTA THẠCH TRÀ ĐÀO",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/video-panna-cotta-thach-tra-dao/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

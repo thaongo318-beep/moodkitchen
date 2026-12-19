@@ -1,0 +1,193 @@
+{
+  "id": "che-chuoi",
+  "name": {
+    "vi": "Chè chuối",
+    "zh": "越南椰奶香蕉西米露"
+  },
+  "intlName": "Vietnamese banana, coconut and tapioca dessert",
+  "cuisine": "vn",
+  "dishType": "dessert",
+  "description": {
+    "vi": "Chuối chín nấu với nước cốt dừa, bột báng và lá dứa, rắc đậu phộng và mè rang.",
+    "zh": "熟香蕉和椰浆、小西米、斑斓叶一起煮，撒上花生碎和芝麻。"
+  },
+  "prepMin": 7,
+  "cookMin": 45,
+  "restMin": 30,
+  "difficulty": "easy",
+  "servings": 5,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "tapioca_pearls",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "banana",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "chuối sứ chín (chuối xiêm), hoặc chuối lá",
+        "zh": "熟透的越南芭蕉，或大蕉"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 113,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 480,
+      "unit": "ml"
+    },
+    {
+      "id": "pandan",
+      "amount": 4,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "thắt nút",
+        "zh": "打成结"
+      }
+    },
+    {
+      "id": "coconut_cream",
+      "amount": 200,
+      "unit": "ml",
+      "note": {
+        "vi": "khoảng nửa lon",
+        "zh": "约半罐"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.75,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "¼ cho chè, ½ trộn với đậu phộng và mè",
+        "zh": "¼茶匙放进糖水，½茶匙拌花生芝麻"
+      }
+    },
+    {
+      "id": "peanut",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "giã dập",
+        "zh": "压碎"
+      }
+    },
+    {
+      "id": "sesame_seeds",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "giã dập",
+        "zh": "压碎"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm bột báng trong nước ấm khoảng 20 phút rồi để ráo.",
+        "zh": "小西米用温水泡约20分钟，然后沥干。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Bóc vỏ chuối, cắt lát dày khoảng 1 cm, trộn đều với đường và để tủ lạnh ít nhất 30 phút.",
+        "zh": "香蕉去皮，切成约1厘米厚的片，与糖拌匀，放冰箱腌至少30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Đun sôi nước với lá dứa đã thắt nút, hạ lửa vừa và nấu khoảng 20 phút cho thơm.",
+        "zh": "清水和打结的斑斓叶一起煮开，转中火煮约20分钟，让香味出来。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Cho chuối, nước cốt dừa, bột báng và ¼ thìa cà phê muối vào nồi. Nấu lửa vừa 15–20 phút đến khi chuối mềm nhưng chưa nát.",
+        "zh": "把香蕉、椰浆、小西米和¼茶匙盐放进锅里，中火煮15到20分钟，煮到香蕉变软但还没有散开。"
+      },
+      "timerSec": 1080
+    },
+    {
+      "text": {
+        "vi": "Trộn đậu phộng, mè và ½ thìa cà phê muối. Múc chè ra chén, rắc hỗn hợp này lên, ăn nóng hoặc lạnh đều ngon.",
+        "zh": "把花生碎、芝麻和½茶匙盐拌匀。糖水盛碗后撒上，热吃冷吃都好吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Chuối càng chín, chè càng thơm và ngọt tự nhiên.",
+      "zh": "香蕉越熟，糖水越香甜。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nấu quá lâu khiến chuối nát và chè bị đục.",
+      "zh": "煮太久香蕉会烂，糖水也会变浑。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 2–3 ngày; chè sẽ đặc lại, thêm chút nước khi hâm.",
+    "zh": "密封冷藏可放2到3天，会变稠，回热时加点水。"
+  },
+  "substitutions": [
+    {
+      "id": "pandan",
+      "with": {
+        "vi": "Vài giọt tinh chất lá dứa, hoặc bỏ qua",
+        "zh": "几滴斑斓香精，或者不放"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "homesick": 2,
+    "sad": 2,
+    "happy": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Chè Chuối – Vietnamese Banana, Coconut & Tapioca Dessert",
+    "publisher": "Hungry Huy (Huy Vu)",
+    "url": "https://www.hungryhuy.com/vietnamese-banana-coconut-tapioca-dessert-che-chuoi/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "white",
+    "yellow"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "banh-flan",
+  "name": {
+    "vi": "Bánh flan hấp",
+    "zh": "越南焦糖蒸布丁"
+  },
+  "intlName": "Vietnamese steamed caramel flan",
+  "cuisine": "vn",
+  "dishType": "dessert",
+  "description": {
+    "vi": "Bánh flan trứng sữa hấp mịn, lớp caramel đắng nhẹ dưới đáy. Làm một mẻ cả chục hũ, để tủ lạnh ăn dần, có thể ăn kèm chút cà phê và đá bào.",
+    "zh": "鸡蛋牛奶蒸出的焦糖布丁细腻嫩滑，底部一层微苦的焦糖。一次能做十几个小杯，放冰箱慢慢吃，还可以配一点咖啡和碎冰。"
+  },
+  "prepMin": 25,
+  "cookMin": 20,
+  "restMin": 15,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 10,
+      "unit": "piece",
+      "note": {
+        "vi": "trứng gà ta; dùng 10 lòng đỏ và 6 lòng trắng",
+        "zh": "土鸡蛋；用10个蛋黄和6个蛋白"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 1000,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa tươi không đường",
+        "zh": "无糖鲜牛奶"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 150,
+      "unit": "g",
+      "scale": "taste",
+      "note": {
+        "vi": "100 g nấu caramel, 50 g cho vào trứng",
+        "zh": "100克熬焦糖，50克加进蛋液"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 100,
+      "unit": "ml",
+      "note": {
+        "vi": "để nấu caramel",
+        "zh": "熬焦糖用"
+      }
+    },
+    {
+      "id": "lime",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nước cốt",
+        "zh": "挤汁"
+      }
+    },
+    {
+      "id": "coffee",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "pha sẵn, rưới một chút khi ăn",
+        "zh": "提前冲好，吃时淋一点"
+      }
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "đá bào, ăn kèm",
+        "zh": "碎冰，搭配着吃"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "strainer",
+    "jar"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm caramel: cho 100 g đường và 100 ml nước vào nồi, khuấy rồi nấu lửa nhỏ đến khi đường ngả màu cánh gián. Thêm nước cốt chanh, lắc nhẹ nồi thay vì khuấy. Tắt bếp và nhanh tay rót caramel vào đáy các khuôn.",
+        "zh": "熬焦糖：锅里放100克白糖和100毫升水，搅匀后小火熬到琥珀色。加入青柠汁，轻轻晃锅，不要搅拌。关火，趁热迅速把焦糖倒进各个模具底部。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho 10 lòng đỏ, 6 lòng trắng và 50 g đường vào tô, đánh nhẹ tay đến khi đường tan.",
+        "zh": "碗里放10个蛋黄、6个蛋白和50克白糖，轻轻搅拌到糖化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hâm sữa ở lửa nhỏ đến khi vừa bốc hơi thì tắt bếp, không để sôi. Rót từ từ sữa vào trứng, vừa rót vừa khuấy nhẹ.",
+        "zh": "牛奶小火加热到刚冒热气就关火，不要煮开。把牛奶慢慢倒进蛋液里，一边倒一边轻轻搅。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lọc hỗn hợp qua rây rồi rót vào khuôn. Gõ nhẹ từng khuôn cho bọt khí nổi lên, chọc vỡ bọt còn lại. Để yên 10–15 phút trước khi hấp.",
+        "zh": "蛋奶液过筛后倒进模具。轻敲每个模具让气泡浮上来，再把剩下的气泡戳破。静置10到15分钟再蒸。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Lót khăn vào xửng hấp, xếp khuôn vào (không đậy khuôn). Khi nước sôi, hấp lửa vừa khoảng 15–20 phút, cứ 5 phút hé nắp cho thoát hơi. Xiên que vào giữa thấy không dính là chín.",
+        "zh": "蒸屉上垫一块布，摆好模具（模具不加盖）。水开后中火蒸约15到20分钟，每隔5分钟掀开锅盖放一下蒸汽。用签子插进中间，拔出来不粘就熟了。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Để bánh nguội rồi cho vào tủ lạnh. Khi ăn, xúc ăn trực tiếp hoặc úp ra đĩa, rưới chút cà phê và thêm đá bào nếu thích.",
+        "zh": "布丁放凉后放进冰箱。吃的时候直接用勺子挖，或者倒扣在盘子里，喜欢的话淋点咖啡、加些碎冰。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bài gốc ghi 4 phần ăn nhưng lượng này đổ được khoảng 21 khuôn nhỏ; một người ở riêng có thể làm nửa công thức.",
+      "zh": "原食谱写4人份，但这个量能装大约21个小模具；一个人住的话可以做一半的量。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Hấp lửa quá lớn làm mặt bánh rỗ như tổ ong.",
+      "zh": "蒸的火太大，布丁表面会出现蜂窝状的小孔。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ trong tủ lạnh, đậy kín, dùng trong 5 ngày.",
+    "zh": "盖好冷藏，5天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "lime",
+      "with": {
+        "vi": "Bỏ qua, caramel vẫn làm được",
+        "zh": "不放也能熬焦糖"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "sad": 2,
+    "homesick": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Bánh flan",
+    "publisher": "Cookpad Vietnam (Kim Dung)",
+    "url": "https://cookpad.com/vn/cong-thuc/16922707",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "group": "baking"
+}

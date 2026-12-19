@@ -1,0 +1,216 @@
+{
+  "id": "angel-hair-pomodoro",
+  "name": {
+    "vi": "Mì Ý sốt cà chua tươi (pomodoro)",
+    "zh": "鲜番茄天使面"
+  },
+  "intlName": "Angel hair pasta pomodoro",
+  "cuisine": "it",
+  "dishType": "pasta",
+  "description": {
+    "vi": "Mì sợi mảnh trộn sốt cà chua tươi nấu nhanh với tỏi, dầu ô liu, oregano và rau thơm. Từ lúc bắc nồi đến khi ăn chỉ khoảng 20 phút.",
+    "zh": "细细的天使面拌上用鲜番茄、大蒜、橄榄油、牛至和香草快煮出来的酱汁。从烧水到上桌只要20分钟左右。"
+  },
+  "prepMin": 10,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 8,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "angel_hair",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "cho vào nước luộc mì; thêm 1 thìa cà phê nêm sốt",
+        "zh": "放进煮面水；另加1茶匙调酱汁"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ, khoảng 1 thìa canh",
+        "zh": "切末，约1汤匙"
+      }
+    },
+    {
+      "id": "oregano",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive_oil",
+      "amount": 5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "4 thìa để nấu sốt, 1 thìa trộn mì",
+        "zh": "4汤匙煮酱，1汤匙拌面"
+      }
+    },
+    {
+      "id": "tomato",
+      "amount": 680,
+      "unit": "g",
+      "note": {
+        "vi": "cà chua Roma, thái hạt lựu, giữ cả hạt và nước",
+        "zh": "罗马番茄，切丁，籽和汁都留着"
+      }
+    },
+    {
+      "id": "vegetable_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 360,
+      "unit": "ml",
+      "note": {
+        "vi": "240 ml nước nóng pha cốt nêm, 120 ml nước luộc mì",
+        "zh": "240毫升热水冲汤底，120毫升煮面水"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "basil",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "parsley",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切碎"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "knife",
+    "board",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun sôi một nồi nước lớn với 1 thìa canh muối. Trong lúc chờ, thái hạt lựu cà chua (giữ cả nước và hạt, bỏ phần cuống cứng) và băm tỏi.",
+        "zh": "一大锅水加1汤匙盐烧开。等水开的时候把番茄切丁（汁和籽都留着，去掉硬蒂），大蒜切末。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Luộc mì khoảng 2 phút đến khi vừa mềm, bắt đầu thử từ phút thứ 2. Múc ra 120 ml nước luộc rồi chắt mì, trộn với 1 thìa canh dầu ô liu và phủ khăn ẩm.",
+        "zh": "天使面下锅煮约2分钟到刚好变软，从第2分钟就开始尝。先舀出120毫升煮面水再沥干，拌入1汤匙橄榄油，盖上湿布。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Cho tỏi, oregano và 4 thìa canh dầu ô liu vào chảo lớn, đun lửa vừa nhỏ khoảng 2 phút đến khi thơm, đừng để tỏi vàng sẫm.",
+        "zh": "大平底锅里放蒜末、牛至和4汤匙橄榄油，中小火加热约2分钟到出香味，别让蒜变得太黄。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Cho cà chua vào, vặn lửa vừa. Pha cốt nêm với 240 ml nước nóng. Sau khoảng 5 phút, đổ nước cốt nêm và nước luộc mì vào, đun liu riu.",
+        "zh": "加入番茄丁，转中火。用240毫升热水化开浓缩汤底。番茄煮约5分钟后，倒入汤底和煮面水，煮到微微冒泡。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Nêm 1 thìa cà phê muối, tiêu, cho húng quế và ngò tây vào khuấy đều.",
+        "zh": "加1茶匙盐、黑胡椒，放入罗勒和欧芹拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nhấc chảo khỏi bếp, cho mì vào trộn đều, múc sốt dưới đáy rưới lên mì. Ăn ngay nếu thích sốt lỏng, hoặc để vài phút cho mì thấm sốt.",
+        "zh": "锅离火，放入面条拌匀，把锅底的酱汁舀起来浇在面上。喜欢酱汁稀一点就马上吃，想更入味就放几分钟再吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Luôn giữ lại nước luộc mì để làm sốt lỏng và bám sợi hơn.",
+      "zh": "一定要留些煮面水，能把酱汁调稀，更好地挂在面上。"
+    },
+    {
+      "vi": "Nấu cho một người: dùng khoảng 1/8 lượng nguyên liệu, tức khoảng 55 g mì.",
+      "zh": "一个人吃的话，按1/8的量做，大约55克面。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Luộc mì quá lâu: sợi mảnh sẽ tiếp tục mềm khi trộn sốt và bị nát.",
+      "zh": "面煮过头：细面拌进酱汁后还会继续变软，最后会烂。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ hộp kín trong tủ lạnh 3–4 ngày, hâm lại với chút nước; không nên cấp đông.",
+    "zh": "密封冷藏3到4天，加热时加一点水；不适合冷冻。"
+  },
+  "substitutions": [
+    {
+      "id": "tomato",
+      "with": {
+        "vi": "Cà chua bi, hoặc một hộp cà chua cắt hạt lựu khoảng 800 g",
+        "zh": "圣女果，或者一罐约800克的番茄丁罐头"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "no_motivation": 2,
+    "happy": 1,
+    "no_appetite": 2
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "beginner",
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Angel Hair Pasta Pomodoro",
+    "publisher": "Budget Bytes (Jess Rice)",
+    "url": "https://www.budgetbytes.com/angel-hair-pasta-pomodoro/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "red",
+    "green"
+  ]
+}

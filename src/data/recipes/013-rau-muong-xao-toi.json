@@ -1,0 +1,170 @@
+{
+  "id": "rau-muong-xao-toi",
+  "name": {
+    "vi": "Rau muống xào tỏi",
+    "zh": "蒜蓉炒空心菜"
+  },
+  "intlName": "Stir-fried water spinach with garlic",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Rau muống xanh giòn xào tỏi với dầu hào, món rau nhanh gọn cho bữa cơm hằng ngày.",
+    "zh": "空心菜爽脆翠绿，用蒜蓉和蚝油快炒，是家常便饭里最快手的一道青菜。"
+  },
+  "prepMin": 7,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "water_spinach",
+      "amount": 1350,
+      "unit": "g",
+      "note": {
+        "vi": "cân cả gốc, trước khi nhặt",
+        "zh": "择菜前的重量"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cornstarch",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Bỏ khoảng 2–3 cm gốc già, ngắt rau thành đoạn dài khoảng 12 cm, có thể để riêng cọng và lá. Ngâm rửa trong nước lạnh, vớt rau lên để cát lắng lại, rửa vài lần.",
+        "zh": "去掉根部较老的2到3厘米，把空心菜掐成约12厘米的段，菜梗和叶子可以分开放。用冷水浸洗，把菜捞起让泥沙沉底，重复几次。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn dầu hào, đường và bột bắp trong một bát nhỏ.",
+        "zh": "在小碗里把蚝油、白糖和玉米淀粉调匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu trong chảo có nắp ở lửa vừa lớn, phi tỏi đến khi thơm, cho cọng rau vào đảo khoảng 30 giây.",
+        "zh": "带盖的炒锅中火偏大烧热油，下蒜末炒香，放入菜梗翻炒约30秒。"
+      },
+      "timerSec": 30
+    },
+    {
+      "text": {
+        "vi": "Cho lá rau và 2 thìa canh nước vào, đậy nắp khoảng 2 phút. Đừng để lâu hơn kẻo rau nhũn.",
+        "zh": "放入菜叶和2汤匙清水，盖上锅盖焖约2分钟。时间不要太长，否则菜会变软塌。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Mở nắp, đổ bát sốt vào, đảo nhanh cho rau áo đều sốt rồi múc ra ăn ngay.",
+        "zh": "打开锅盖，倒入调好的酱汁，快速翻炒让菜均匀裹上酱汁，马上出锅。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Rau phải để ráo nước trước khi xào thì sốt mới bám.",
+      "zh": "空心菜炒之前要沥干，酱汁才挂得住。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào quá lâu khiến rau thâm và mất độ giòn.",
+      "zh": "炒太久菜会发黑，也不脆了。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay. Rau xào để qua đêm sẽ thâm và mất ngon.",
+    "zh": "最好现炒现吃，隔夜会变色，口感也差。"
+  },
+  "substitutions": [
+    {
+      "id": "water_spinach",
+      "with": {
+        "vi": "Cải ngọt, cải thìa hoặc rau lang",
+        "zh": "菜心、小白菜或红薯叶"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "with": {
+        "vi": "Nước mắm, giảm còn khoảng 1 thìa canh",
+        "zh": "鱼露，用量减到约1汤匙"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 2,
+    "no_appetite": 2,
+    "stressed": 1,
+    "no_motivation": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "student",
+    "one_pot"
+  ],
+  "source": {
+    "title": "Simple Water Spinach and Garlic Stir Fry (Rau Muong Xao Toi)",
+    "publisher": "Vicky Pham",
+    "url": "https://vickypham.com/blog/simple-water-spinach-stir-fry/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "green"
+  ]
+}

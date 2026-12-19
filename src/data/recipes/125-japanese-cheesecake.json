@@ -1,0 +1,215 @@
+{
+  "id": "japanese-cheesecake",
+  "name": {
+    "vi": "Bánh phô mai Nhật (cotton cheesecake)",
+    "zh": "日式轻乳酪蛋糕"
+  },
+  "intlName": "Japanese cotton cheesecake",
+  "cuisine": "jp",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Bánh phô mai kiểu Nhật nướng cách thủy ở nhiệt thấp, mặt vàng nâu, ruột mềm xốp như bông và rung rinh, vị phô mai nhẹ, không ngấy.",
+    "zh": "低温水浴烤出的日式乳酪蛋糕，表面金棕色，内里像棉花一样轻软还会晃，奶酪味清淡不腻。"
+  },
+  "prepMin": 25,
+  "cookMin": 110,
+  "restMin": 310,
+  "difficulty": "hard",
+  "servings": 8,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "cream_cheese",
+      "amount": 125,
+      "unit": "g",
+      "note": {
+        "vi": "để mềm ở nhiệt độ phòng",
+        "zh": "室温软化"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 67,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "amount": 67,
+      "unit": "g",
+      "note": {
+        "vi": "sữa tươi không đường",
+        "zh": "无糖鲜牛奶"
+      }
+    },
+    {
+      "id": "cake_flour",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cornstarch",
+      "amount": 13,
+      "unit": "g"
+    },
+    {
+      "id": "egg",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "khoảng 60 g một quả cả vỏ; tách lòng đỏ, lòng trắng",
+        "zh": "带壳每个约60克；蛋黄蛋白分开"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 67,
+      "unit": "g"
+    },
+    {
+      "id": "cream_of_tartar",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "unit": "pinch"
+    }
+  ],
+  "tools": [
+    "oven",
+    "mold",
+    "mixer",
+    "pot",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Lót giấy nến đáy 2 khuôn oval 21 × 10 × 5,5 cm (khuôn đế rời thì bọc ngoài 2–3 lớp giấy bạc). Đun sẵn nước sôi. Tách trứng, lòng trắng không được lẫn lòng đỏ hay dầu mỡ. Rây chung bột mì và bột bắp.",
+        "zh": "两个21×10×5.5厘米的椭圆模具底部垫油纸（活底模外面包2到3层锡纸）。烧好开水备用。分离蛋黄蛋白，蛋白里不能有蛋黄或油。低筋面粉和玉米淀粉一起过筛。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Làm nóng lò hai lửa: 140°C với lò giữ nhiệt tốt, khoảng 160°C với lò gia đình nhỏ. Đánh phô mai kem cho mềm mịn, cho kem tươi và sữa vào, đặt tô trên nồi nước sôi liu riu, khuấy đến khi phô mai tan hết, hỗn hợp mịn và ấm thì nhấc ra.",
+        "zh": "烤箱上下火预热：保温好的烤箱140°C，小家用烤箱160°C左右。奶油奶酪搅到顺滑，加入淡奶油和牛奶，碗坐在微滚的热水锅上，搅到奶酪完全化开、液体顺滑温热后离火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ ngay toàn bộ bột vào, khuấy nhanh tay; sau đó thêm hết lòng đỏ và vani, khuấy đến khi mịn. Lúc cho bột có thể hơi lợn cợn, thêm lòng đỏ sẽ mịn lại.",
+        "zh": "马上倒入全部粉类快速搅匀，再加入全部蛋黄和香草精搅到顺滑。刚加粉时可能有小疙瘩，加蛋黄后就会变细腻。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho một nhúm muối vào lòng trắng, đánh đến khi nổi bọt to thì thêm cream of tartar, tiếp tục đánh và rắc từ từ 67 g đường. Đánh đến gần bông cứng: nhấc que lên chóp hơi cong xuống.",
+        "zh": "蛋白加一小撮盐打发，出现大气泡时加塔塔粉，继续打并分次加入67克糖。打到接近硬性发泡：提起打蛋头尖角微微下弯。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn khoảng 1/3 lòng trắng vào hỗn hợp lòng đỏ cho loãng, rồi chia 2 lần trộn hết phần lòng trắng còn lại, vét đáy tô để không còn bột đọng. Đổ vào 2 khuôn, gõ nhẹ 2–3 lần cho vỡ bọt khí lớn.",
+        "zh": "先取约三分之一蛋白霜拌进蛋黄糊里稀释，再分两次拌入剩下的蛋白霜，记得刮碗底，不要留沉底的面糊。倒进两个模具，轻震2到3次震出大气泡。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đặt khuôn vào khay, rót nước sôi xung quanh cao ít nhất 1/4 khuôn. Nướng 135–140°C trong 100–120 phút đến khi mặt vàng nâu, ấn nhẹ thấy đàn hồi. Nếu mặt còn ướt hoặc nhạt màu, tăng lên 165°C nướng thêm 5–10 phút.",
+        "zh": "模具放进烤盘，四周倒开水，水深至少到模具高度的四分之一。135到140°C烤100到120分钟，烤到表面金棕、轻按有弹性。如果表面还湿或颜色浅，升到165°C再烤5到10分钟。"
+      },
+      "timerSec": 6600
+    },
+    {
+      "text": {
+        "vi": "Tắt lò, hé cửa lò 2–3 cm và để bánh trong lò khoảng 10 phút. Lấy ra, úp bánh ra đĩa, bóc giấy nến rồi lật ngửa đặt lên giá cho nguội hẳn.",
+        "zh": "关火，炉门开2到3厘米的缝，让蛋糕在里面待约10分钟。取出倒扣脱模，撕掉油纸，再翻正放在晾架上完全放凉。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Bọc kín, để ngăn mát ít nhất 5 tiếng cho bánh ngon hơn. Cắt bằng dao mỏng sắc, cưa nhẹ, không ấn mạnh.",
+        "zh": "包好冷藏至少5小时，味道会更好。用薄而锋利的刀轻轻拉锯着切，不要往下压。"
+      },
+      "timerSec": 18000
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bài gốc chia bột vào 2 khuôn, nên người ở một mình có thể làm nửa công thức (2 trứng, 62–63 g phô mai) cho đúng 1 khuôn.",
+      "zh": "原配方是两个模具的量，一个人可以做一半（2个鸡蛋、62到63克奶油奶酪），正好一个模具。"
+    },
+    {
+      "vi": "Không có bột mì số 8 thì dùng 35 g bột mì đa dụng trộn 5 g bột bắp; dùng phô mai kem thật, không dùng phô mai miếng tam giác.",
+      "zh": "没有低筋面粉，可以用35克中筋面粉加5克玉米淀粉代替；要用真正的奶油奶酪，不能用三角块的再制奶酪。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Phô mai còn vón cục trước khi cho bột, hoặc trộn không vét đáy để bột đọng: đáy bánh bị chai, ướt.",
+      "zh": "加粉前奶酪还有疙瘩，或者翻拌时没刮碗底让面糊沉底：蛋糕底会出现湿黏的实心层。"
+    },
+    {
+      "vi": "Cắt bánh khi còn ấm: bánh dính dao và vụn nát.",
+      "zh": "还温着就切：会粘刀、切得碎碎的。"
+    }
+  ],
+  "storage": {
+    "vi": "Bọc kín giữ trong ngăn mát; bài gốc khuyên để ít nhất 5 tiếng trước khi ăn nhưng không ghi giữ được bao lâu, nên ăn trong vài ngày.",
+    "zh": "包好冷藏；原文建议至少冷藏5小时再吃，但没写能放多久，最好几天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "cream",
+      "with": {
+        "vi": "Sữa tươi, bánh sẽ bớt béo",
+        "zh": "换成牛奶，口感没那么浓郁"
+      }
+    },
+    {
+      "id": "cake_flour",
+      "with": {
+        "vi": "35 g bột mì đa dụng + 5 g bột bắp",
+        "zh": "35克中筋面粉加5克玉米淀粉"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "try_new": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "hot"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "source": {
+    "title": "BÁNH PHO-MAI NHẬT BẢN “NÚNG NÍNH” (JCC) [Kỷ niệm 10 năm thành lập SD]",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/recipe/banh-pho-mai-nhat-ban-nung-ninh-jcc-ky-niem-10-nam-thanh-lap-sd/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

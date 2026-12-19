@@ -1,0 +1,180 @@
+{
+  "id": "kho-qua-xao-trung",
+  "name": {
+    "vi": "Khổ qua xào trứng",
+    "zh": "苦瓜炒鸡蛋"
+  },
+  "intlName": "Stir-fried bitter melon with eggs",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Khổ qua thái mỏng ngâm nước muối rồi xào với hành tím, dầu hào, thêm trứng đánh tan, vị đắng nhẹ ăn với cơm rất hợp.",
+    "zh": "苦瓜切薄片先泡淡盐水，再和红葱头、蚝油一起炒，最后倒入蛋液，微苦回甘，很配米饭。"
+  },
+  "prepMin": 10,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "bitter_melon",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "bỏ ruột, thái mỏng",
+        "zh": "去瓤，切薄片"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "scallion",
+      "amount": 20,
+      "unit": "g",
+      "note": {
+        "vi": "cắt khúc",
+        "zh": "切段"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "fixed",
+      "note": {
+        "vi": "để pha nước ngâm khổ qua",
+        "zh": "用来调泡苦瓜的盐水"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Bỏ ruột khổ qua, rửa sạch, thái mỏng rồi ngâm nước muối loãng 5 phút. Xả lại nước sạch, để ráo.",
+        "zh": "苦瓜去瓤洗净，切薄片，放进淡盐水里泡5分钟，再用清水冲洗，沥干。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Đánh tan trứng trong tô. Rửa hành lá, cắt khúc.",
+        "zh": "鸡蛋打散。小葱洗净切段。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu, phi thơm hành tím, cho khổ qua vào. Nêm hạt nêm, đường, nước mắm và dầu hào, xào đến khi khổ qua vừa chín tới.",
+        "zh": "锅里烧热油，下红葱头末炒香，放入苦瓜，加鸡精、糖、鱼露和蚝油，炒到苦瓜刚熟。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ trứng vào, đảo nhẹ đến khi trứng chín. Nêm lại, thêm hành lá, đảo đều rồi tắt bếp. Ăn với cơm nóng.",
+        "zh": "倒入蛋液，轻轻翻炒到鸡蛋凝固。尝一下再调味，放葱段炒匀就关火，配热米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nạo sạch phần ruột trắng bên trong, khổ qua sẽ bớt đắng.",
+      "zh": "把苦瓜里面白色的瓤刮干净，苦味会轻一些。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào khổ qua quá lâu: miếng khổ qua mềm nhũn và mất màu xanh.",
+      "zh": "苦瓜炒太久会变得软烂，颜色也发黄。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; đồ dư để tủ lạnh 1 ngày.",
+    "zh": "现炒现吃最好吃；吃不完可冷藏1天。"
+  },
+  "substitutions": [
+    {
+      "id": "oyster_sauce",
+      "with": {
+        "vi": "Thêm chút nước mắm",
+        "zh": "多加一点鱼露"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 2,
+    "try_new": 1,
+    "tired": 1,
+    "no_motivation": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "Khổ qua xào trứng",
+    "publisher": "Cookpad Vietnam (Kim Dung)",
+    "url": "https://cookpad.com/vn/cong-thuc/22662295",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "yellow"
+  ]
+}

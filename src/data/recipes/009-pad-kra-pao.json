@@ -1,0 +1,265 @@
+{
+  "id": "pad-kra-pao",
+  "name": {
+    "vi": "Gà xào húng quế kiểu Thái",
+    "zh": "泰式打抛鸡饭"
+  },
+  "intlName": "Pad kra pao gai",
+  "cuisine": "th",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Gà thái hạt nhỏ xào với tỏi ớt giã và lá húng thánh, đậm đà cay thơm, ăn với cơm nóng và trứng ốp la.",
+    "zh": "鸡肉切小丁，和捣碎的蒜、辣椒还有打抛叶同炒，香辣下饭，配热米饭和一个煎蛋。"
+  },
+  "prepMin": 12,
+  "cookMin": 12,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_thigh",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "cắt miếng nhỏ hơn khi xào thường",
+        "zh": "切得比一般炒菜小一些"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1 thìa cà phê ướp gà, 2 thìa cà phê pha sốt",
+        "zh": "1茶匙腌鸡肉，2茶匙调酱汁"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "dark_soy_sauce",
+      "amount": 0.5,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "water",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "id": "sugar",
+      "amount": 1.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chili",
+      "amount": 2,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "1–3 quả ớt hiểm, tùy sức ăn cay",
+        "zh": "1到3个小米辣，按能吃的辣度"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 5,
+      "unit": "piece"
+    },
+    {
+      "id": "spur_chili",
+      "amount": 35,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1/4 cốc, thái nhỏ",
+        "zh": "约1/4杯，切碎"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 40,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "1/4 củ vừa, thái hạt lựu nhỏ",
+        "zh": "1/4个中等洋葱，切小丁"
+      }
+    },
+    {
+      "id": "holy_basil",
+      "amount": 30,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1,5 cốc lá, ấn nhẹ",
+        "zh": "约1.5杯叶子，轻轻压实"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "mỗi người một quả, chiên ốp la",
+        "zh": "每人一个，做煎蛋"
+      }
+    },
+    {
+      "id": "cooked_rice",
+      "unit": "to_taste",
+      "note": {
+        "vi": "cơm gạo thơm nóng",
+        "zh": "热的茉莉香米饭"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "mortar",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cắt gà thành miếng nhỏ, nhỏ hơn khi xào thường, rồi trộn với 1 thìa cà phê nước mắm.",
+        "zh": "鸡肉切成小块，比平时炒菜切得更小，加1茶匙鱼露拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha sốt: khuấy dầu hào, xì dầu, 2 thìa cà phê nước mắm, xì dầu đen, đường và nước đến khi tan hết đường.",
+        "zh": "调酱汁：把蚝油、生抽、2茶匙鱼露、老抽、白糖和清水搅拌到糖完全溶化。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho ớt hiểm vào cối giã nhuyễn, thêm tỏi và ớt sừng, giã tiếp đến khi không còn miếng to.",
+        "zh": "把小米辣放进石臼捣成泥，再加入蒜和长红椒，继续捣到没有大块。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun chảo thật nóng ở lửa lớn, tráng một lớp dầu mỏng, dàn gà thành một lớp. Để yên đến khi mặt dưới vàng nâu rồi mới đảo, xào đến khi gà chín (vài phút), múc ra.",
+        "zh": "大火把锅烧到很热，倒一层薄油，把鸡肉平铺开。先别翻动，等底面煎到焦黄再翻炒，炒到鸡肉熟透（几分钟），盛出。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hạ lửa vừa lớn, cho hỗn hợp tỏi ớt vào chảo, đảo khoảng 2 phút đến khi tỏi vàng. Thêm hành tây, xào 30 giây đến 1 phút cho hơi mềm.",
+        "zh": "转中大火，把蒜辣椒泥放进锅里翻炒约2分钟，炒到蒜变金黄。加入洋葱炒30秒到1分钟，稍微变软即可。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Tăng lửa lớn, cho gà và nước sốt vào, đảo khoảng 30 giây đến khi gà áo đều sốt và nóng lại. Tắt bếp, cho lá húng vào đảo đến khi lá vừa héo.",
+        "zh": "开大火，倒回鸡肉和酱汁，翻炒约30秒，让鸡肉裹满酱汁并热透。关火，放入打抛叶翻拌到叶子刚变软。"
+      },
+      "timerSec": 30
+    },
+    {
+      "text": {
+        "vi": "Xúc ra đĩa cơm nóng. Nếu thích, chiên mỗi người một quả trứng ốp la đặt lên trên.",
+        "zh": "盛在热米饭上。喜欢的话，每人再煎一个荷包蛋放在上面。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Món gốc dùng lá húng thánh (kra pao). Khó mua thì dùng húng quế Ý vì mùi gần nhất; húng quế Thái cũng được nếu bạn thích mùi hồi của nó.",
+      "zh": "正宗做法用的是打抛叶（圣罗勒）。买不到的话，用意大利罗勒味道最接近；喜欢九层塔那种八角香的，用九层塔也可以。"
+    },
+    {
+      "vi": "Ăn kèm trứng ốp la thì chấm thêm nước mắm ớt (prik nam pla) rất hợp.",
+      "zh": "配煎蛋的话，再蘸点泰式辣椒鱼露（prik nam pla）特别搭。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cắt gà miếng to, hoặc đảo gà trước khi mặt dưới kịp vàng nên gà không thơm.",
+      "zh": "鸡肉切得太大，或者底面还没煎黄就开始翻炒，炒出来不够香。"
+    }
+  ],
+  "storage": {
+    "vi": "Phần gà xào để nguội rồi cho vào hộp kín, giữ tủ lạnh 3–4 ngày; trứng ốp la nên chiên mới.",
+    "zh": "炒好的鸡肉放凉后装入密封盒，冷藏3到4天；煎蛋最好现煎。"
+  },
+  "substitutions": [
+    {
+      "id": "chicken_thigh",
+      "with": {
+        "vi": "Thịt heo, thịt bò, tôm, hoặc đậu phụ cứng bóp vụn chiên vàng",
+        "zh": "猪肉、牛肉、虾，或者把老豆腐捏碎煎到金黄"
+      }
+    },
+    {
+      "id": "holy_basil",
+      "with": {
+        "vi": "Húng quế Ý, hoặc húng quế Thái",
+        "zh": "意大利罗勒，或者九层塔"
+      }
+    },
+    {
+      "id": "spur_chili",
+      "with": {
+        "vi": "Ớt chuông đỏ (hơi nhiều nước), hoặc bỏ và dùng ít nhất 5 quả ớt hiểm",
+        "zh": "红甜椒（水分稍多），或者不放，改用至少5个小米辣"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "treat": 2,
+    "try_new": 2,
+    "no_appetite": 2,
+    "stressed": 1,
+    "irritated": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "one_pot",
+    "solo",
+    "beginner"
+  ],
+  "source": {
+    "title": "Thai Holy Basil Stir Fry Recipe for Any Meat (Pad Kra Pao)",
+    "publisher": "Hot Thai Kitchen (Pailin Chongchitnant)",
+    "url": "https://hot-thai-kitchen.com/pad-kra-pao-anything",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown",
+    "green",
+    "red"
+  ]
+}

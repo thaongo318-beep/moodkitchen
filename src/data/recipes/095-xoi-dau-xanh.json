@@ -1,0 +1,193 @@
+{
+  "id": "xoi-dau-xanh",
+  "name": {
+    "vi": "Xôi đậu xanh nấu nồi cơm điện",
+    "zh": "电饭锅绿豆糯米饭"
+  },
+  "intlName": "Xoi dau xanh (sticky rice with mung beans)",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Nếp và đậu xanh cà vỏ nấu chung trong nồi cơm điện, rắc muối vừng đậu phộng giã thô; nấu một mẻ cuối tuần, chia hộp ăn sáng cả tuần.",
+    "zh": "糯米和去皮绿豆一起放进电饭锅里煮，撒上花生芝麻碎；周末做一锅，分装成小盒，一周的早餐就有了。"
+  },
+  "prepMin": 10,
+  "cookMin": 30,
+  "restMin": 120,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "glutinous_rice",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1,5 chén",
+        "zh": "约1.5杯"
+      }
+    },
+    {
+      "id": "mung_bean",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 3/4 chén",
+        "zh": "约3/4杯"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1.5,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "1/2 thìa nhỏ nấu xôi, 1 thìa nhỏ cho muối vừng",
+        "zh": "半茶匙煮饭，1茶匙做花生芝麻碎"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "peanut",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1 chén đậu phộng rang khô",
+        "zh": "约1杯干炒花生"
+      }
+    },
+    {
+      "id": "sesame_seeds",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "shredded_coconut",
+      "unit": "to_taste",
+      "optional": true
+    },
+    {
+      "id": "fried_shallot",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "rice_cooker",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Vo đậu xanh khoảng 4 lần đến khi nước trong, ngâm 2 tiếng.",
+        "zh": "绿豆淘洗约4遍，直到水变清，浸泡2小时。"
+      },
+      "timerSec": 7200
+    },
+    {
+      "text": {
+        "vi": "Vo nếp khoảng 3 lần đến khi nước trong, ngâm 1 tiếng. Để ráo nếp và đậu, mỗi thứ một bát.",
+        "zh": "糯米淘洗约3遍到水清，浸泡1小时。糯米和绿豆分别沥干，各放一个碗里。"
+      },
+      "timerSec": 3600
+    },
+    {
+      "text": {
+        "vi": "Trải nếp đều dưới đáy nồi cơm điện, cho đậu xanh, 1/2 thìa nhỏ muối và nước vào, gạt đậu cho chạm mặt nước.",
+        "zh": "糯米均匀铺在电饭锅底，放上绿豆、半茶匙盐和水，把绿豆拨平，让它碰到水面。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy nắp, bấm nấu. Khoảng 20 phút sau nồi chuyển sang chế độ ủ: mở nắp, trộn nhanh nếp với đậu, cạo đáy nồi cho khỏi dính. Đậy lại, rút điện và để ủ thêm 10 phút.",
+        "zh": "盖上盖子按煮饭键。大约20分钟后跳到保温：打开盖子，快速把糯米和绿豆翻匀，刮一刮锅底以免粘锅。再盖上盖子，拔掉电源，焖10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Làm muối vừng: xay đậu phộng khoảng 10 giây, thêm mè xay tiếp 10 giây, rồi thêm đường và 1 thìa nhỏ muối, xay thêm 5 giây.",
+        "zh": "做花生芝麻碎：花生用小料理机打约10秒，加入芝麻再打10秒，最后加糖和1茶匙盐，再打5秒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xới xôi ra, rắc thật nhiều muối vừng, thêm dừa sấy và hành phi nếu thích.",
+        "zh": "把糯米饭盛出来，撒上大量花生芝麻碎，喜欢的话再加椰丝和油葱酥。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nấu một mẻ vào Chủ nhật, chia hộp nhỏ, mỗi sáng mang một hộp đi làm.",
+      "zh": "周日做一锅，分成小盒，每天早上带一盒去上班。"
+    },
+    {
+      "vi": "Xôi ra bị khô có thể do nếp để đã lâu; lần sau thử thêm khoảng 1 thìa canh nước.",
+      "zh": "糯米饭偏干，可能是糯米放得太久了；下次可以多加约1汤匙水试试。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Không trộn và cạo đáy khi nồi chuyển sang ủ: xôi dính và cháy đáy.",
+      "zh": "跳保温时不翻拌、不刮锅底，糯米饭会粘锅、底部焦糊。"
+    }
+  ],
+  "storage": {
+    "vi": "Chia hộp nhỏ để tủ lạnh, khi ăn quay lò vi sóng khoảng 1 phút cho nóng.",
+    "zh": "分装小盒冷藏，吃前用微波炉加热约1分钟。"
+  },
+  "substitutions": [
+    {
+      "id": "fried_shallot",
+      "with": {
+        "vi": "Bỏ qua",
+        "zh": "不放"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "no_motivation": 2,
+    "tired": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Sticky Rice and Mung Bean (Xoi Xeo) – Quick Rice Cooker Method",
+    "publisher": "RunAwayRice",
+    "url": "https://runawayrice.com/noodles-rice/quick-sticky-rice-and-mung-bean/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "white"
+  ]
+}

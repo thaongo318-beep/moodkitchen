@@ -1,0 +1,223 @@
+{
+  "id": "oyakodon",
+  "name": {
+    "vi": "Cơm gà trứng kiểu Nhật (Oyakodon)",
+    "zh": "亲子丼"
+  },
+  "intlName": "Oyakodon",
+  "cuisine": "jp",
+  "dishType": "rice",
+  "description": {
+    "vi": "Gà và hành tây nấu trong nước dùng ngọt nhẹ, phủ trứng mềm, ăn cùng cơm nóng trong một bát.",
+    "zh": "鸡肉和洋葱在微甜的汤汁中煮熟，再淋上滑嫩的鸡蛋，盖在热米饭上，一碗搞定。"
+  },
+  "prepMin": 17,
+  "cookMin": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "onion",
+      "amount": 110,
+      "unit": "g",
+      "note": {
+        "vi": "nửa củ, thái lát dọc dày 6 mm",
+        "zh": "半个，顺纹切成6毫米宽的丝"
+      }
+    },
+    {
+      "id": "chicken_thigh",
+      "amount": 285,
+      "unit": "g",
+      "note": {
+        "vi": "không da, cắt xéo miếng 2–2,5 cm",
+        "zh": "去皮，斜刀切成2到2.5厘米的块"
+      }
+    },
+    {
+      "id": "sake",
+      "amount": 1,
+      "unit": "tbsp",
+      "optional": true
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "3–4 quả, để ở nhiệt độ phòng",
+        "zh": "3到4个，提前回温"
+      }
+    },
+    {
+      "id": "dashi",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "mirin",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cooked_rice",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "cơm Nhật hạt tròn nóng, 250 g mỗi bát",
+        "zh": "热的日本短粒米饭，每碗250克"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái khúc 1,3 cm; dùng thay mitsuba",
+        "zh": "切成1.3厘米的段，代替鸭儿芹"
+      }
+    },
+    {
+      "id": "shichimi",
+      "unit": "pinch",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Khuấy dashi, xì dầu, mirin và đường đến khi tan đường. Thái hành tây, cắt hành lá. Lọc bớt mỡ và gân của gà, cắt xéo thành miếng vừa ăn, trộn với sake và để 5 phút.",
+        "zh": "把高汤、酱油、味醂和白糖搅拌到糖溶化。洋葱切丝，小葱切段。鸡腿肉剔去多余的油脂和筋膜，斜刀切成一口大小，淋上清酒腌5分钟。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Đập trứng ra bát, dùng đũa cắt qua lòng trắng 5–6 lần cho khỏi vón. Không đánh tan, để lòng đỏ và lòng trắng còn tách nhau một phần.",
+        "zh": "鸡蛋打入碗中，用筷子在蛋清里划5到6下，把结块的蛋清划开。不要打匀，让蛋黄和蛋清保持部分分开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi chưa bật bếp, trải hành tây thành một lớp trong chảo vừa (khoảng 28 cm), rót nước sốt vào vừa ngập hành. Bật lửa vừa cho sốt lăn tăn sôi, rồi rải đều gà lên trên.",
+        "zh": "先不开火，把洋葱在中号平底锅（约28厘米）里平铺一层，倒入调好的酱汁，刚好没过洋葱。开中火煮到微沸，再把鸡肉均匀铺在上面。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi sốt sôi lại thì hạ lửa vừa nhỏ, nấu không đậy nắp khoảng 5 phút, lật gà giữa chừng, đến khi gà chín và hành mềm.",
+        "zh": "汤汁再次沸腾后转中小火，不盖锅盖煮约5分钟，中途给鸡肉翻面，煮到鸡肉熟透、洋葱变软。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Tăng lửa vừa. Khi sốt sôi nhẹ, rưới khoảng hai phần ba lượng trứng (phần lớn là lòng trắng) theo vòng tròn lên gà, tránh mép chảo. Khi trứng bắt đầu đông, rưới phần còn lại (phần lớn là lòng đỏ), rắc hành lá và nấu lửa vừa nhỏ đến độ chín bạn thích.",
+        "zh": "调到中火，汤汁微沸时，把约三分之二的蛋液（主要是蛋清）绕圈淋在鸡肉上，避开锅边。蛋液开始凝固时再淋入剩下的（主要是蛋黄），撒上葱段，中小火煮到自己喜欢的熟度。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chia cơm nóng ra hai bát, múc gà trứng lên trên và rưới thêm nước sốt. Thích cay thì rắc chút bột ớt shichimi. Ăn ngay.",
+        "zh": "热米饭分成两碗，把鸡肉和鸡蛋盖在饭上，再浇点汤汁。喜欢辣的可以撒点七味粉。做好马上吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nấu không đậy nắp để nước sốt bớt nước và đậm vị hơn. Nấu một phần thì giảm một nửa nguyên liệu và dùng chảo nhỏ.",
+      "zh": "不盖锅盖煮，汤汁能收浓一些，味道更足。只做一人份的话，所有材料减半，换个小锅。"
+    },
+    {
+      "vi": "Muốn ăn trứng lòng đào thì nên dùng trứng đã tiệt trùng.",
+      "zh": "想吃半熟的鸡蛋，最好用巴氏杀菌蛋。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đánh tan trứng khiến món mất vệt trắng vàng đặc trưng; cho trứng vào khi sốt chưa sôi thì trứng chín không đều.",
+      "zh": "把蛋液打得太匀，就没有黄白相间的样子了；汤汁没沸腾就下蛋，鸡蛋会熟得不均匀。"
+    }
+  ],
+  "storage": {
+    "vi": "Còn thừa thì cho vào hộp kín, để riêng cơm, giữ tủ lạnh 2–3 ngày và hâm thật nóng; ngon nhất là hâm phần gà rồi nấu trứng mới.",
+    "zh": "吃不完可装入密封盒、米饭分开放，冷藏2到3天，吃前彻底加热；最好只热鸡肉部分，鸡蛋现做。"
+  },
+  "substitutions": [
+    {
+      "id": "dashi",
+      "with": {
+        "vi": "Nước dùng gà (vị sẽ khác)",
+        "zh": "鸡汤（味道会有些不同）"
+      }
+    },
+    {
+      "id": "mirin",
+      "with": {
+        "vi": "Một chút sake hoặc nước, thêm đường",
+        "zh": "少许清酒或清水，再加点糖"
+      }
+    },
+    {
+      "id": "sake",
+      "with": {
+        "vi": "Rượu Thiệu Hưng, hoặc bỏ qua",
+        "zh": "绍兴料酒，或者不放"
+      }
+    }
+  ],
+  "moods": {
+    "lonely": 2,
+    "tired": 2,
+    "treat": 2,
+    "sad": 2,
+    "try_new": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "solo",
+    "beginner"
+  ],
+  "source": {
+    "title": "Oyakodon (Chicken and Egg Rice Bowl) (Video) 親子丼",
+    "publisher": "Just One Cookbook (Namiko Chen)",
+    "url": "https://www.justonecookbook.com/oyakodon/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "yellow",
+    "brown",
+    "white"
+  ]
+}

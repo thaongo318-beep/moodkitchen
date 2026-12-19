@@ -1,0 +1,208 @@
+{
+  "id": "japanese-curry-rice",
+  "name": {
+    "vi": "Cơm cà ri Nhật",
+    "zh": "日式咖喱饭"
+  },
+  "intlName": "Japanese curry rice",
+  "cuisine": "jp",
+  "dishType": "curry",
+  "description": {
+    "vi": "Một phần cà ri Nhật cho một người: gà, khoai tây, cà rốt và hành tây nấu mềm, hòa với viên cà ri cho sốt sánh, thơm dịu. Ăn với cơm nóng.",
+    "zh": "一人份的日式咖喱：鸡肉、土豆、胡萝卜和洋葱煮软，加入咖喱块，酱汁浓稠，味道温和。浇在热米饭上吃。"
+  },
+  "prepMin": 5,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 1,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "onion",
+      "amount": 140,
+      "unit": "g",
+      "note": {
+        "vi": "½ củ, thái lát mỏng",
+        "zh": "半个，切细丝"
+      }
+    },
+    {
+      "id": "carrot",
+      "amount": 90,
+      "unit": "g",
+      "note": {
+        "vi": "½ củ, gọt vỏ, cắt khúc xéo vừa ăn",
+        "zh": "半根，去皮滚刀切块"
+      }
+    },
+    {
+      "id": "potato",
+      "amount": 130,
+      "unit": "g",
+      "note": {
+        "vi": "½ củ, gọt vỏ, cắt miếng khoảng 2,5 cm",
+        "zh": "半个，去皮切成约2.5厘米的块"
+      }
+    },
+    {
+      "id": "chicken_thigh",
+      "amount": 140,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 1 cái, cắt miếng khoảng 2,5 cm",
+        "zh": "约1块，切成约2.5厘米的块"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "amount": 1,
+      "unit": "pinch",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "pinch",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "water",
+      "amount": 475,
+      "unit": "ml"
+    },
+    {
+      "id": "japanese_curry_roux",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "khoảng 55 g",
+        "zh": "约55克"
+      }
+    },
+    {
+      "id": "cooked_rice",
+      "unit": "to_taste",
+      "note": {
+        "vi": "1 phần cơm gạo Nhật",
+        "zh": "一人份日本米饭"
+      }
+    },
+    {
+      "id": "fukujinzuke",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "ăn kèm",
+        "zh": "配着吃"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái mỏng hành tây. Cà rốt gọt vỏ, vừa xoay vừa cắt xéo thành miếng. Khoai tây gọt vỏ, cắt miếng khoảng 2,5 cm. Gà cắt miếng cùng cỡ, rắc muối và tiêu.",
+        "zh": "洋葱切细丝。胡萝卜去皮，边转边斜切成滚刀块。土豆去皮切成约2.5厘米的块。鸡肉切成差不多大小，撒上盐和黑胡椒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu trong nồi ở lửa vừa lớn, xào hành tây đến khi mềm và hơi xém cạnh. Cho gà vào xào đến khi mặt ngoài hết màu hồng.",
+        "zh": "锅里倒油，中大火烧热，下洋葱炒到变软、边缘微焦。放入鸡肉，炒到表面不见粉红色。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho cà rốt và khoai tây vào đảo cho thấm dầu, đổ nước, dàn đều để mọi thứ ngập trong nước. Đậy nắp nấu 13 phút.",
+        "zh": "加入胡萝卜和土豆翻炒，让表面裹上油，倒入清水，把食材压平没过水面。盖上锅盖煮13分钟。"
+      },
+      "timerSec": 780
+    },
+    {
+      "text": {
+        "vi": "Thử xiên que thấy khoai tây và cà rốt mềm thì tắt bếp. Cho từng viên cà ri vào vá cùng ít nước dùng, khuấy tan rồi mới hòa vào nồi.",
+        "zh": "用竹签一戳土豆和胡萝卜能轻松穿过就关火。把咖喱块逐块放进汤勺里，舀点汤化开，再倒回锅中搅匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Bật lại lửa vừa, đun 2–3 phút và khuấy thường xuyên cho khỏi cháy đến khi sốt sánh như ý. Múc cơm ra một bên đĩa, chan cà ri bên còn lại, ăn kèm dưa muối đỏ nếu có.",
+        "zh": "再开中火，煮2到3分钟并经常搅拌防止煳底，煮到想要的浓度。盘子一边盛饭，一边浇咖喱，有福神渍的话配上一点。"
+      },
+      "timerSec": 150
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cắt rau củ và thịt cùng cỡ để chín đều.",
+      "zh": "肉和蔬菜切成差不多大小，熟得更均匀。"
+    },
+    {
+      "vi": "Luôn tắt bếp trước khi cho viên cà ri để sốt không bị vón cục hay cháy đáy.",
+      "zh": "放咖喱块前一定要先关火，这样不容易结块，也不会煳底。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Thả cả viên cà ri thẳng vào nồi đang sôi: sốt dễ vón cục.",
+      "zh": "把咖喱块直接丢进沸腾的锅里：酱汁容易结块。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ hộp kín trong tủ lạnh tối đa 3 ngày; nếu cấp đông thì vớt khoai tây ra trước vì khoai sẽ bở.",
+    "zh": "密封冷藏最多3天；要冷冻的话先把土豆挑出来，冻过的土豆口感会变差。"
+  },
+  "substitutions": [
+    {
+      "id": "chicken_thigh",
+      "with": {
+        "vi": "Thịt bò, tôm, nấm hoặc đậu phụ (đậu phụ cho vào 3 phút cuối)",
+        "zh": "牛肉、虾、蘑菇或豆腐（豆腐最后3分钟再放）"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 3,
+    "lonely": 2,
+    "homesick": 2,
+    "sad": 2,
+    "no_motivation": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Easy Japanese Curry (Video)",
+    "publisher": "Just One Cookbook (Namiko Hirasawa Chen)",
+    "url": "https://www.justonecookbook.com/10-minute-meal-japanese-curry/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "white"
+  ]
+}

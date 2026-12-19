@@ -1,0 +1,293 @@
+{
+  "id": "bun-bo-xao",
+  "name": {
+    "vi": "Bún bò xào miền Tây",
+    "zh": "越南牛肉拌米线"
+  },
+  "intlName": "Vietnamese beef stir-fry noodle salad",
+  "cuisine": "vn",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Bún tươi với thịt bò xào hành tây, rau sống, đậu phộng, hành phi, chan nước mắm chua ngọt, ăn thanh mát hợp ngày nắng.",
+    "zh": "新鲜米线配洋葱炒牛肉、生菜香草、花生和油葱酥，浇上酸甜鱼露汁，清爽开胃，很适合大热天。"
+  },
+  "prepMin": 20,
+  "cookMin": 10,
+  "restMin": 20,
+  "difficulty": "medium",
+  "servings": 3,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "beef",
+      "amount": 350,
+      "unit": "g",
+      "note": {
+        "vi": "thái mỏng",
+        "zh": "切薄片"
+      }
+    },
+    {
+      "id": "rice_vermicelli",
+      "unit": "to_taste",
+      "note": {
+        "vi": "bài gốc không ghi lượng",
+        "zh": "原食谱没写用量"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "thái múi cau",
+        "zh": "切成月牙块"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "loại nhỏ, để ướp bò",
+        "zh": "小根的，腌牛肉用"
+      }
+    },
+    {
+      "id": "garlic",
+      "unit": "to_taste",
+      "note": {
+        "vi": "2 củ tỏi Lý Sơn (tỏi nhỏ), để ướp bò",
+        "zh": "两头越南李山小蒜，腌牛肉用"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "để ướp bò; thêm 2½ thìa canh cho nước chấm",
+        "zh": "腌牛肉用；另备2½汤匙调蘸汁"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "cho nước mắm chua ngọt",
+        "zh": "调酸甜鱼露汁用"
+      }
+    },
+    {
+      "id": "lime",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nước cốt, cho nước mắm chua ngọt",
+        "zh": "挤汁，调酸甜鱼露汁用"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "cho nước mắm chua ngọt",
+        "zh": "调酸甜鱼露汁用"
+      }
+    },
+    {
+      "id": "carrot",
+      "unit": "to_taste",
+      "note": {
+        "vi": "bào sợi, một ít cho vào nước mắm",
+        "zh": "擦丝，取一点放进鱼露汁"
+      }
+    },
+    {
+      "id": "bean_sprouts",
+      "unit": "to_taste"
+    },
+    {
+      "id": "cucumber",
+      "unit": "to_taste",
+      "note": {
+        "vi": "cắt nhỏ",
+        "zh": "切小块"
+      }
+    },
+    {
+      "id": "lettuce",
+      "unit": "to_taste"
+    },
+    {
+      "id": "mint_herbs",
+      "unit": "to_taste"
+    },
+    {
+      "id": "peanut",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "rang, rắc lên trên",
+        "zh": "炒熟撒在上面"
+      }
+    },
+    {
+      "id": "shallot",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "để làm hành phi",
+        "zh": "做油葱酥用"
+      }
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "để làm mỡ hành",
+        "zh": "做葱油用"
+      }
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "bowl",
+    "knife",
+    "board",
+    "grater"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái mỏng thịt bò, ướp với sả, tỏi, nước tương, 1 thìa cà phê nước mắm, muối, dầu mè và tiêu khoảng 20 phút.",
+        "zh": "牛肉切薄片，加香茅、蒜、生抽、1茶匙鱼露、盐、香油和胡椒粉拌匀，腌约20分钟。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Pha nước mắm chua ngọt từ nước mắm, đường, nước cốt chanh và nước lọc, nếm và gia giảm theo độ mặn của nước mắm. Thả thêm ít cà rốt bào vào.",
+        "zh": "用鱼露、白糖、青柠汁和清水调成酸甜鱼露汁，按鱼露的咸度尝味调整，再放一点胡萝卜丝。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rửa sạch rau sống, cắt nhỏ dưa leo, bào sợi cà rốt.",
+        "zh": "生菜和香草洗净，黄瓜切小块，胡萝卜擦丝。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nếu dùng topping thì rang đậu phộng, phi hành tím làm hành phi và làm mỡ hành.",
+        "zh": "如果要加配料，就把花生炒香，红葱头炸成油葱酥，再做一点葱油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phi hành tây với chút dầu cho thơm, cho thịt bò vào xào thật nhanh ở lửa lớn, thịt vừa chín tới thì tắt bếp.",
+        "zh": "锅里放少许油，下洋葱炒香，放入牛肉大火快炒，牛肉刚熟就关火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Xếp bún, rau sống và thịt bò vào tô, rắc đậu phộng, hành phi, mỡ hành rồi chan nước mắm chua ngọt, trộn đều khi ăn.",
+        "zh": "碗里放米线、蔬菜和牛肉，撒上花生、油葱酥和葱油，浇上酸甜鱼露汁，吃的时候拌匀。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Nước mắm mỗi loại mặn khác nhau, pha nhạt trước rồi nêm dần cho vừa miệng.",
+      "zh": "不同牌子的鱼露咸度差别大，先调淡一些，再慢慢加到合口味。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào bò lửa nhỏ hoặc quá lâu làm thịt ra nước và dai.",
+      "zh": "牛肉用小火炒或炒太久，会出水变柴。"
+    }
+  ],
+  "storage": {
+    "vi": "Để riêng bún, rau, thịt và nước mắm trong tủ lạnh, dùng trong 1 ngày và chỉ trộn khi ăn.",
+    "zh": "米线、蔬菜、牛肉和鱼露汁分开冷藏，一天内吃完，吃前再拌。"
+  },
+  "substitutions": [
+    {
+      "id": "lemongrass",
+      "with": {
+        "vi": "Bỏ qua nếu không có",
+        "zh": "没有可以不放"
+      }
+    },
+    {
+      "id": "beef",
+      "with": {
+        "vi": "Thịt heo nạc thái mỏng",
+        "zh": "瘦猪肉切薄片"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 3,
+    "try_new": 2,
+    "happy": 2,
+    "homesick": 2
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Bún bò xào miền Tây",
+    "publisher": "Cookpad Vietnam (Anh Thu Le)",
+    "url": "https://cookpad.com/vn/cong-thuc/22571844",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "green",
+    "brown"
+  ]
+}

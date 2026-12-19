@@ -1,0 +1,188 @@
+{
+  "id": "chicken-teriyaki",
+  "name": {
+    "vi": "Gà sốt teriyaki",
+    "zh": "照烧鸡"
+  },
+  "intlName": "Chicken teriyaki",
+  "cuisine": "jp",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Đùi gà áp chảo mềm mọng, rưới lớp sốt teriyaki bóng mặn ngọt chỉ từ xì dầu, mirin, sake và đường. Ăn với cơm trắng là đủ một bữa tối nhanh.",
+    "zh": "鸡腿肉煎得外香里嫩，淋上用生抽、味醂、清酒和白糖熬成的照烧汁，咸甜油亮。配一碗白米饭，就是一顿快手晚饭。"
+  },
+  "prepMin": 10,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_thigh",
+      "amount": 400,
+      "unit": "g",
+      "note": {
+        "vi": "340–450 g đùi gà rút xương bỏ da; có loại còn da thì càng ngon",
+        "zh": "340到450克去骨去皮鸡腿肉；能买到带皮的更好"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "pinch",
+      "scale": "taste"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 1,
+      "unit": "pinch",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "mirin",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sake",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cooked_rice",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "để ăn kèm",
+        "zh": "配饭用"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board",
+    "bowl",
+    "microwave"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Pha sốt: trộn xì dầu, mirin, sake và đường trong bát nhỏ, quay lò vi sóng đến khi nóng rồi khuấy cho tan đường.",
+        "zh": "调照烧汁：生抽、味醂、清酒和白糖倒进小碗，放微波炉加热，再搅拌到糖完全化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đặt miếng gà mặt nhẵn úp xuống, khứa các đường cách nhau khoảng 1 cm, không cắt đứt; chỗ dày khứa sâu hơn. Ấn dẹt cho miếng thịt dày đều, rồi rắc muối, tiêu cả hai mặt.",
+        "zh": "鸡腿肉光滑的一面朝下，每隔约1厘米划一刀，不要切断，厚的地方划深一些。用手把肉压平，让厚度均匀，两面撒少许盐和黑胡椒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng chảo ở lửa vừa đến vừa lớn, cho dầu, xếp gà mặt nhẵn xuống, áp chảo 5 phút. Dùng xẻng ấn chặt vài giây, lật mặt rồi ấn tiếp.",
+        "zh": "平底锅中火到中大火烧热，倒油，鸡肉光滑面朝下放入，煎5分钟。用锅铲用力压几秒，翻面后再压一压。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Hạ lửa nhỏ, đậy nắp om 3 phút. Mở nắp, lấy giấy bếp thấm bớt mỡ trong chảo để sốt trong hơn.",
+        "zh": "转小火，盖上锅盖焖3分钟。开盖后用厨房纸吸掉锅里多余的油，这样酱汁更清亮。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Vặn lửa vừa, đổ sốt vào, nghiêng chảo và múc sốt rưới liên tục lên gà đến khi gà chín và bóng đều, rồi gắp gà ra thớt.",
+        "zh": "转中火倒入照烧汁，把锅倾斜，不停舀汁浇在鸡肉上，直到鸡肉熟透、裹满亮汁，再夹到砧板上。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Tiếp tục đun sốt đến độ sánh bạn thích, tắt bếp khi sốt còn hơi loãng vì để nguội sẽ đặc lại. Cắt gà miếng vừa ăn (có thể khò hoặc nướng sơ cho xém), bày lên cơm và rưới sốt.",
+        "zh": "酱汁继续收到喜欢的浓度，稍稀一点就关火，放凉后还会变稠。鸡肉切成小块（有喷枪或烤箱可以再炙一下），放在米饭上，淋上酱汁。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Khứa và ấn dẹt miếng gà giúp thịt dày đều, chín cùng lúc mà không bị khô.",
+      "zh": "划刀、压平能让鸡肉厚薄一致，熟得均匀，不容易煎老。"
+    },
+    {
+      "vi": "Không nên thay đường bằng mật ong hay đường nâu: dễ cháy và đổi vị.",
+      "zh": "不建议用蜂蜜或红糖代替白糖，容易煳，味道也会变。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đun gà quá lâu trong sốt: thịt vẫn tiếp tục chín nên dễ bị dai và khô.",
+      "zh": "鸡肉在酱汁里煮太久：肉还会继续变熟，容易发柴。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ trong hộp kín ở tủ lạnh tối đa 3 ngày, hoặc ngăn đá khoảng 1 tháng.",
+    "zh": "密封冷藏最多3天，冷冻可放约1个月。"
+  },
+  "substitutions": [
+    {
+      "id": "sake",
+      "with": {
+        "vi": "Rượu nấu ăn khác, ví dụ rượu Thiệu Hưng",
+        "zh": "其他料酒，比如绍兴酒"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "homesick": 1,
+    "happy": 2,
+    "no_motivation": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Chicken Teriyaki (Video) チキン照り焼き",
+    "publisher": "Just One Cookbook (Namiko Hirasawa Chen)",
+    "url": "https://www.justonecookbook.com/chicken-teriyaki/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown"
+  ]
+}

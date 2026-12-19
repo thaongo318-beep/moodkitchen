@@ -1,0 +1,163 @@
+{
+  "id": "cheese-quesadilla",
+  "name": {
+    "vi": "Bánh quesadilla phô mai",
+    "zh": "墨西哥芝士薄饼"
+  },
+  "intlName": "Cheese quesadilla",
+  "cuisine": "mx",
+  "dishType": "snack",
+  "description": {
+    "vi": "Hai lớp bánh tortilla kẹp phô mai cheddar, áp chảo với bơ đến khi vỏ vàng giòn, phô mai tan chảy, cắt miếng tam giác để chấm.",
+    "zh": "两张薄饼中间夹上切达芝士碎，用黄油煎到外皮金黄酥脆、芝士融化，切成三角块蘸酱吃。"
+  },
+  "prepMin": 5,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "butter",
+      "amount": 2,
+      "unit": "tsp",
+      "note": {
+        "vi": "hoặc dầu ô liu",
+        "zh": "也可以用橄榄油"
+      }
+    },
+    {
+      "id": "tortilla",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "loại bột mì, đường kính 25 cm",
+        "zh": "小麦粉薄饼，直径25厘米"
+      }
+    },
+    {
+      "id": "cheddar",
+      "amount": 55,
+      "unit": "g",
+      "note": {
+        "vi": "phô mai cheddar bào sợi",
+        "zh": "切达芝士碎"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun bơ trong chảo chống dính cỡ lớn ở lửa vừa lớn; bơ vừa tan là cho bánh vào ngay.",
+        "zh": "大号不粘锅中大火加热黄油，黄油刚化开就马上放饼。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đặt một bánh tortilla vào chảo, rải đều phô mai lên, đậy bánh thứ hai lên trên.",
+        "zh": "锅里放一张薄饼，均匀撒上芝士碎，再盖上第二张薄饼。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Áp chảo 2–3 phút đến khi mặt dưới vàng nâu.",
+        "zh": "煎2到3分钟，直到底面金黄。"
+      },
+      "timerSec": 150
+    },
+    {
+      "text": {
+        "vi": "Lật bánh cẩn thận, áp chảo mặt còn lại 2–3 phút đến khi vàng.",
+        "zh": "小心翻面，另一面再煎2到3分钟至金黄。"
+      },
+      "timerSec": 150
+    },
+    {
+      "text": {
+        "vi": "Chuyển bánh ra thớt, để vài phút cho phô mai se lại, rồi cắt thành 6 miếng tam giác. Ăn kèm sốt guacamole hoặc nước chấm tùy thích.",
+        "zh": "把饼移到砧板上，放几分钟让芝士稍微定型，再切成6块三角形。配牛油果酱或其他蘸酱吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng dao cắt bánh pizza để cắt miếng tam giác nhanh và gọn.",
+      "zh": "用披萨刀切三角块又快又整齐。"
+    },
+    {
+      "vi": "Muốn thêm nhân khác ngoài phô mai thì chừa một đường viền nhỏ quanh mép để nhân không tràn ra.",
+      "zh": "除了芝士还想加别的馅，记得四周留一圈小边，免得馅料漏出来。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Để bơ cháy: bơ cháy rất nhanh nên phải canh kỹ.",
+      "zh": "黄油煎糊了：黄油很容易焦，要盯紧一点。"
+    },
+    {
+      "vi": "Cho quá nhiều nhân khiến nhân tràn ra và bánh bị ướt.",
+      "zh": "馅料放太多，容易漏出来，饼也会变湿。"
+    }
+  ],
+  "storage": {
+    "vi": "Để tủ lạnh trong hộp kín đến 5 ngày; hâm lại trong chảo ở lửa vừa nhỏ đến khi nóng đều.",
+    "zh": "密封冷藏最多5天；吃前放回平底锅，中小火加热到热透。"
+  },
+  "substitutions": [
+    {
+      "id": "butter",
+      "with": {
+        "vi": "Dầu ô liu",
+        "zh": "橄榄油"
+      }
+    },
+    {
+      "id": "cheddar",
+      "with": {
+        "vi": "Phô mai mozzarella hoặc bất kỳ loại phô mai bào sợi nào",
+        "zh": "马苏里拉芝士，或任何芝士碎"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "no_motivation": 2,
+    "try_new": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Cheese Quesadilla",
+    "publisher": "Feel Good Foodie (Yumna Jawad)",
+    "url": "https://feelgoodfoodie.net/recipe/cheese-quesadilla/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "yellow",
+    "orange"
+  ]
+}

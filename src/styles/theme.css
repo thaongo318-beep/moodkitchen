@@ -1,0 +1,92 @@
+/* =====================================================================
+   THEME.CSS – BẢNG ĐIỀU KHIỂN MÀU SẮC VÀ GIAO DIỆN CỦA MOODKITCHEN
+   ---------------------------------------------------------------------
+   Muốn đổi màu, cỡ chữ, độ bo góc... chỉ cần sửa giá trị ở tệp này.
+   Mỗi dòng có dạng:   --ten-bien: GIÁ_TRỊ;   (kèm lời giải thích bên cạnh)
+   - Màu viết dạng mã HEX: #RRGGBB (ví dụ #c2552e). Thêm 2 số cuối để
+     làm trong suốt: #c2552e80 = cùng màu, mờ 50%.
+   - Có thể dùng lại biến khác: var(--primary)
+   Giá trị hiện tại chính là giao diện mặc định (kem + đỏ đất nung).
+   Muốn quay về mặc định: lấy lại tệp này từ bản sao lưu hoặc GitHub.
+   ===================================================================== */
+
+:root {
+  /* ---------- 1. Màu chính ---------- */
+  --bg: #fff8f0;            /* Màu nền toàn trang */
+  --surface: #fff;          /* Màu nền các ô, thẻ món, bảng */
+  --surface-2: #fbf1e6;     /* Màu nền phụ (ô số thứ tự, vùng nhấn nhẹ) */
+  --border: #eadfd3;        /* Màu đường viền */
+  --text: #3b2a22;          /* Màu chữ chính */
+  --muted: #6f5e54;         /* Màu chữ phụ, chú thích */
+  --primary: #c2552e;       /* Màu nhấn chính: nút chính, ô đã chọn */
+  --primary-dark: #a54624;  /* Màu nhấn khi di chuột lên nút chính */
+  --on-primary: #fff;       /* Màu chữ nằm trên nền màu nhấn chính */
+  --link: #b84a24;          /* Màu liên kết */
+  --green: #4f7a4e;         /* Màu xanh (đã kiểm chứng, thành công) */
+  --turmeric: #f2b544;      /* Màu vàng nghệ (điểm nhấn phụ) */
+  --danger: #b3261e;        /* Màu cảnh báo, xoá */
+  --header-bg: #fff8f0f0;   /* Màu nền thanh trên cùng (hơi trong suốt) */
+
+  /* ---------- 2. Nút bấm ---------- */
+  --btn-radius: 999px;               /* Độ bo góc nút (999px = bo tròn hẳn) */
+  --btn-primary-bg: var(--primary);  /* Nền nút chính (ví dụ “Gợi ý món”) */
+  --btn-primary-text: var(--on-primary);
+  --btn-primary-hover-bg: var(--primary-dark); /* Nền nút chính khi di chuột */
+  --btn-ghost-bg: var(--surface);    /* Nền nút phụ (nút viền) */
+  --btn-ghost-text: var(--text);
+  --btn-ghost-border: var(--border);
+
+  /* ---------- 3. Ô lựa chọn (tâm trạng, thời tiết, bộ lọc...) ---------- */
+  --chip-bg: var(--surface);               /* Nền ô khi chưa chọn */
+  --chip-text: var(--text);                /* Chữ ô khi chưa chọn */
+  --chip-border: var(--border);            /* Viền ô khi chưa chọn */
+  --chip-hover-border: var(--primary);     /* Viền ô khi di chuột */
+  --chip-selected-bg: var(--primary);      /* Nền ô ĐÃ chọn */
+  --chip-selected-text: var(--on-primary); /* Chữ ô ĐÃ chọn */
+  --chip-selected-border: var(--primary);  /* Viền ô ĐÃ chọn */
+  --chip-radius: 999px;                    /* Độ bo góc ô lựa chọn */
+  --chip-gap: 8px;                         /* Khoảng cách giữa các ô lựa chọn */
+
+  /* ---------- 4. Khung và thẻ món ---------- */
+  --radius: 16px;              /* Độ bo góc thẻ món, khung nội dung */
+  --finder-radius: 24px;       /* Độ bo góc khung chọn lớn ở trang chủ */
+  --card-bg: var(--surface);   /* Nền thẻ món ăn */
+  --card-border: var(--border);/* Viền thẻ món ăn */
+  --card-gap: 16px;            /* Khoảng cách giữa các thẻ món */
+  --shadow: 0 1px 2px #3b2a220f, 0 6px 20px #3b2a220f; /* Bóng đổ */
+  --card-hover-title: var(--link); /* Màu tên món khi di chuột lên thẻ */
+  --icon-color: currentColor;  /* Màu biểu tượng (currentColor = theo màu chữ) */
+
+  /* ---------- 5. Màu nền minh hoạ theo nền ẩm thực ---------- */
+  --cuisine-vn: #e3eedc;
+  --cuisine-th: #fce7c8;
+  --cuisine-cn: #f8ddd3;
+  --cuisine-jp: #f3e5ea;
+  --cuisine-kr: #fbdcd6;
+  --cuisine-fr: #e6e4f2;
+  --cuisine-us: #e2eaf3;
+  --cuisine-it: #e8eedd;
+  --cuisine-in: #fbe3c2;
+  --cuisine-mx: #fde9c9;
+  --cuisine-other: #ede7e0;
+
+  /* ---------- 6. Thông báo và nhãn ---------- */
+  --ok-bg: #e1ecdf;       /* Nền nhãn “Đã đối chiếu nguồn” */
+  --ok-text: #2f4a2e;
+  --notice-bg: #fdf0d5;   /* Nền khung thông báo */
+  --warn-bg: #fff4d6;     /* Nền khung lưu ý, bảng so sánh khác nhau */
+  --pending-bg: #fdebc8;
+  --pending-text: #6b4a0b;
+  --toast-bg: #3b2a22;    /* Nền thông báo nổi ở cuối màn hình */
+  --toast-text: #fff;
+
+  /* ---------- 7. Chữ ---------- */
+  --font-size-base: 16px; /* Cỡ chữ cơ bản. 17px hoặc 18px = chữ to hơn */
+  --line-height: 1.6;
+  --cjk: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC",
+    "Source Han Sans SC", sans-serif; /* Phông chữ Hán (dùng phông có sẵn trên máy) */
+  --sans: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, var(--cjk); /* Phông chữ thường */
+  --serif: "Lora", Georgia, "Times New Roman", serif; /* Phông chữ tiêu đề */
+
+  color-scheme: light;
+}

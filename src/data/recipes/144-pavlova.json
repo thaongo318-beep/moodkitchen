@@ -1,0 +1,205 @@
+{
+  "id": "pavlova",
+  "name": {
+    "vi": "Bánh pavlova kem tươi trái cây",
+    "zh": "帕夫洛娃蛋糕"
+  },
+  "intlName": "Pavlova",
+  "cuisine": "other",
+  "dishType": "dessert",
+  "group": "baking",
+  "description": {
+    "vi": "Đế meringue nướng chậm, vỏ ngoài giòn xốp, ruột mềm như kẹo dẻo, phủ kem tươi đánh bông và trái cây tươi. Món của Úc và New Zealand, hợp ngày có khách.",
+    "zh": "低温慢烤的蛋白霜底，外壳酥脆、里面像棉花糖一样软，顶上铺打发淡奶油和新鲜水果。澳大利亚和新西兰的经典甜点，适合招待朋友。"
+  },
+  "prepMin": 25,
+  "cookMin": 90,
+  "restMin": 200,
+  "difficulty": "medium",
+  "servings": 10,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 160,
+      "unit": "ml",
+      "note": {
+        "vi": "chỉ lấy lòng trắng, đong 160 ml (khoảng 4–5 quả), để nhiệt độ phòng",
+        "zh": "只用蛋清，量160毫升（约4到5个蛋），室温"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 295,
+      "unit": "g",
+      "note": {
+        "vi": "đường cát mịn (caster); 270 g cho meringue, 2 thìa canh cho kem",
+        "zh": "细砂糖；270克做蛋白霜，2汤匙打奶油"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "rice_vinegar",
+      "amount": 1,
+      "unit": "tsp",
+      "note": {
+        "vi": "giấm trắng",
+        "zh": "白醋"
+      }
+    },
+    {
+      "id": "cream",
+      "amount": 500,
+      "unit": "ml",
+      "note": {
+        "vi": "để lạnh",
+        "zh": "冷藏过的"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "fresh_fruit",
+      "unit": "to_taste",
+      "note": {
+        "vi": "dâu, mâm xôi, việt quất, xoài, kiwi, chanh leo… tùy thích",
+        "zh": "草莓、树莓、蓝莓、芒果、猕猴桃、百香果等，随意"
+      }
+    },
+    {
+      "id": "powdered_sugar",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "rắc mặt",
+        "zh": "撒在表面"
+      }
+    }
+  ],
+  "tools": [
+    "bowl",
+    "mixer",
+    "oven"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Vẽ một vòng tròn 20 cm lên giấy nến rồi lật mặt giấy, đặt lên khay. Làm nóng lò 180°C (lò quạt 160°C), đặt vỉ ở 1/3 dưới.",
+        "zh": "在烘焙纸上画一个20厘米的圆，翻过来铺在烤盘上。烤箱预热180°C（热风160°C），烤架放在下三分之一处。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho lòng trắng vào âu sạch, khô; đánh ở tốc độ vừa khoảng 1,5 phút đến khi chóp mềm.",
+        "zh": "蛋清放进干净无油无水的盆里，中速打约1.5分钟到湿性发泡。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho 270 g đường vào từng thìa canh một trong khoảng 2 phút, rồi tiếp tục đánh thêm 10 phút. Miết chút meringue giữa hai ngón tay, không còn sạn đường là được.",
+        "zh": "270克白糖一汤匙一汤匙地加，大约2分钟加完，再继续打10分钟。取一点蛋白霜在指间搓一搓，摸不到糖粒就好了。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Vét thành âu, rây bột bắp vào, thêm giấm và đánh thêm 2 phút.",
+        "zh": "刮一下盆边，筛入玉米淀粉，加白醋，再打2分钟。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Chấm chút meringue dưới bốn góc giấy cho dính khay. Đổ meringue vào vòng tròn, tạo thành khối thành dốc, mặt phẳng. Trời nóng ẩm thì giữ cao không quá 5 cm.",
+        "zh": "在烘焙纸四角下面抹一点蛋白霜粘住烤盘。把蛋白霜堆在圆圈里，做成侧面倾斜、顶部平整的形状。天气湿热时高度不要超过5厘米。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho khay vào tầng dưới cùng và hạ ngay lò xuống 110°C (lò quạt 100°C). Nướng 1 tiếng 30 phút, không mở cửa lò.",
+        "zh": "放到最下层，马上把温度调低到110°C（热风100°C），烤1个半小时，中途不要开烤箱门。"
+      },
+      "timerSec": 5400
+    },
+    {
+      "text": {
+        "vi": "Tắt lò, để bánh nguội trong lò ít nhất 3 tiếng hoặc qua đêm, không di chuyển.",
+        "zh": "关掉烤箱，让蛋白霜在里面放凉至少3小时或过夜，期间不要挪动。"
+      },
+      "timerSec": 10800
+    },
+    {
+      "text": {
+        "vi": "Gần lúc ăn, đánh kem với 2 thìa canh đường và vani đến khi bông mềm. Bóc giấy, phủ kem và trái cây lên, rắc đường bột nếu thích.",
+        "zh": "快吃的时候，把淡奶油加2汤匙白糖和香草精打到湿性发泡。撕掉烘焙纸，铺上奶油和水果，喜欢可以撒点糖粉。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Đong lòng trắng theo ml thay vì đếm quả, vì trứng to nhỏ khác nhau nhiều.",
+      "zh": "蛋清按毫升量，不要按个数算，鸡蛋大小差别很大。"
+    },
+    {
+      "vi": "Dùng đường cát mịn và đừng giảm đường, vì đường quyết định độ giòn và màu trắng của vỏ.",
+      "zh": "用细砂糖，也不要减糖，外壳脆不脆、白不白全靠糖。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Lẫn chút lòng đỏ hoặc âu dính dầu, nước: lòng trắng không bông được.",
+      "zh": "蛋清里混了一点蛋黄，或盆里有油有水，蛋清就打不发。"
+    },
+    {
+      "vi": "Mở cửa lò hay làm rung lò khi đang nướng và lúc để nguội: bánh dễ sụp, nứt.",
+      "zh": "烤的时候或放凉时开烤箱门、碰撞烤箱，蛋白霜容易塌陷开裂。"
+    }
+  ],
+  "storage": {
+    "vi": "Đế chưa phủ kem để hộp kín nơi khô mát (trời nóng thì để tủ lạnh), ngon nhất trong ngày; bánh đã phủ kem còn thừa giữ tủ lạnh tối đa 3 ngày.",
+    "zh": "没抹奶油的蛋白霜底密封放阴凉干燥处（天热放冰箱），当天吃最好；抹了奶油吃剩的冷藏最多3天。"
+  },
+  "substitutions": [
+    {
+      "id": "rice_vinegar",
+      "with": {
+        "vi": "Nước cốt chanh vàng",
+        "zh": "柠檬汁"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 3,
+    "treat": 3,
+    "try_new": 2
+  },
+  "weather": [
+    "hot",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "colors": [
+    "white",
+    "red"
+  ],
+  "source": {
+    "title": "Pavlova!!",
+    "publisher": "RecipeTin Eats",
+    "url": "https://www.recipetineats.com/pavlova-recipe/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

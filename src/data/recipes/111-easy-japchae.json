@@ -1,0 +1,285 @@
+{
+  "id": "easy-japchae",
+  "name": {
+    "vi": "Miến xào Hàn Quốc (japchae)",
+    "zh": "韩式杂菜粉条"
+  },
+  "intlName": "Japchae (Korean stir-fried glass noodles)",
+  "cuisine": "kr",
+  "dishType": "noodle",
+  "description": {
+    "vi": "Miến khoai lang dai bóng, nấm, rau chân vịt, cà rốt và hành tây nấu chung một nồi với sốt xì dầu tỏi, rưới dầu mè thơm. Làm một lần ăn được vài bữa.",
+    "zh": "筋道油亮的红薯粉条和蘑菇、菠菜、胡萝卜、洋葱一锅焖熟，拌上蒜香酱油汁，最后淋香油。做一锅能吃好几顿。"
+  },
+  "prepMin": 20,
+  "cookMin": 15,
+  "restMin": 40,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "sweet_potato_noodles",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "ngâm nước lạnh ít nhất 40 phút",
+        "zh": "冷水泡至少40分钟"
+      }
+    },
+    {
+      "id": "wood_ear",
+      "amount": 7,
+      "unit": "piece",
+      "note": {
+        "vi": "7–8 tai, ngâm ít nhất 30 phút",
+        "zh": "7到8朵，泡至少30分钟"
+      }
+    },
+    {
+      "id": "king_oyster_mushroom",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "xé hoặc thái thanh dài",
+        "zh": "切成长条"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "1 củ lớn, thái lát",
+        "zh": "1个大的，切丝"
+      }
+    },
+    {
+      "id": "carrot",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 củ lớn, thái que dài 5 cm",
+        "zh": "1根大的，切成5厘米长的条"
+      }
+    },
+    {
+      "id": "spinach",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "1 bó, bỏ rễ, cắt khúc 10 cm",
+        "zh": "1把，去根，切成10厘米的段"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "thêm 2 thìa cà phê nếu ướp thịt",
+        "zh": "如果腌肉，另加2茶匙"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "đường trắng hoặc nâu; thêm 2 thìa cà phê nếu ướp thịt",
+        "zh": "白糖或红糖都行；如果腌肉，另加2茶匙"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "½–1 thìa cà phê",
+        "zh": "半茶匙到1茶匙"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 4,
+      "unit": "tbsp",
+      "note": {
+        "vi": "thêm 1 thìa cà phê nếu tráng trứng",
+        "zh": "如果摊蛋皮，另加1茶匙"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "thêm 1 thìa cà phê nếu ướp thịt",
+        "zh": "如果腌肉，另加1茶匙"
+      }
+    },
+    {
+      "id": "sesame_seeds",
+      "amount": 4,
+      "unit": "tsp"
+    },
+    {
+      "id": "pork_belly",
+      "amount": 225,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "hoặc thịt vai, bò, gà; thái sợi dài 6 cm",
+        "zh": "也可用猪肩肉、牛肉或鸡肉，切成6厘米长的条"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "tráng mỏng rồi thái sợi để rắc lên",
+        "zh": "摊成薄蛋皮后切丝点缀"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm miến trong nước lạnh ít nhất 40 phút và ngâm nấm mèo ít nhất 30 phút. Trong lúc chờ, sơ chế rau củ.",
+        "zh": "红薯粉条用冷水泡至少40分钟，木耳泡至少30分钟。等待的时候把蔬菜处理好。"
+      },
+      "timerSec": 2400
+    },
+    {
+      "text": {
+        "vi": "Nếu dùng thịt: trộn thịt với 2 thìa cà phê xì dầu, 2 thìa cà phê đường, 1 thìa cà phê dầu mè, để 5 phút rồi xào 4–5 phút đến khi chín, để riêng. Nếu làm trứng: đánh trứng với chút muối, tráng mỏng ở lửa nhỏ khoảng 1 phút, lật mặt rồi nhấc ra, để nguội và thái sợi.",
+        "zh": "用肉的话：肉加2茶匙生抽、2茶匙白糖、1茶匙香油抓匀，腌5分钟，下锅炒4到5分钟至熟，盛出备用。做蛋丝的话：鸡蛋加一点盐打散，小火摊成薄蛋皮，约1分钟后翻面离火，放凉切丝。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha sốt: trộn 4 thìa canh xì dầu, 3 thìa canh đường, tiêu và tỏi băm đến khi tan đường.",
+        "zh": "调酱汁：4汤匙生抽、3汤匙白糖、黑胡椒和蒜末拌匀，搅到糖化开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Vắt ráo nấm mèo, cắt bỏ chân cứng, cắt miếng vừa ăn rồi cho vào nồi lớn cùng nấm đùi gà, cà rốt, hành tây. Thêm 4 thìa canh dầu ăn và 60 ml nước, trộn cho rau áo đều dầu.",
+        "zh": "木耳沥干，剪掉硬根，切成小块，和杏鲍菇、胡萝卜、洋葱一起放进大锅。加4汤匙食用油和60毫升清水，拌匀让蔬菜都裹上油。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trải rau chân vịt thành một lớp lên trên. Chắt miến, cắt khúc 13–15 cm, đặt lên lớp rau rồi rưới sốt lên miến.",
+        "zh": "菠菜平铺在最上面。粉条沥干，剪成13到15厘米的段，放在菠菜上，再把酱汁淋在粉条上。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy nắp, nấu lửa vừa lớn 10 phút.",
+        "zh": "盖上锅盖，中大火焖10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Mở nắp, dùng muỗng gỗ và kẹp đảo nhẹ 1–2 phút đến khi nước cạn, miến chín và bóng. Cho thịt (nếu có), 1 thìa canh dầu mè và 1 thìa canh mè vào đảo đều, bày ra đĩa, rắc trứng sợi và phần mè còn lại.",
+        "zh": "开盖用木铲和夹子轻轻翻拌1到2分钟，直到汤汁收干、粉条熟透发亮。加入炒好的肉（如有）、1汤匙香油和1汤匙芝麻拌匀，装盘后撒上蛋丝和剩下的芝麻。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cắt miến ngắn trước khi cho vào nồi để sợi không dính thành búi.",
+      "zh": "粉条先剪短再下锅，就不容易粘成一团。"
+    },
+    {
+      "vi": "Món chay: chỉ cần bỏ thịt và trứng.",
+      "zh": "想做素的，去掉肉和鸡蛋就行。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Bỏ bước trộn rau với dầu: rau dễ bị sốt nhuộm sẫm màu và cháy đáy nồi.",
+      "zh": "省掉给蔬菜拌油这一步：蔬菜容易被酱汁染黑，锅底也容易煳。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ trong tủ lạnh tối đa 3 ngày; hâm lại bằng cách xào với vài thìa nước hoặc dầu.",
+    "zh": "冷藏最多3天，吃时加几勺水或油回锅炒热。"
+  },
+  "substitutions": [
+    {
+      "id": "king_oyster_mushroom",
+      "with": {
+        "vi": "Nấm hương ngâm nở hoặc nấm mỡ trắng",
+        "zh": "泡发的香菇或白蘑菇"
+      }
+    },
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Thịt bò hoặc thịt gà",
+        "zh": "牛肉或鸡肉"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "try_new": 3,
+    "homesick": 1,
+    "treat": 1
+  },
+  "weather": [
+    "cool",
+    "humid",
+    "hot"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Easy japchae (Korean stir-fried noodles and vegetables) recipe by Maangchi",
+    "publisher": "Maangchi",
+    "url": "https://www.maangchi.com/recipe/easy-japchae",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "green",
+    "orange"
+  ]
+}

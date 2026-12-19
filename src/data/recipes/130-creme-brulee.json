@@ -1,0 +1,186 @@
+{
+  "id": "creme-brulee",
+  "name": {
+    "vi": "Crème brûlée",
+    "zh": "法式焦糖布丁"
+  },
+  "intlName": "Crème brûlée",
+  "cuisine": "fr",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "description": {
+    "vi": "Kem trứng vani nướng cách thủy đến khi mềm rung rinh, để lạnh rồi rắc đường và khò cháy thành lớp vỏ caramel giòn tan, gõ thìa vào nghe \"tách\".",
+    "zh": "香草蛋奶液隔水烤到刚刚凝固、轻轻一晃还会颤动，冷藏后撒糖用喷枪烧出一层焦糖脆壳，勺子一敲就裂。"
+  },
+  "prepMin": 15,
+  "cookMin": 40,
+  "restMin": 240,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "cream",
+      "amount": 426,
+      "unit": "ml",
+      "note": {
+        "vi": "kem béo (double cream); nguồn dùng một hộp 284 ml và một hộp 142 ml",
+        "zh": "高脂厚奶油（double cream），原食谱用284毫升和142毫升各一盒"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 100,
+      "unit": "ml",
+      "note": {
+        "vi": "sữa tươi nguyên kem",
+        "zh": "全脂牛奶"
+      }
+    },
+    {
+      "id": "vanilla_pod",
+      "amount": 1,
+      "unit": "piece"
+    },
+    {
+      "id": "egg",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "chỉ dùng lòng đỏ",
+        "zh": "只用蛋黄"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 50,
+      "unit": "g",
+      "note": {
+        "vi": "đường vàng hạt mịn; thêm 1½ thìa cà phê đường cát mịn cho mặt mỗi cốc",
+        "zh": "细砂糖（原食谱用金砂糖）；每杯表面另需1.5茶匙细砂糖"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "pot",
+    "bowl",
+    "strainer",
+    "mold"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 180°C (160°C nếu lò có quạt). Xếp 4 cốc nướng loại 175 ml vào một khay nướng sâu lòng (sâu ít nhất 7,5 cm).",
+        "zh": "烤箱预热到180°C（热风烤箱160°C）。把4个175毫升的烤碗放进一个深烤盘里（至少7.5厘米深）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ kem và sữa vào nồi nhỏ. Bổ dọc quả vani, cạo hạt cho vào nồi, thả luôn cả vỏ vào rồi để sang một bên.",
+        "zh": "把奶油和牛奶倒进小锅。香草荚纵向剖开，刮出香草籽放进锅里，荚壳也一起放进去，先放一边。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh lòng đỏ với 50 g đường khoảng 1 phút đến khi màu nhạt hơn và hơi bông.",
+        "zh": "蛋黄加50克糖搅打约1分钟，打到颜色变浅、略微蓬松。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Đun hỗn hợp kem ở lửa vừa đến khi gần sôi, vừa thấy bọt nhỏ quanh thành nồi thì nhấc ra. Rót từ từ vào bát lòng đỏ, vừa rót vừa đánh đều.",
+        "zh": "奶油中火加热到快要沸腾、锅边冒出小泡就离火。一边慢慢倒进蛋黄里，一边不停搅拌。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Lọc hỗn hợp qua rây mịn vào bình, hớt bỏ lớp bọt nhạt màu trên mặt rồi khuấy nhẹ.",
+        "zh": "用细滤网把蛋奶液过滤到量杯里，撇掉表面那层浅色泡沫，再轻轻搅匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rót nước máy nóng vào khay nướng, cao khoảng 1,5 cm quanh thành cốc, rồi đổ kem trứng đầy đến miệng cốc. Đậy một khay nướng phẳng lên trên, chừa một khe nhỏ ở một bên cho hơi thoát.",
+        "zh": "往烤盘里倒热自来水，水位约到烤碗外壁1.5厘米高，再把蛋奶液倒满烤碗。上面盖一个平烤盘，在一侧留一条小缝透气。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng 30–35 phút đến khi kem vừa đông mềm: lắc nhẹ khay thì giữa cốc còn rung rinh như thạch. Đừng nướng đến khi cứng.",
+        "zh": "烤30到35分钟，烤到刚刚凝固：轻轻晃动烤盘，中间还像果冻一样颤动就好，别烤到发硬。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Dùng găng tay nhấc cốc ra, để trên giá chỉ vài phút rồi cho vào tủ lạnh đến khi lạnh hẳn (để qua đêm cũng được).",
+        "zh": "戴隔热手套把烤碗取出，在晾架上放几分钟就移进冰箱，冷藏到完全冰凉（放一夜也可以）。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Ngay trước khi ăn, lau sạch miệng cốc, rắc 1½ thìa cà phê đường lên mỗi cốc và dàn kín mặt. Xịt một lớp sương nước thật mỏng lên đường, rồi khò bằng đèn khò, giữ lửa sát trên mặt và di chuyển liên tục đến khi đường thành caramel. Ăn khi lớp đường còn giòn, trong vòng 1–2 tiếng.",
+        "zh": "吃之前把碗沿擦干净，每杯撒1.5茶匙糖，用勺背抹平铺满。用喷壶在糖上喷一层极薄的水雾，再用喷枪贴近表面、不停移动地烧，直到糖变成焦糖。趁焦糖壳还脆的时候吃，最好在1到2小时内吃完。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Phần kem trứng nên làm từ hôm trước để tủ lạnh qua đêm; chỉ rắc đường và khò ngay trước khi ăn.",
+      "zh": "蛋奶部分可以提前一天做好冷藏过夜，撒糖烧焦糖这一步留到吃之前再做。"
+    },
+    {
+      "vi": "Khi dùng đèn khò, luôn di chuyển ngọn lửa và để xa vật dễ cháy.",
+      "zh": "用喷枪时火焰要一直移动，周围别放易燃物。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nướng đến khi giữa cốc đông cứng: kem mất độ mịn mượt. Hãy nhìn độ rung rinh chứ đừng chỉ nhìn đồng hồ.",
+      "zh": "烤到中间完全凝固：口感就不嫩滑了。看颤动程度判断，别只看时间。"
+    }
+  ],
+  "storage": {
+    "vi": "Kem trứng chưa khò đường giữ tủ lạnh qua đêm được; đã khò thì nên ăn trong 1–2 tiếng.",
+    "zh": "没烧焦糖的蛋奶可以冷藏过夜；烧好焦糖后最好1到2小时内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "vanilla_pod",
+      "with": {
+        "vi": "Khoảng 1 thìa cà phê tinh chất vani",
+        "zh": "约1茶匙香草精"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "try_new": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Ultimate crème brûlée",
+    "publisher": "BBC Good Food Middle East (Angela Nilsen)",
+    "url": "https://www.bbcgoodfoodme.com/recipes/ultimate-creme-brulee/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

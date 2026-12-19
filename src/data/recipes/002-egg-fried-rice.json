@@ -1,0 +1,257 @@
+{
+  "id": "egg-fried-rice",
+  "name": {
+    "vi": "Cơm chiên trứng",
+    "zh": "蛋炒饭"
+  },
+  "intlName": "Egg fried rice",
+  "cuisine": "cn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Cơm chiên trứng kiểu quán: trứng chia hai phần, một phần trộn bột nghệ để áo vàng từng hạt cơm, thêm hành tây, ớt chuông và đậu Hà Lan.",
+    "zh": "饭馆风味的蛋炒饭：鸡蛋分成两份，一份加姜黄粉裹住米粒，炒出金黄色，再配上洋葱、红甜椒和青豆。"
+  },
+  "prepMin": 15,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 6,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "cooked_rice",
+      "amount": 900,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 5 chén cơm, tốt nhất là cơm nguội từ hôm trước",
+        "zh": "约5碗米饭，最好用隔夜饭"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "3 quả để chiên riêng, 2 quả trộn gia vị",
+        "zh": "3个单独炒，2个加调料拌饭"
+      }
+    },
+    {
+      "id": "paprika",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "turmeric",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "water",
+      "amount": 30,
+      "unit": "ml",
+      "note": {
+        "vi": "đánh cùng 2 quả trứng; thêm chút nữa nếu cơm khô",
+        "zh": "和2个鸡蛋一起打散；米饭太干时再加一点"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "2 thìa để chiên trứng, 1 thìa để xào",
+        "zh": "2汤匙炒鸡蛋，1汤匙炒饭"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "1 củ vừa, băm nhỏ",
+        "zh": "1个中等大小，切碎"
+      }
+    },
+    {
+      "id": "bell_pepper",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "green_peas",
+      "amount": 70,
+      "unit": "g",
+      "note": {
+        "vi": "đậu đông lạnh, rã đông trước",
+        "zh": "冷冻青豆，提前解冻"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Dùng nĩa xới tơi cơm. Cơm mới nấu thì trải ra cho đến khi hết bốc hơi; cơm để tủ lạnh bị vón thì bóp tơi bằng tay.",
+        "zh": "用叉子把米饭拨松。刚煮好的米饭要摊开晾到不再冒热气；冷藏后结块的米饭用手捏散。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh tan 3 quả trứng trong một bát. Ở bát thứ hai, đánh 2 quả trứng còn lại với 30 ml nước, bột ớt paprika và bột nghệ.",
+        "zh": "一个碗里打散3个鸡蛋。另一个碗里放剩下的2个鸡蛋，加30毫升清水、红椒粉和姜黄粉一起打匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng chảo ở lửa vừa lớn với 2 thìa canh dầu, đổ bát trứng thứ nhất vào đảo chín rồi múc ra để riêng.",
+        "zh": "炒锅中大火烧热，倒入2汤匙油，把第一碗蛋液炒熟后盛出备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Bật lửa lớn, cho thìa dầu còn lại vào, xào hành tây và ớt chuông 1–2 phút.",
+        "zh": "开大火，倒入剩下的1汤匙油，下洋葱和甜椒翻炒1到2分钟。"
+      },
+      "timerSec": 90
+    },
+    {
+      "text": {
+        "vi": "Cho cơm vào xào 2 phút, đảo kiểu xúc từ dưới lên cho nóng đều, dùng sạn ấn vỡ các chỗ cơm vón.",
+        "zh": "倒入米饭翻炒2分钟，用铲子从底部往上翻，让米饭均匀受热，结块的地方用铲子压散。"
+      },
+      "timerSec": 120
+    },
+    {
+      "text": {
+        "vi": "Rưới bát trứng gia vị lên cơm, xào khoảng 1 phút đến khi hạt cơm nào cũng được áo trứng.",
+        "zh": "把调好味的蛋液淋在米饭上，翻炒约1分钟，让每粒米都裹上蛋液。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Cho đậu Hà Lan vào xào thêm 1 phút, rồi rắc muối, đường, tiêu và trộn đều. Thấy cơm bốc hơi là đã nóng đều.",
+        "zh": "加入青豆再炒1分钟，然后撒入盐、白糖和黑胡椒粉拌匀。米饭冒出热气就说明已经热透。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Nếu cơm trông khô, thêm một chút nước (hoặc nước dùng gà), rưới thẳng vào những chỗ còn vón. Cuối cùng trộn trứng chiên và hành lá vào rồi dọn ra.",
+        "zh": "米饭看起来发干的话，加一点清水或鸡汤，直接淋在还结块的地方。最后拌入炒好的鸡蛋和葱花，即可出锅。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cơm nguội để từ hôm trước khô hơn nên dễ tơi hạt. Nếu dùng cơm mới nấu, lúc nấu hãy cho ít nước hơn bình thường một chút.",
+      "zh": "隔夜饭水分少，更容易炒散。如果用现煮的米饭，煮饭时水要比平时少放一点。"
+    },
+    {
+      "vi": "Bột nghệ cho cơm màu vàng tự nhiên, giống màu cơm chiên ở các quán mà không cần phẩm màu.",
+      "zh": "姜黄粉能让米饭呈现自然的金黄色，和外卖炒饭的颜色差不多，但不用色素。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dùng cơm quá ướt hoặc nhão, cơm sẽ bết và không xào được.",
+      "zh": "米饭太湿太软，炒出来会糊成一团。"
+    },
+    {
+      "vi": "Bỏ qua bước xới tơi và bóp vỡ cơm vón, cơm sẽ còn từng cục đặc.",
+      "zh": "省掉拨松、压散这一步，炒饭里会留下一坨坨的饭团。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay. Cơm còn thừa để tủ lạnh, ăn trong 1 ngày và hâm thật nóng trước khi ăn.",
+    "zh": "最好趁热吃。剩下的需冷藏，1天内吃完，吃前彻底加热。"
+  },
+  "substitutions": [
+    {
+      "id": "cooked_rice",
+      "with": {
+        "vi": "Cơm mới nấu (nấu hơi ít nước), trải ra cho hết bốc hơi",
+        "zh": "现煮的米饭（少放点水），摊开晾到不冒热气"
+      }
+    },
+    {
+      "id": "water",
+      "with": {
+        "vi": "Nước dùng gà, chỉ một chút khi cơm khô",
+        "zh": "鸡汤，米饭发干时加一点"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 3,
+    "tired": 2,
+    "lonely": 1,
+    "homesick": 1,
+    "stressed": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Egg Fried Rice",
+    "publisher": "The Woks of Life (Bill Leung)",
+    "url": "https://thewoksoflife.com/egg-fried-rice/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "green"
+  ]
+}

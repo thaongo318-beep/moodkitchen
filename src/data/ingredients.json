@@ -1,0 +1,4914 @@
+[
+  {
+    "id": "egg",
+    "name": {
+      "vi": "Trứng gà",
+      "zh": "鸡蛋"
+    },
+    "aliases": [
+      "trung",
+      "egg",
+      "dan"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "allergens": [
+      "egg"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "milk",
+    "name": {
+      "vi": "Sữa tươi",
+      "zh": "牛奶"
+    },
+    "aliases": [
+      "sua",
+      "milk"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "yogurt",
+    "name": {
+      "vi": "Sữa chua không đường",
+      "zh": "无糖酸奶"
+    },
+    "aliases": [
+      "sua chua",
+      "yogurt",
+      "yaourt"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "cheddar",
+    "name": {
+      "vi": "Phô mai bào sợi",
+      "zh": "芝士碎"
+    },
+    "aliases": [
+      "pho mai",
+      "cheese",
+      "mozzarella",
+      "cheddar",
+      "奶酪"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "parmesan",
+    "name": {
+      "vi": "Phô mai Parmesan",
+      "zh": "帕玛森奶酪"
+    },
+    "aliases": [
+      "parmesan",
+      "pho mai"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "tomato",
+    "name": {
+      "vi": "Cà chua",
+      "zh": "西红柿"
+    },
+    "aliases": [
+      "ca chua",
+      "tomato",
+      "番茄"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "scallion",
+    "name": {
+      "vi": "Hành lá",
+      "zh": "小葱"
+    },
+    "aliases": [
+      "hanh la",
+      "hanh",
+      "scallion",
+      "green onion",
+      "葱"
+    ],
+    "count": {
+      "vi": "cây",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "onion",
+    "name": {
+      "vi": "Hành tây",
+      "zh": "洋葱"
+    },
+    "aliases": [
+      "hanh tay",
+      "onion"
+    ],
+    "count": {
+      "vi": "củ",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "shallot",
+    "name": {
+      "vi": "Hành tím",
+      "zh": "红葱头"
+    },
+    "aliases": [
+      "hanh tim",
+      "hanh kho",
+      "shallot"
+    ],
+    "count": {
+      "vi": "củ",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "garlic",
+    "name": {
+      "vi": "Tỏi",
+      "zh": "大蒜"
+    },
+    "aliases": [
+      "toi",
+      "garlic",
+      "蒜"
+    ],
+    "count": {
+      "vi": "tép",
+      "zh": "瓣"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "ginger",
+    "name": {
+      "vi": "Gừng",
+      "zh": "生姜"
+    },
+    "aliases": [
+      "gung",
+      "ginger",
+      "姜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "chili",
+    "name": {
+      "vi": "Ớt tươi",
+      "zh": "鲜辣椒"
+    },
+    "aliases": [
+      "ot",
+      "chili",
+      "辣椒",
+      "小米辣"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "cilantro",
+    "name": {
+      "vi": "Ngò rí (rau mùi)",
+      "zh": "香菜"
+    },
+    "aliases": [
+      "ngo",
+      "rau mui",
+      "cilantro",
+      "coriander"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "lettuce",
+    "name": {
+      "vi": "Xà lách",
+      "zh": "生菜"
+    },
+    "aliases": [
+      "xa lach",
+      "lettuce"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "mint_herbs",
+    "name": {
+      "vi": "Rau thơm (húng, tía tô)",
+      "zh": "越南香草（薄荷、紫苏）"
+    },
+    "aliases": [
+      "rau thom",
+      "hung",
+      "tia to",
+      "mint",
+      "薄荷",
+      "紫苏"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "thai_basil",
+    "name": {
+      "vi": "Lá húng quế",
+      "zh": "罗勒叶（九层塔）"
+    },
+    "aliases": [
+      "hung que",
+      "basil",
+      "九层塔",
+      "罗勒",
+      "打抛叶"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "cucumber",
+    "name": {
+      "vi": "Dưa leo",
+      "zh": "黄瓜"
+    },
+    "aliases": [
+      "dua leo",
+      "dua chuot",
+      "cucumber"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "parsley",
+    "name": {
+      "vi": "Ngò tây (mùi tây)",
+      "zh": "欧芹"
+    },
+    "aliases": [
+      "ngo tay",
+      "mui tay",
+      "parsley"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "kimchi",
+    "name": {
+      "vi": "Kim chi cải thảo",
+      "zh": "韩式辣白菜"
+    },
+    "aliases": [
+      "kim chi",
+      "kimchi",
+      "泡菜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "banana",
+    "name": {
+      "vi": "Chuối",
+      "zh": "香蕉"
+    },
+    "aliases": [
+      "chuoi",
+      "banana"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "根"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "lime",
+    "name": {
+      "vi": "Chanh",
+      "zh": "青柠"
+    },
+    "aliases": [
+      "chanh",
+      "lime",
+      "lemon",
+      "柠檬"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "chicken_thigh",
+    "name": {
+      "vi": "Đùi gà rút xương",
+      "zh": "去骨鸡腿肉"
+    },
+    "aliases": [
+      "ga",
+      "dui ga",
+      "thit ga",
+      "chicken",
+      "鸡肉",
+      "鸡腿"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "chicken_breast",
+    "name": {
+      "vi": "Ức gà",
+      "zh": "鸡胸肉"
+    },
+    "aliases": [
+      "ga",
+      "uc ga",
+      "thit ga",
+      "chicken",
+      "鸡肉"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "pork_belly",
+    "name": {
+      "vi": "Thịt ba chỉ",
+      "zh": "五花肉"
+    },
+    "aliases": [
+      "ba chi",
+      "thit heo",
+      "thit lon",
+      "pork",
+      "猪肉"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "shrimp",
+    "name": {
+      "vi": "Tôm tươi",
+      "zh": "鲜虾"
+    },
+    "aliases": [
+      "tom",
+      "shrimp",
+      "prawn",
+      "虾"
+    ],
+    "allergens": [
+      "crustacean"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "rice",
+    "name": {
+      "vi": "Gạo tẻ",
+      "zh": "大米"
+    },
+    "aliases": [
+      "gao",
+      "rice",
+      "米"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "cooked_rice",
+    "name": {
+      "vi": "Cơm trắng",
+      "zh": "米饭"
+    },
+    "aliases": [
+      "com",
+      "com nguoi",
+      "com trang",
+      "cooked rice",
+      "剩饭",
+      "隔夜饭"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "rice_paper",
+    "name": {
+      "vi": "Bánh tráng",
+      "zh": "越南米纸"
+    },
+    "aliases": [
+      "banh trang",
+      "rice paper",
+      "米纸"
+    ],
+    "count": {
+      "vi": "tờ",
+      "zh": "张"
+    },
+    "category": "grain"
+  },
+  {
+    "id": "rice_vermicelli",
+    "name": {
+      "vi": "Bún tươi",
+      "zh": "米线"
+    },
+    "aliases": [
+      "bun",
+      "vermicelli",
+      "米粉"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "spaghetti",
+    "name": {
+      "vi": "Mì Ý sợi dài",
+      "zh": "意大利面"
+    },
+    "aliases": [
+      "mi y",
+      "spaghetti",
+      "pasta",
+      "意面"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "oats",
+    "name": {
+      "vi": "Yến mạch cán dẹt",
+      "zh": "燕麦片"
+    },
+    "aliases": [
+      "yen mach",
+      "oats",
+      "燕麦"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "tortilla",
+    "name": {
+      "vi": "Bánh tortilla bột mì",
+      "zh": "墨西哥小麦薄饼"
+    },
+    "aliases": [
+      "tortilla",
+      "banh tortilla",
+      "卷饼",
+      "薄饼"
+    ],
+    "count": {
+      "vi": "cái",
+      "zh": "张"
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "tofu",
+    "name": {
+      "vi": "Đậu phụ non",
+      "zh": "嫩豆腐"
+    },
+    "aliases": [
+      "dau phu",
+      "dau hu",
+      "tofu",
+      "豆腐"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "salt",
+    "name": {
+      "vi": "Muối",
+      "zh": "盐"
+    },
+    "aliases": [
+      "muoi",
+      "salt"
+    ],
+    "staple": true,
+    "category": "seasoning"
+  },
+  {
+    "id": "sugar",
+    "name": {
+      "vi": "Đường",
+      "zh": "白糖"
+    },
+    "aliases": [
+      "duong",
+      "sugar",
+      "糖"
+    ],
+    "staple": true,
+    "category": "seasoning"
+  },
+  {
+    "id": "oil",
+    "name": {
+      "vi": "Dầu ăn",
+      "zh": "食用油"
+    },
+    "aliases": [
+      "dau an",
+      "oil",
+      "油"
+    ],
+    "staple": true,
+    "category": "seasoning"
+  },
+  {
+    "id": "black_pepper",
+    "name": {
+      "vi": "Tiêu xay",
+      "zh": "黑胡椒粉"
+    },
+    "aliases": [
+      "tieu",
+      "pepper",
+      "胡椒"
+    ],
+    "staple": true,
+    "category": "seasoning"
+  },
+  {
+    "id": "fish_sauce",
+    "name": {
+      "vi": "Nước mắm",
+      "zh": "鱼露"
+    },
+    "aliases": [
+      "nuoc mam",
+      "fish sauce"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "staple": true,
+    "category": "seasoning"
+  },
+  {
+    "id": "soy_sauce",
+    "name": {
+      "vi": "Xì dầu (nước tương)",
+      "zh": "生抽"
+    },
+    "aliases": [
+      "xi dau",
+      "nuoc tuong",
+      "soy sauce",
+      "酱油"
+    ],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "staple": true,
+    "category": "seasoning"
+  },
+  {
+    "id": "oyster_sauce",
+    "name": {
+      "vi": "Dầu hào",
+      "zh": "蚝油"
+    },
+    "aliases": [
+      "dau hao",
+      "oyster sauce"
+    ],
+    "allergens": [
+      "mollusc",
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "hoisin",
+    "name": {
+      "vi": "Tương đen (hoisin)",
+      "zh": "海鲜酱"
+    },
+    "aliases": [
+      "tuong den",
+      "hoisin"
+    ],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "peanut",
+    "name": {
+      "vi": "Đậu phộng rang",
+      "zh": "熟花生"
+    },
+    "aliases": [
+      "dau phong",
+      "lac",
+      "peanut",
+      "花生"
+    ],
+    "allergens": [
+      "peanut"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "mirin",
+    "name": {
+      "vi": "Rượu mirin",
+      "zh": "味醂"
+    },
+    "aliases": [
+      "mirin",
+      "味淋"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "dashi",
+    "name": {
+      "vi": "Nước dùng dashi",
+      "zh": "日式高汤"
+    },
+    "aliases": [
+      "dashi",
+      "高汤"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "gochugaru",
+    "name": {
+      "vi": "Ớt bột Hàn Quốc",
+      "zh": "韩式辣椒粉"
+    },
+    "aliases": [
+      "ot bot",
+      "gochugaru",
+      "辣椒粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "chili_flakes",
+    "name": {
+      "vi": "Ớt khô vụn",
+      "zh": "干辣椒碎"
+    },
+    "aliases": [
+      "ot kho",
+      "chili flakes",
+      "辣椒碎"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "olive_oil",
+    "name": {
+      "vi": "Dầu ô liu",
+      "zh": "橄榄油"
+    },
+    "aliases": [
+      "dau o liu",
+      "olive oil"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "honey",
+    "name": {
+      "vi": "Mật ong",
+      "zh": "蜂蜜"
+    },
+    "aliases": [
+      "mat ong",
+      "honey"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "firm_tofu",
+    "name": {
+      "vi": "Đậu phụ cứng",
+      "zh": "老豆腐"
+    },
+    "aliases": [
+      "dau phu",
+      "dau hu",
+      "tofu",
+      "豆腐",
+      "北豆腐"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "ground_pork",
+    "name": {
+      "vi": "Thịt heo xay",
+      "zh": "猪肉末"
+    },
+    "aliases": [
+      "thit xay",
+      "thit heo",
+      "thit lon",
+      "pork",
+      "肉末",
+      "猪肉"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "beef",
+    "name": {
+      "vi": "Thịt bò thăn",
+      "zh": "牛里脊肉"
+    },
+    "aliases": [
+      "bo",
+      "thit bo",
+      "beef",
+      "sirloin",
+      "牛肉",
+      "西冷"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "chicken_wings",
+    "name": {
+      "vi": "Cánh gà",
+      "zh": "鸡翅"
+    },
+    "aliases": [
+      "canh ga",
+      "ga",
+      "chicken wings",
+      "鸡翅中"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "fish",
+    "name": {
+      "vi": "Cá cắt khúc (cá basa, cá hồi)",
+      "zh": "鱼块（鲶鱼或三文鱼）"
+    },
+    "aliases": [
+      "ca",
+      "ca basa",
+      "ca hoi",
+      "ca loc",
+      "fish",
+      "鱼",
+      "三文鱼"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "water_spinach",
+    "name": {
+      "vi": "Rau muống",
+      "zh": "空心菜"
+    },
+    "aliases": [
+      "rau muong",
+      "water spinach",
+      "morning glory",
+      "通菜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "potato",
+    "name": {
+      "vi": "Khoai tây",
+      "zh": "土豆"
+    },
+    "aliases": [
+      "khoai tay",
+      "potato",
+      "马铃薯"
+    ],
+    "count": {
+      "vi": "củ",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "okra",
+    "name": {
+      "vi": "Đậu bắp",
+      "zh": "秋葵"
+    },
+    "aliases": [
+      "dau bap",
+      "okra"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "bean_sprouts",
+    "name": {
+      "vi": "Giá đỗ",
+      "zh": "绿豆芽"
+    },
+    "aliases": [
+      "gia",
+      "gia do",
+      "bean sprouts",
+      "豆芽"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "bell_pepper",
+    "name": {
+      "vi": "Ớt chuông đỏ",
+      "zh": "红甜椒"
+    },
+    "aliases": [
+      "ot chuong",
+      "bell pepper",
+      "彩椒",
+      "甜椒"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "spinach",
+    "name": {
+      "vi": "Cải bó xôi (rau chân vịt)",
+      "zh": "菠菜"
+    },
+    "aliases": [
+      "cai bo xoi",
+      "rau chan vit",
+      "spinach"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "cabbage",
+    "name": {
+      "vi": "Bắp cải",
+      "zh": "卷心菜"
+    },
+    "aliases": [
+      "bap cai",
+      "cabbage",
+      "包菜",
+      "圆白菜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "carrot",
+    "name": {
+      "vi": "Cà rốt",
+      "zh": "胡萝卜"
+    },
+    "aliases": [
+      "ca rot",
+      "carrot"
+    ],
+    "count": {
+      "vi": "củ",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "daikon",
+    "name": {
+      "vi": "Củ cải trắng",
+      "zh": "白萝卜"
+    },
+    "aliases": [
+      "cu cai",
+      "daikon",
+      "radish",
+      "萝卜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "canned_tomato",
+    "name": {
+      "vi": "Cà chua đóng hộp",
+      "zh": "番茄罐头"
+    },
+    "aliases": [
+      "ca chua hop",
+      "canned tomato",
+      "罐头番茄"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "pandan",
+    "name": {
+      "vi": "Lá dứa",
+      "zh": "斑斓叶"
+    },
+    "aliases": [
+      "la dua",
+      "pandan",
+      "香兰叶"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "apple",
+    "name": {
+      "vi": "Táo",
+      "zh": "苹果"
+    },
+    "aliases": [
+      "tao",
+      "apple"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "wheat_noodles",
+    "name": {
+      "vi": "Mì sợi trắng",
+      "zh": "面条"
+    },
+    "aliases": [
+      "mi",
+      "mi soi",
+      "noodles",
+      "挂面",
+      "鲜面条"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "tapioca_pearls",
+    "name": {
+      "vi": "Bột báng (hạt trân châu nhỏ)",
+      "zh": "小西米"
+    },
+    "aliases": [
+      "bot bang",
+      "tran chau",
+      "tapioca",
+      "西米"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "bread",
+    "name": {
+      "vi": "Bánh mì",
+      "zh": "面包"
+    },
+    "aliases": [
+      "banh mi",
+      "bread",
+      "吐司"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "butter",
+    "name": {
+      "vi": "Bơ lạt",
+      "zh": "无盐黄油"
+    },
+    "aliases": [
+      "bo",
+      "butter",
+      "黄油"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "condensed_milk",
+    "name": {
+      "vi": "Sữa đặc",
+      "zh": "炼乳"
+    },
+    "aliases": [
+      "sua dac",
+      "condensed milk"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "coconut_cream",
+    "name": {
+      "vi": "Nước cốt dừa",
+      "zh": "椰浆"
+    },
+    "aliases": [
+      "nuoc cot dua",
+      "coconut cream",
+      "coconut milk",
+      "椰奶"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "coconut_water",
+    "name": {
+      "vi": "Nước dừa",
+      "zh": "椰子水"
+    },
+    "aliases": [
+      "nuoc dua",
+      "coconut water",
+      "coco",
+      "椰汁"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "cola",
+    "name": {
+      "vi": "Nước ngọt cola",
+      "zh": "可乐"
+    },
+    "aliases": [
+      "coca",
+      "cola",
+      "pepsi",
+      "可口可乐"
+    ],
+    "count": {
+      "vi": "lon",
+      "zh": "罐"
+    },
+    "category": "other"
+  },
+  {
+    "id": "coffee",
+    "name": {
+      "vi": "Cà phê xay",
+      "zh": "咖啡粉"
+    },
+    "aliases": [
+      "ca phe",
+      "coffee",
+      "咖啡"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "ice",
+    "name": {
+      "vi": "Đá viên",
+      "zh": "冰块"
+    },
+    "aliases": [
+      "da",
+      "ice"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "chicken_stock",
+    "name": {
+      "vi": "Nước dùng gà",
+      "zh": "鸡汤"
+    },
+    "aliases": [
+      "nuoc dung",
+      "nuoc ham",
+      "stock",
+      "broth",
+      "高汤"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "kombu",
+    "name": {
+      "vi": "Tảo bẹ kombu",
+      "zh": "昆布"
+    },
+    "aliases": [
+      "kombu",
+      "tao be",
+      "海带"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "katsuobushi",
+    "name": {
+      "vi": "Cá ngừ bào khô",
+      "zh": "木鱼花"
+    },
+    "aliases": [
+      "ca bao",
+      "bonito",
+      "katsuobushi",
+      "柴鱼片"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "wakame",
+    "name": {
+      "vi": "Rong biển wakame khô",
+      "zh": "干裙带菜"
+    },
+    "aliases": [
+      "rong bien",
+      "wakame",
+      "海带芽"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "miso",
+    "name": {
+      "vi": "Tương miso",
+      "zh": "味噌"
+    },
+    "aliases": [
+      "miso",
+      "tuong miso",
+      "味增"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "doubanjiang",
+    "name": {
+      "vi": "Tương đậu cay Tứ Xuyên",
+      "zh": "郫县豆瓣酱"
+    },
+    "aliases": [
+      "tuong dau",
+      "doubanjiang",
+      "bean sauce",
+      "豆瓣酱"
+    ],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "sichuan_pepper",
+    "name": {
+      "vi": "Hoa tiêu Tứ Xuyên",
+      "zh": "花椒"
+    },
+    "aliases": [
+      "hoa tieu",
+      "sichuan pepper",
+      "花椒粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "dried_chili",
+    "name": {
+      "vi": "Ớt khô nguyên quả",
+      "zh": "干辣椒"
+    },
+    "aliases": [
+      "ot kho",
+      "dried chili",
+      "干辣椒段"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "seasoning"
+  },
+  {
+    "id": "white_pepper",
+    "name": {
+      "vi": "Tiêu trắng xay",
+      "zh": "白胡椒粉"
+    },
+    "aliases": [
+      "tieu trang",
+      "white pepper"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "sesame_oil",
+    "name": {
+      "vi": "Dầu mè",
+      "zh": "香油"
+    },
+    "aliases": [
+      "dau me",
+      "sesame oil",
+      "芝麻油",
+      "麻油"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "sesame_seeds",
+    "name": {
+      "vi": "Mè rang",
+      "zh": "熟芝麻"
+    },
+    "aliases": [
+      "me",
+      "vung",
+      "sesame",
+      "芝麻"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "shaoxing_wine",
+    "name": {
+      "vi": "Rượu Thiệu Hưng",
+      "zh": "绍兴料酒"
+    },
+    "aliases": [
+      "ruou thieu hung",
+      "shaoxing",
+      "cooking wine",
+      "料酒",
+      "黄酒"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "dark_soy_sauce",
+    "name": {
+      "vi": "Xì dầu đen (nước tương đậm màu)",
+      "zh": "老抽"
+    },
+    "aliases": [
+      "xi dau den",
+      "dark soy",
+      "老抽酱油"
+    ],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "black_vinegar",
+    "name": {
+      "vi": "Giấm đen",
+      "zh": "陈醋"
+    },
+    "aliases": [
+      "giam den",
+      "black vinegar",
+      "香醋",
+      "醋"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "rice_vinegar",
+    "name": {
+      "vi": "Giấm gạo",
+      "zh": "米醋"
+    },
+    "aliases": [
+      "giam",
+      "giam gao",
+      "rice vinegar",
+      "白醋",
+      "醋"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "cornstarch",
+    "name": {
+      "vi": "Bột bắp",
+      "zh": "玉米淀粉"
+    },
+    "aliases": [
+      "bot bap",
+      "bot nang",
+      "cornstarch",
+      "淀粉",
+      "生粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "tomato_paste",
+    "name": {
+      "vi": "Cà chua cô đặc",
+      "zh": "番茄膏"
+    },
+    "aliases": [
+      "ca chua co dac",
+      "tomato paste",
+      "tomato puree",
+      "番茄酱"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "caramel_sauce",
+    "name": {
+      "vi": "Nước màu (đường thắng)",
+      "zh": "越南焦糖色酱"
+    },
+    "aliases": [
+      "nuoc mau",
+      "caramel",
+      "焦糖"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "tamarind",
+    "name": {
+      "vi": "Me chua",
+      "zh": "罗望子（酸角）"
+    },
+    "aliases": [
+      "me",
+      "tamarind",
+      "酸角"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "chicken_bouillon",
+    "name": {
+      "vi": "Hạt nêm gà",
+      "zh": "鸡精"
+    },
+    "aliases": [
+      "hat nem",
+      "bouillon",
+      "鸡粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "paprika",
+    "name": {
+      "vi": "Ớt bột paprika",
+      "zh": "红椒粉"
+    },
+    "aliases": [
+      "paprika",
+      "ot bot",
+      "烟熏红椒粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "cumin",
+    "name": {
+      "vi": "Bột thì là Ai Cập (cumin)",
+      "zh": "孜然粉"
+    },
+    "aliases": [
+      "cumin",
+      "thi la",
+      "孜然"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "mixed_herbs",
+    "name": {
+      "vi": "Lá thơm khô tổng hợp",
+      "zh": "混合干香草"
+    },
+    "aliases": [
+      "herbs",
+      "la thom kho",
+      "oregano",
+      "香草"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "cinnamon",
+    "name": {
+      "vi": "Quế",
+      "zh": "肉桂"
+    },
+    "aliases": [
+      "que",
+      "cinnamon",
+      "桂皮"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "orange_peel",
+    "name": {
+      "vi": "Vỏ quýt khô",
+      "zh": "陈皮"
+    },
+    "aliases": [
+      "vo quyt",
+      "tran bi",
+      "orange peel"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "baking_powder",
+    "name": {
+      "vi": "Bột nở (baking powder)",
+      "zh": "泡打粉"
+    },
+    "aliases": [
+      "bot no",
+      "baking powder"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "sriracha",
+    "name": {
+      "vi": "Tương ớt sriracha",
+      "zh": "是拉差辣椒酱"
+    },
+    "aliases": [
+      "tuong ot",
+      "sriracha",
+      "辣椒酱"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "pork_ribs",
+    "name": {
+      "vi": "Sườn non heo",
+      "zh": "猪小排"
+    },
+    "aliases": [
+      "suon",
+      "suon non",
+      "ribs",
+      "排骨"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "fried_tofu",
+    "name": {
+      "vi": "Đậu phụ chiên sẵn",
+      "zh": "炸豆腐"
+    },
+    "aliases": [
+      "dau hu chien",
+      "dau phu ran",
+      "fried tofu",
+      "油豆腐"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "pumpkin",
+    "name": {
+      "vi": "Bí đỏ",
+      "zh": "南瓜"
+    },
+    "aliases": [
+      "bi do",
+      "bi ngo",
+      "pumpkin"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "wood_ear",
+    "name": {
+      "vi": "Nấm mèo (mộc nhĩ) khô",
+      "zh": "干木耳"
+    },
+    "aliases": [
+      "nam meo",
+      "moc nhi",
+      "wood ear",
+      "木耳"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "glass_noodles",
+    "name": {
+      "vi": "Miến (bún tàu)",
+      "zh": "粉丝"
+    },
+    "aliases": [
+      "mien",
+      "bun tau",
+      "glass noodles",
+      "vermicelli"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "chili_sauce",
+    "name": {
+      "vi": "Tương ớt",
+      "zh": "越南辣椒酱"
+    },
+    "aliases": [
+      "tuong ot",
+      "chili sauce",
+      "辣椒酱"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "tapioca_starch",
+    "name": {
+      "vi": "Bột năng",
+      "zh": "木薯淀粉"
+    },
+    "aliases": [
+      "bot nang",
+      "tapioca starch",
+      "淀粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "annatto_oil",
+    "name": {
+      "vi": "Dầu điều",
+      "zh": "胭脂树籽油"
+    },
+    "aliases": [
+      "dau dieu",
+      "dau mau dieu",
+      "annatto"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "garlic_powder",
+    "name": {
+      "vi": "Bột tỏi",
+      "zh": "蒜粉"
+    },
+    "aliases": [
+      "bot toi",
+      "garlic powder"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "msg",
+    "name": {
+      "vi": "Bột ngọt (mì chính)",
+      "zh": "味精"
+    },
+    "aliases": [
+      "bot ngot",
+      "mi chinh",
+      "msg"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "water",
+    "name": {
+      "vi": "Nước lọc",
+      "zh": "清水"
+    },
+    "aliases": [
+      "nuoc",
+      "water",
+      "水"
+    ],
+    "staple": true,
+    "category": "other"
+  },
+  {
+    "id": "katuk",
+    "name": {
+      "vi": "Rau ngót",
+      "zh": "守宫木（树仔菜）"
+    },
+    "aliases": [
+      "rau ngot",
+      "katuk",
+      "sweet leaf",
+      "守宫木",
+      "树仔菜",
+      "天绿香"
+    ],
+    "count": {
+      "vi": "bó",
+      "zh": "把"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "luffa",
+    "name": {
+      "vi": "Mướp hương",
+      "zh": "丝瓜"
+    },
+    "aliases": [
+      "muop",
+      "muop huong",
+      "luffa",
+      "sponge gourd"
+    ],
+    "count": {
+      "vi": "trái",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "green_beans",
+    "name": {
+      "vi": "Đậu que (đậu cô ve)",
+      "zh": "四季豆"
+    },
+    "aliases": [
+      "dau que",
+      "dau co ve",
+      "dau cove",
+      "green beans",
+      "豆角",
+      "芸豆"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "celery",
+    "name": {
+      "vi": "Cần tây",
+      "zh": "西芹"
+    },
+    "aliases": [
+      "can tay",
+      "celery",
+      "芹菜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "vn_coriander",
+    "name": {
+      "vi": "Rau răm",
+      "zh": "越南香菜（叻沙叶）"
+    },
+    "aliases": [
+      "rau ram",
+      "vietnamese coriander",
+      "laksa leaf",
+      "叻沙叶"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "pomfret",
+    "name": {
+      "vi": "Cá chim",
+      "zh": "鲳鱼"
+    },
+    "aliases": [
+      "ca chim",
+      "pomfret",
+      "平鱼",
+      "白鲳"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "cuttlefish",
+    "name": {
+      "vi": "Mực nang",
+      "zh": "墨鱼"
+    },
+    "aliases": [
+      "muc",
+      "muc nang",
+      "cuttlefish",
+      "squid",
+      "乌贼",
+      "鱿鱼"
+    ],
+    "allergens": [
+      "mollusc"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "chicken_leg",
+    "name": {
+      "vi": "Đùi gà góc tư",
+      "zh": "鸡全腿"
+    },
+    "aliases": [
+      "dui ga",
+      "dui ga goc tu",
+      "ga",
+      "chicken leg",
+      "chicken quarter",
+      "鸡腿",
+      "鸡肉"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "chili_powder",
+    "name": {
+      "vi": "Ớt bột",
+      "zh": "辣椒粉"
+    },
+    "aliases": [
+      "ot bot",
+      "chili powder",
+      "辣椒面"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "pork_lean",
+    "name": {
+      "vi": "Thịt heo nạc (thăn hoặc nạc vai)",
+      "zh": "猪瘦肉（里脊或梅花肉）"
+    },
+    "aliases": [
+      "thit nac",
+      "thit heo",
+      "thit lon",
+      "than heo",
+      "nac vai",
+      "pork loin",
+      "pork shoulder",
+      "pork",
+      "猪肉",
+      "里脊",
+      "瘦肉"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "celtuce",
+    "name": {
+      "vi": "Rau diếp thân (xà lách thân)",
+      "zh": "莴笋"
+    },
+    "aliases": [
+      "rau diep than",
+      "xa lach than",
+      "celtuce",
+      "stem lettuce",
+      "莴苣"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "eggplant",
+    "name": {
+      "vi": "Cà tím",
+      "zh": "茄子"
+    },
+    "aliases": [
+      "ca tim",
+      "eggplant",
+      "aubergine",
+      "长茄子"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "green_chili_pepper",
+    "name": {
+      "vi": "Ớt xanh dài (ớt sừng xanh)",
+      "zh": "青椒（尖椒）"
+    },
+    "aliases": [
+      "ot xanh",
+      "ot sung",
+      "green pepper",
+      "green chili",
+      "青椒",
+      "尖椒",
+      "螺丝椒"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "broccoli",
+    "name": {
+      "vi": "Bông cải xanh (súp lơ xanh)",
+      "zh": "西兰花"
+    },
+    "aliases": [
+      "bong cai xanh",
+      "sup lo xanh",
+      "broccoli",
+      "西蓝花"
+    ],
+    "count": {
+      "vi": "cây",
+      "zh": "颗"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "leek_scallion",
+    "name": {
+      "vi": "Hành boa-rô (hành to)",
+      "zh": "大葱"
+    },
+    "aliases": [
+      "hanh boa ro",
+      "hanh baro",
+      "toi tay",
+      "leek",
+      "chinese scallion",
+      "welsh onion",
+      "京葱",
+      "葱"
+    ],
+    "count": {
+      "vi": "cây",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "red_radish",
+    "name": {
+      "vi": "Củ cải đỏ nhỏ",
+      "zh": "樱桃萝卜"
+    },
+    "aliases": [
+      "cu cai do",
+      "radish",
+      "red radish",
+      "小红萝卜",
+      "水萝卜"
+    ],
+    "count": {
+      "vi": "củ",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "edamame",
+    "name": {
+      "vi": "Đậu nành non (edamame)",
+      "zh": "毛豆"
+    },
+    "aliases": [
+      "dau nanh non",
+      "edamame",
+      "毛豆米"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "century_egg",
+    "name": {
+      "vi": "Trứng bắc thảo",
+      "zh": "皮蛋"
+    },
+    "aliases": [
+      "trung bac thao",
+      "century egg",
+      "preserved egg",
+      "松花蛋"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "allergens": [
+      "egg"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "millet",
+    "name": {
+      "vi": "Hạt kê",
+      "zh": "小米"
+    },
+    "aliases": [
+      "hat ke",
+      "ke",
+      "millet",
+      "黄小米"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "adzuki_beans",
+    "name": {
+      "vi": "Đậu đỏ hạt nhỏ",
+      "zh": "红豆"
+    },
+    "aliases": [
+      "dau do",
+      "adzuki",
+      "azuki",
+      "red bean",
+      "赤小豆",
+      "红小豆"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "yellow_bean_paste",
+    "name": {
+      "vi": "Tương đậu nành (tương hột)",
+      "zh": "黄豆酱"
+    },
+    "aliases": [
+      "tuong hot",
+      "tuong dau nanh",
+      "yellow bean paste",
+      "soybean paste",
+      "大酱",
+      "豆酱"
+    ],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "sweet_bean_sauce",
+    "name": {
+      "vi": "Tương ngọt (tương bột mì)",
+      "zh": "甜面酱"
+    },
+    "aliases": [
+      "tuong ngot",
+      "sweet bean sauce",
+      "sweet flour sauce",
+      "tianmianjiang",
+      "甜酱"
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "star_anise",
+    "name": {
+      "vi": "Hoa hồi (đại hồi)",
+      "zh": "八角"
+    },
+    "aliases": [
+      "hoa hoi",
+      "dai hoi",
+      "star anise",
+      "大料",
+      "八角茴香"
+    ],
+    "count": {
+      "vi": "bông",
+      "zh": "颗"
+    },
+    "category": "seasoning"
+  },
+  {
+    "id": "brown_sugar",
+    "name": {
+      "vi": "Đường nâu",
+      "zh": "红糖"
+    },
+    "aliases": [
+      "duong nau",
+      "duong den",
+      "brown sugar",
+      "黑糖"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "chili_oil",
+    "name": {
+      "vi": "Dầu ớt",
+      "zh": "红油"
+    },
+    "aliases": [
+      "dau ot",
+      "chili oil",
+      "chilli oil",
+      "辣椒油",
+      "油泼辣子"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "sichuan_pepper_oil",
+    "name": {
+      "vi": "Dầu hoa tiêu",
+      "zh": "花椒油"
+    },
+    "aliases": [
+      "dau hoa tieu",
+      "sichuan pepper oil",
+      "prickly ash oil"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "nori",
+    "name": {
+      "vi": "Rong biển lá (nori)",
+      "zh": "海苔"
+    },
+    "aliases": [
+      "rong bien",
+      "rong bien la",
+      "nori",
+      "gim",
+      "laver",
+      "紫菜",
+      "海苔片"
+    ],
+    "count": {
+      "vi": "tờ",
+      "zh": "张"
+    },
+    "category": "other"
+  },
+  {
+    "id": "canned_tuna",
+    "name": {
+      "vi": "Cá ngừ đóng hộp",
+      "zh": "金枪鱼罐头"
+    },
+    "aliases": [
+      "ca ngu",
+      "ca ngu hop",
+      "tuna",
+      "canned tuna",
+      "金枪鱼",
+      "吞拿鱼"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "mayonnaise",
+    "name": {
+      "vi": "Sốt mayonnaise",
+      "zh": "蛋黄酱"
+    },
+    "aliases": [
+      "mayonnaise",
+      "mayo",
+      "sot mayonnaise",
+      "kewpie",
+      "沙拉酱",
+      "美乃滋"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "yakisoba_noodles",
+    "name": {
+      "vi": "Mì yakisoba hấp sẵn",
+      "zh": "日式炒面面条（预蒸）"
+    },
+    "aliases": [
+      "mi yakisoba",
+      "mi hap",
+      "yakisoba noodles",
+      "steamed noodles",
+      "炒面面条",
+      "蒸面"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "shiitake",
+    "name": {
+      "vi": "Nấm hương tươi (shiitake)",
+      "zh": "鲜香菇"
+    },
+    "aliases": [
+      "nam huong",
+      "nam dong co",
+      "shiitake",
+      "mushroom",
+      "香菇"
+    ],
+    "count": {
+      "vi": "cái",
+      "zh": "朵"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "worcestershire",
+    "name": {
+      "vi": "Sốt Worcestershire",
+      "zh": "伍斯特酱（辣酱油）"
+    },
+    "aliases": [
+      "worcestershire",
+      "sot worcestershire",
+      "lea perrins",
+      "辣酱油",
+      "喼汁"
+    ],
+    "allergens": [
+      "fish",
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "ketchup",
+    "name": {
+      "vi": "Tương cà (ketchup)",
+      "zh": "番茄沙司"
+    },
+    "aliases": [
+      "tuong ca",
+      "ketchup",
+      "sot ca chua",
+      "番茄酱"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "aonori",
+    "name": {
+      "vi": "Bột rong biển xanh (aonori)",
+      "zh": "青海苔粉"
+    },
+    "aliases": [
+      "aonori",
+      "rong bien xanh",
+      "green seaweed",
+      "海苔粉"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "beni_shoga",
+    "name": {
+      "vi": "Gừng đỏ ngâm kiểu Nhật (beni shoga)",
+      "zh": "日式红姜丝"
+    },
+    "aliases": [
+      "gung do",
+      "gung ngam",
+      "beni shoga",
+      "pickled ginger",
+      "红姜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "tteok",
+    "name": {
+      "vi": "Bánh gạo Hàn Quốc (tteok)",
+      "zh": "韩式年糕条"
+    },
+    "aliases": [
+      "banh gao",
+      "banh gao han quoc",
+      "tteok",
+      "rice cake",
+      "年糕"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "dried_anchovy",
+    "name": {
+      "vi": "Cá cơm khô loại lớn",
+      "zh": "小鱼干（鳀鱼干）"
+    },
+    "aliases": [
+      "ca com kho",
+      "ca com",
+      "dried anchovy",
+      "myeolchi",
+      "小鱼干"
+    ],
+    "count": {
+      "vi": "con",
+      "zh": "条"
+    },
+    "allergens": [
+      "fish"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "gochujang",
+    "name": {
+      "vi": "Tương ớt Hàn Quốc (gochujang)",
+      "zh": "韩式辣酱"
+    },
+    "aliases": [
+      "gochujang",
+      "tuong ot han",
+      "tuong ot han quoc",
+      "辣椒酱",
+      "苦椒酱"
+    ],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "fish_cake",
+    "name": {
+      "vi": "Chả cá Hàn Quốc (eomuk)",
+      "zh": "韩式鱼饼"
+    },
+    "aliases": [
+      "cha ca",
+      "cha ca han quoc",
+      "eomuk",
+      "odeng",
+      "fish cake",
+      "鱼饼",
+      "甜不辣"
+    ],
+    "allergens": [
+      "fish",
+      "gluten"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "lemongrass",
+    "name": {
+      "vi": "Sả",
+      "zh": "香茅"
+    },
+    "aliases": [
+      "sa",
+      "cay sa",
+      "lemongrass",
+      "香茅草"
+    ],
+    "count": {
+      "vi": "cây",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "makrut_lime_leaf",
+    "name": {
+      "vi": "Lá chanh Thái (lá chúc)",
+      "zh": "泰国青柠叶"
+    },
+    "aliases": [
+      "la chanh",
+      "la chuc",
+      "kaffir lime leaf",
+      "makrut lime leaf",
+      "lime leaves",
+      "卡菲尔酸柑叶",
+      "柠檬叶"
+    ],
+    "count": {
+      "vi": "lá",
+      "zh": "片"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "galangal",
+    "name": {
+      "vi": "Riềng",
+      "zh": "南姜"
+    },
+    "aliases": [
+      "rieng",
+      "galangal",
+      "高良姜"
+    ],
+    "count": {
+      "vi": "lát",
+      "zh": "片"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "oyster_mushroom",
+    "name": {
+      "vi": "Nấm bào ngư",
+      "zh": "平菇"
+    },
+    "aliases": [
+      "nam bao ngu",
+      "nam so",
+      "oyster mushroom",
+      "mushroom",
+      "蘑菇"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "nam_prik_pao",
+    "name": {
+      "vi": "Sa tế ớt Thái (nam prik pao)",
+      "zh": "泰式辣椒膏"
+    },
+    "aliases": [
+      "nam prik pao",
+      "sa te thai",
+      "thai chili paste",
+      "chili jam",
+      "泰国辣椒酱"
+    ],
+    "allergens": [
+      "crustacean",
+      "fish"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "guanciale",
+    "name": {
+      "vi": "Thịt má heo muối kiểu Ý (guanciale)",
+      "zh": "意式风干猪颊肉"
+    },
+    "aliases": [
+      "guanciale",
+      "pancetta",
+      "bacon",
+      "thit xong khoi",
+      "thit muoi",
+      "培根",
+      "意式培根"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "chickpeas",
+    "name": {
+      "vi": "Đậu gà đóng hộp",
+      "zh": "鹰嘴豆罐头"
+    },
+    "aliases": [
+      "dau ga",
+      "dau ga hop",
+      "chickpeas",
+      "garbanzo",
+      "chana",
+      "鹰嘴豆"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "tomato_sauce",
+    "name": {
+      "vi": "Sốt cà chua xay đóng hộp",
+      "zh": "罐装番茄酱汁"
+    },
+    "aliases": [
+      "sot ca chua",
+      "tomato sauce",
+      "passata",
+      "番茄酱汁",
+      "番茄泥"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "curry_powder",
+    "name": {
+      "vi": "Bột cà ri",
+      "zh": "咖喱粉"
+    },
+    "aliases": [
+      "bot ca ri",
+      "ca ri",
+      "curry powder",
+      "curry",
+      "咖喱"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "mango",
+    "name": {
+      "vi": "Xoài chín",
+      "zh": "芒果"
+    },
+    "aliases": [
+      "xoai",
+      "xoai chin",
+      "mango"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "cardamom",
+    "name": {
+      "vi": "Bột bạch đậu khấu",
+      "zh": "小豆蔻粉"
+    },
+    "aliases": [
+      "bach dau khau",
+      "cardamom",
+      "豆蔻",
+      "小豆蔻"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "avocado",
+    "name": {
+      "vi": "Quả bơ",
+      "zh": "牛油果"
+    },
+    "aliases": [
+      "bo",
+      "qua bo",
+      "trai bo",
+      "avocado",
+      "鳄梨"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "tortilla_chips",
+    "name": {
+      "vi": "Bánh snack ngô (tortilla chips)",
+      "zh": "玉米片"
+    },
+    "aliases": [
+      "snack ngo",
+      "banh ngo",
+      "tortilla chips",
+      "nachos",
+      "玉米脆片"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "mozzarella",
+    "name": {
+      "vi": "Phô mai mozzarella",
+      "zh": "马苏里拉奶酪"
+    },
+    "aliases": [
+      "pho mai",
+      "mozzarella",
+      "cheese",
+      "马苏里拉",
+      "芝士"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "anchovy_fillet",
+    "name": {
+      "vi": "Cá cơm ngâm dầu đóng hộp (anchovy)",
+      "zh": "油浸凤尾鱼"
+    },
+    "aliases": [
+      "ca com hop",
+      "anchovy",
+      "anchovies",
+      "凤尾鱼",
+      "鳀鱼"
+    ],
+    "count": {
+      "vi": "miếng",
+      "zh": "条"
+    },
+    "allergens": [
+      "fish"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "white_wine_vinegar",
+    "name": {
+      "vi": "Giấm rượu vang trắng",
+      "zh": "白葡萄酒醋"
+    },
+    "aliases": [
+      "giam",
+      "giam ruou vang",
+      "white wine vinegar",
+      "vinegar",
+      "醋"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "turmeric",
+    "name": {
+      "vi": "Bột nghệ",
+      "zh": "姜黄粉"
+    },
+    "aliases": [
+      "bot nghe",
+      "nghe",
+      "turmeric",
+      "姜黄"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "green_peas",
+    "name": {
+      "vi": "Đậu Hà Lan hạt",
+      "zh": "青豆（豌豆粒）"
+    },
+    "aliases": [
+      "dau ha lan",
+      "dau hoa lan",
+      "peas",
+      "green peas",
+      "frozen peas",
+      "青豆",
+      "豌豆"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "whole_chicken",
+    "name": {
+      "vi": "Gà nguyên con",
+      "zh": "整鸡"
+    },
+    "aliases": [
+      "ga nguyen con",
+      "ga",
+      "whole chicken",
+      "chicken",
+      "整只鸡",
+      "鸡"
+    ],
+    "count": {
+      "vi": "con",
+      "zh": "只"
+    },
+    "category": "meat"
+  },
+  {
+    "id": "garlic_chives",
+    "name": {
+      "vi": "Lá hẹ",
+      "zh": "韭菜"
+    },
+    "aliases": [
+      "he",
+      "la he",
+      "garlic chives",
+      "chives",
+      "韭菜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "peanut_butter",
+    "name": {
+      "vi": "Bơ đậu phộng",
+      "zh": "花生酱"
+    },
+    "aliases": [
+      "bo dau phong",
+      "bo lac",
+      "peanut butter",
+      "花生酱"
+    ],
+    "allergens": [
+      "peanut"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "sake",
+    "name": {
+      "vi": "Rượu sake nấu ăn",
+      "zh": "日本清酒"
+    },
+    "aliases": [
+      "sake",
+      "ruou sake",
+      "cooking sake",
+      "清酒",
+      "日本料酒"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "shichimi",
+    "name": {
+      "vi": "Bột ớt bảy vị Nhật (shichimi)",
+      "zh": "七味粉"
+    },
+    "aliases": [
+      "shichimi",
+      "shichimi togarashi",
+      "togarashi",
+      "ot bot nhat",
+      "七味唐辛子"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "chia_seeds",
+    "name": {
+      "vi": "Hạt chia",
+      "zh": "奇亚籽"
+    },
+    "aliases": [
+      "hat chia",
+      "chia",
+      "chia seeds",
+      "奇亚籽"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "holy_basil",
+    "name": {
+      "vi": "Lá húng thánh (kra pao)",
+      "zh": "打抛叶（圣罗勒）"
+    },
+    "aliases": [
+      "hung thanh",
+      "kra pao",
+      "kaprao",
+      "gaprao",
+      "holy basil",
+      "圣罗勒",
+      "打抛叶"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "spur_chili",
+    "name": {
+      "vi": "Ớt sừng đỏ",
+      "zh": "长红椒"
+    },
+    "aliases": [
+      "ot sung",
+      "ot sung trau",
+      "spur chili",
+      "mild red chili",
+      "prik chee fa",
+      "长辣椒",
+      "大红椒"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "squid",
+    "name": {
+      "vi": "Mực ống",
+      "zh": "鱿鱼"
+    },
+    "aliases": [
+      "muc",
+      "muc ong",
+      "muc la",
+      "squid",
+      "calamari",
+      "鲜鱿鱼"
+    ],
+    "allergens": [
+      "mollusc"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "pineapple",
+    "name": {
+      "vi": "Thơm (dứa)",
+      "zh": "菠萝"
+    },
+    "aliases": [
+      "thom",
+      "dua",
+      "trai thom",
+      "pineapple",
+      "凤梨"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "chayote",
+    "name": {
+      "vi": "Su su",
+      "zh": "佛手瓜"
+    },
+    "aliases": [
+      "su su",
+      "chayote",
+      "合掌瓜",
+      "洋丝瓜"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "bok_choy",
+    "name": {
+      "vi": "Cải thìa",
+      "zh": "小油菜（上海青）"
+    },
+    "aliases": [
+      "cai thia",
+      "cai be trang",
+      "bok choy",
+      "pak choi",
+      "上海青",
+      "青菜",
+      "小白菜"
+    ],
+    "count": {
+      "vi": "cây",
+      "zh": "棵"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "garland_chrysanthemum",
+    "name": {
+      "vi": "Cải cúc (tần ô)",
+      "zh": "茼蒿"
+    },
+    "aliases": [
+      "cai cuc",
+      "tan o",
+      "rau cai cuc",
+      "garland chrysanthemum",
+      "shungiku",
+      "crown daisy",
+      "蒿子秆"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "aloe_vera",
+    "name": {
+      "vi": "Nha đam (lô hội)",
+      "zh": "芦荟"
+    },
+    "aliases": [
+      "nha dam",
+      "lo hoi",
+      "aloe",
+      "aloe vera",
+      "芦荟肉"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "chinese_sausage",
+    "name": {
+      "vi": "Lạp xưởng",
+      "zh": "广式腊肠"
+    },
+    "aliases": [
+      "lap xuong",
+      "lap xuong tuoi",
+      "chinese sausage",
+      "lap cheong",
+      "腊肠",
+      "香肠"
+    ],
+    "count": {
+      "vi": "cây",
+      "zh": "根"
+    },
+    "category": "meat"
+  },
+  {
+    "id": "egg_noodles",
+    "name": {
+      "vi": "Mì trứng",
+      "zh": "鸡蛋面"
+    },
+    "aliases": [
+      "mi trung",
+      "mi vat",
+      "egg noodles",
+      "蛋面",
+      "面饼"
+    ],
+    "count": {
+      "vi": "vắt",
+      "zh": "团"
+    },
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "mam_nem",
+    "name": {
+      "vi": "Mắm nêm",
+      "zh": "越南发酵鱼酱（鳀鱼酱）"
+    },
+    "aliases": [
+      "mam nem",
+      "fermented anchovy sauce",
+      "anchovy dipping sauce",
+      "鱼酱",
+      "鳀鱼酱"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "pork_shoulder",
+    "name": {
+      "vi": "Thịt nạc vai heo",
+      "zh": "猪梅花肉"
+    },
+    "aliases": [
+      "nac vai",
+      "thit nac vai",
+      "thit heo",
+      "thit lon",
+      "pork shoulder",
+      "pork butt",
+      "猪肩肉",
+      "猪肉"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "pork_chop",
+    "name": {
+      "vi": "Sườn cốt lết",
+      "zh": "带骨猪排"
+    },
+    "aliases": [
+      "suon cot let",
+      "cot let",
+      "suon",
+      "pork chop",
+      "猪排",
+      "猪大排"
+    ],
+    "count": {
+      "vi": "miếng",
+      "zh": "块"
+    },
+    "category": "meat"
+  },
+  {
+    "id": "beef_chuck",
+    "name": {
+      "vi": "Thịt bò nạc vai",
+      "zh": "牛肩肉"
+    },
+    "aliases": [
+      "bo nac vai",
+      "thit bo",
+      "bo kho",
+      "beef chuck",
+      "stewing beef",
+      "牛肉",
+      "炖牛肉"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "bitter_melon",
+    "name": {
+      "vi": "Khổ qua (mướp đắng)",
+      "zh": "苦瓜"
+    },
+    "aliases": [
+      "kho qua",
+      "muop dang",
+      "bitter melon",
+      "bitter gourd",
+      "凉瓜"
+    ],
+    "count": {
+      "vi": "trái",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "green_papaya",
+    "name": {
+      "vi": "Đu đủ xanh",
+      "zh": "青木瓜"
+    },
+    "aliases": [
+      "du du xanh",
+      "du du",
+      "green papaya",
+      "unripe papaya",
+      "木瓜"
+    ],
+    "category": "fruit"
+  },
+  {
+    "id": "corn",
+    "name": {
+      "vi": "Bắp (ngô) tươi",
+      "zh": "鲜玉米"
+    },
+    "aliases": [
+      "bap",
+      "ngo",
+      "bap tuoi",
+      "corn",
+      "sweet corn",
+      "corn on the cob",
+      "玉米",
+      "甜玉米"
+    ],
+    "count": {
+      "vi": "trái",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "culantro",
+    "name": {
+      "vi": "Ngò gai",
+      "zh": "刺芫荽（越南香菜）"
+    },
+    "aliases": [
+      "ngo gai",
+      "mui tau",
+      "culantro",
+      "sawtooth coriander",
+      "刺芫荽",
+      "假芫荽"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "pickled_daikon_carrot",
+    "name": {
+      "vi": "Đồ chua (củ cải, cà rốt ngâm)",
+      "zh": "越式腌萝卜丝"
+    },
+    "aliases": [
+      "do chua",
+      "cu cai ca rot ngam",
+      "pickled daikon and carrot",
+      "pickles",
+      "腌萝卜",
+      "泡菜丝"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "rice_flour",
+    "name": {
+      "vi": "Bột gạo",
+      "zh": "粘米粉"
+    },
+    "aliases": [
+      "bot gao",
+      "rice flour",
+      "大米粉",
+      "米粉"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "glutinous_rice",
+    "name": {
+      "vi": "Gạo nếp",
+      "zh": "糯米"
+    },
+    "aliases": [
+      "gao nep",
+      "nep",
+      "glutinous rice",
+      "sticky rice",
+      "sweet rice",
+      "江米"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "pho_noodles",
+    "name": {
+      "vi": "Bánh phở khô",
+      "zh": "越南河粉（干）"
+    },
+    "aliases": [
+      "banh pho",
+      "pho",
+      "pho noodles",
+      "rice noodles",
+      "rice sticks",
+      "河粉",
+      "干河粉"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "mung_bean",
+    "name": {
+      "vi": "Đậu xanh cà vỏ",
+      "zh": "去皮绿豆"
+    },
+    "aliases": [
+      "dau xanh",
+      "dau xanh ca vo",
+      "mung bean",
+      "split mung bean",
+      "绿豆",
+      "绿豆仁"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "roasted_rice_powder",
+    "name": {
+      "vi": "Thính gạo",
+      "zh": "炒米粉"
+    },
+    "aliases": [
+      "thinh",
+      "thinh gao",
+      "roasted rice powder",
+      "toasted rice powder",
+      "炒米"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "five_spice",
+    "name": {
+      "vi": "Ngũ vị hương",
+      "zh": "五香粉"
+    },
+    "aliases": [
+      "ngu vi huong",
+      "five spice",
+      "chinese five spice",
+      "五香"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "onion_powder",
+    "name": {
+      "vi": "Bột hành",
+      "zh": "洋葱粉"
+    },
+    "aliases": [
+      "bot hanh",
+      "bot hanh tay",
+      "onion powder"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "red_curry_paste",
+    "name": {
+      "vi": "Sốt cà ri đỏ kiểu Thái",
+      "zh": "泰式红咖喱酱"
+    },
+    "aliases": [
+      "ca ri do",
+      "sot ca ri",
+      "red curry paste",
+      "curry paste",
+      "红咖喱",
+      "咖喱酱"
+    ],
+    "allergens": [
+      "crustacean"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "bay_leaf",
+    "name": {
+      "vi": "Lá nguyệt quế",
+      "zh": "香叶"
+    },
+    "aliases": [
+      "la nguyet que",
+      "bay leaf",
+      "bay leaves",
+      "月桂叶"
+    ],
+    "count": {
+      "vi": "lá",
+      "zh": "片"
+    },
+    "category": "seasoning"
+  },
+  {
+    "id": "coriander_seed",
+    "name": {
+      "vi": "Hạt ngò (hạt mùi)",
+      "zh": "芫荽籽"
+    },
+    "aliases": [
+      "hat ngo",
+      "hat mui",
+      "coriander seed",
+      "coriander seeds",
+      "香菜籽"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "fennel_seed",
+    "name": {
+      "vi": "Hạt tiểu hồi",
+      "zh": "小茴香籽"
+    },
+    "aliases": [
+      "tieu hoi",
+      "hat tieu hoi",
+      "hat thi la",
+      "fennel seed",
+      "fennel seeds",
+      "小茴香"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "clove",
+    "name": {
+      "vi": "Đinh hương",
+      "zh": "丁香"
+    },
+    "aliases": [
+      "dinh huong",
+      "clove",
+      "cloves",
+      "whole cloves"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "cardamom_pod",
+    "name": {
+      "vi": "Quả bạch đậu khấu",
+      "zh": "整颗小豆蔻"
+    },
+    "aliases": [
+      "bach dau khau",
+      "qua bach dau khau",
+      "cardamom pod",
+      "cardamom pods",
+      "cardamom",
+      "小豆蔻",
+      "豆蔻"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "颗"
+    },
+    "category": "seasoning"
+  },
+  {
+    "id": "pate",
+    "name": {
+      "vi": "Pa tê",
+      "zh": "越式肝酱"
+    },
+    "aliases": [
+      "pa te",
+      "pate",
+      "liver pate",
+      "肝酱",
+      "肉酱"
+    ],
+    "category": "meat"
+  },
+  {
+    "id": "fried_shallot",
+    "name": {
+      "vi": "Hành phi",
+      "zh": "油葱酥"
+    },
+    "aliases": [
+      "hanh phi",
+      "hanh tim phi",
+      "fried shallot",
+      "fried onion",
+      "炸红葱头",
+      "油葱"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "shredded_coconut",
+    "name": {
+      "vi": "Dừa sấy bào sợi",
+      "zh": "椰丝"
+    },
+    "aliases": [
+      "dua say",
+      "dua bao soi",
+      "dua kho",
+      "shredded coconut",
+      "desiccated coconut",
+      "椰蓉"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "rock_sugar",
+    "name": {
+      "vi": "Đường phèn",
+      "zh": "冰糖"
+    },
+    "aliases": [
+      "duong phen",
+      "rock sugar",
+      "黄冰糖",
+      "老冰糖"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "fermented_black_beans",
+    "name": {
+      "vi": "Tàu xì (đậu đen lên men)",
+      "zh": "豆豉"
+    },
+    "aliases": [
+      "tau xi",
+      "dau xi",
+      "dau den len men",
+      "fermented black beans",
+      "douchi",
+      "豆豉"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "all_purpose_flour",
+    "name": {
+      "vi": "Bột mì đa dụng",
+      "zh": "中筋面粉"
+    },
+    "aliases": [
+      "bot mi",
+      "bot mi da dung",
+      "flour",
+      "all-purpose flour",
+      "面粉",
+      "普通面粉"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "dried_lily_flower",
+    "name": {
+      "vi": "Kim châm khô",
+      "zh": "干黄花菜"
+    },
+    "aliases": [
+      "kim cham",
+      "hoa kim cham",
+      "lily buds",
+      "lily flower",
+      "daylily",
+      "黄花菜",
+      "金针菜"
+    ],
+    "count": {
+      "vi": "sợi",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "dried_shiitake",
+    "name": {
+      "vi": "Nấm hương khô",
+      "zh": "干香菇"
+    },
+    "aliases": [
+      "nam huong kho",
+      "nam dong co kho",
+      "dried shiitake",
+      "shiitake",
+      "香菇",
+      "冬菇"
+    ],
+    "count": {
+      "vi": "cái",
+      "zh": "朵"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "preserved_mustard",
+    "name": {
+      "vi": "Cải muối Tứ Xuyên (cải bẹ muối)",
+      "zh": "芽菜或榨菜"
+    },
+    "aliases": [
+      "cai tu xuyen",
+      "cai muoi tu xuyen",
+      "zha cai",
+      "ya cai",
+      "preserved mustard greens",
+      "preserved vegetable",
+      "榨菜",
+      "芽菜"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "sesame_paste",
+    "name": {
+      "vi": "Sốt mè (tương mè kiểu Trung Hoa)",
+      "zh": "芝麻酱"
+    },
+    "aliases": [
+      "sot me",
+      "tuong me",
+      "sesame paste",
+      "chinese sesame paste",
+      "麻酱"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "dried_laver",
+    "name": {
+      "vi": "Rong biển khô nấu canh (tử thái)",
+      "zh": "紫菜"
+    },
+    "aliases": [
+      "rong bien kho",
+      "rong bien nau canh",
+      "tu thai",
+      "laver",
+      "zicai",
+      "dried seaweed",
+      "干紫菜"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "dried_shrimp",
+    "name": {
+      "vi": "Tép khô (tôm khô loại nhỏ)",
+      "zh": "虾皮"
+    },
+    "aliases": [
+      "tep kho",
+      "tom kho",
+      "dried shrimp",
+      "papery dried shrimp",
+      "虾米"
+    ],
+    "allergens": [
+      "crustacean"
+    ],
+    "category": "seafood"
+  },
+  {
+    "id": "snow_fungus",
+    "name": {
+      "vi": "Nấm tuyết khô (ngân nhĩ)",
+      "zh": "干银耳"
+    },
+    "aliases": [
+      "nam tuyet",
+      "ngan nhi",
+      "moc nhi trang",
+      "snow fungus",
+      "white fungus",
+      "tremella",
+      "银耳",
+      "白木耳",
+      "雪耳"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "asian_pear",
+    "name": {
+      "vi": "Lê",
+      "zh": "雪梨"
+    },
+    "aliases": [
+      "le",
+      "qua le",
+      "pear",
+      "asian pear",
+      "梨",
+      "梨子"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "goji",
+    "name": {
+      "vi": "Câu kỷ tử",
+      "zh": "枸杞"
+    },
+    "aliases": [
+      "cau ky tu",
+      "ky tu",
+      "goji",
+      "goji berries",
+      "wolfberry",
+      "枸杞子"
+    ],
+    "category": "fruit"
+  },
+  {
+    "id": "red_dates",
+    "name": {
+      "vi": "Táo đỏ khô",
+      "zh": "红枣"
+    },
+    "aliases": [
+      "tao do",
+      "tao tau",
+      "jujube",
+      "red dates",
+      "chinese dates",
+      "大枣"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "颗"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "japanese_curry_roux",
+    "name": {
+      "vi": "Viên cà ri Nhật (curry roux)",
+      "zh": "日式咖喱块"
+    },
+    "aliases": [
+      "vien ca ri",
+      "ca ri nhat",
+      "curry roux",
+      "japanese curry",
+      "golden curry",
+      "vermont curry",
+      "咖喱块",
+      "咖喱"
+    ],
+    "count": {
+      "vi": "viên",
+      "zh": "块"
+    },
+    "allergens": [
+      "gluten",
+      "soy",
+      "milk"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "fukujinzuke",
+    "name": {
+      "vi": "Dưa muối đỏ kiểu Nhật (fukujinzuke)",
+      "zh": "日式福神渍"
+    },
+    "aliases": [
+      "fukujinzuke",
+      "dua muoi nhat",
+      "dua do",
+      "japanese red pickles",
+      "福神渍",
+      "酱菜"
+    ],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "matcha",
+    "name": {
+      "vi": "Bột trà xanh matcha",
+      "zh": "抹茶粉"
+    },
+    "aliases": [
+      "matcha",
+      "bot tra xanh",
+      "tra xanh",
+      "green tea powder",
+      "抹茶",
+      "绿茶粉"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "sweet_potato_noodles",
+    "name": {
+      "vi": "Miến khoai lang Hàn Quốc (dangmyeon)",
+      "zh": "韩式红薯粉条"
+    },
+    "aliases": [
+      "mien han quoc",
+      "mien khoai lang",
+      "mien",
+      "dangmyeon",
+      "sweet potato noodles",
+      "glass noodles",
+      "红薯粉",
+      "粉条",
+      "韩国粉条"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "king_oyster_mushroom",
+    "name": {
+      "vi": "Nấm đùi gà",
+      "zh": "杏鲍菇"
+    },
+    "aliases": [
+      "nam dui ga",
+      "king oyster mushroom",
+      "king trumpet",
+      "eryngii",
+      "mushroom",
+      "蘑菇"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "green_curry_paste",
+    "name": {
+      "vi": "Sốt cà ri xanh Thái",
+      "zh": "泰式绿咖喱酱"
+    },
+    "aliases": [
+      "ca ri xanh",
+      "sot ca ri xanh",
+      "green curry paste",
+      "thai curry paste",
+      "maeploy",
+      "绿咖喱",
+      "青咖喱酱"
+    ],
+    "allergens": [
+      "crustacean"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "thai_eggplant",
+    "name": {
+      "vi": "Cà Thái (cà tròn xanh)",
+      "zh": "泰国小圆茄"
+    },
+    "aliases": [
+      "ca thai",
+      "ca tron",
+      "ca phao",
+      "thai eggplant",
+      "eggplant",
+      "泰国茄子",
+      "圆茄"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "gai_lan",
+    "name": {
+      "vi": "Cải làn",
+      "zh": "芥蓝"
+    },
+    "aliases": [
+      "cai lan",
+      "gai lan",
+      "kai lan",
+      "chinese broccoli",
+      "芥兰"
+    ],
+    "count": {
+      "vi": "cây",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "wide_rice_noodles",
+    "name": {
+      "vi": "Bánh phở tươi bản to",
+      "zh": "宽河粉"
+    },
+    "aliases": [
+      "banh pho",
+      "pho tuoi",
+      "banh pho ban to",
+      "ho fun",
+      "sen yai",
+      "wide rice noodles",
+      "河粉",
+      "沙河粉"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "seasoning_sauce",
+    "name": {
+      "vi": "Nước tương nêm Golden Mountain (hoặc Maggi)",
+      "zh": "调味酱油（金山酱油或美极鲜）"
+    },
+    "aliases": [
+      "golden mountain",
+      "maggi",
+      "nuoc tuong maggi",
+      "seasoning sauce",
+      "金山酱油",
+      "美极",
+      "美极鲜味汁"
+    ],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "toor_dal",
+    "name": {
+      "vi": "Đậu triều tách vỏ (toor dal)",
+      "zh": "印度木豆瓣（toor dal）"
+    },
+    "aliases": [
+      "dau trieu",
+      "toor dal",
+      "arhar dal",
+      "pigeon peas",
+      "dal",
+      "lentils",
+      "木豆",
+      "印度扁豆",
+      "豆瓣"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "cumin_seeds",
+    "name": {
+      "vi": "Hạt thì là Ai Cập (cumin nguyên hạt)",
+      "zh": "孜然粒"
+    },
+    "aliases": [
+      "hat cumin",
+      "hat thi la",
+      "cumin seeds",
+      "jeera",
+      "孜然",
+      "孜然籽"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "garam_masala",
+    "name": {
+      "vi": "Bột gia vị garam masala",
+      "zh": "印度什香粉（葛拉姆马萨拉）"
+    },
+    "aliases": [
+      "garam masala",
+      "masala",
+      "gia vi an do",
+      "印度香料粉",
+      "马萨拉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "kasuri_methi",
+    "name": {
+      "vi": "Lá cỏ cà ri khô (kasuri methi)",
+      "zh": "干葫芦巴叶"
+    },
+    "aliases": [
+      "kasuri methi",
+      "methi",
+      "la co ca ri",
+      "dried fenugreek leaves",
+      "fenugreek",
+      "葫芦巴叶"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "ghee",
+    "name": {
+      "vi": "Bơ ghee (bơ đã tinh lọc)",
+      "zh": "印度酥油"
+    },
+    "aliases": [
+      "ghee",
+      "bo ghee",
+      "clarified butter",
+      "酥油",
+      "澄清黄油"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "hing",
+    "name": {
+      "vi": "Bột a ngùy (hing)",
+      "zh": "阿魏粉"
+    },
+    "aliases": [
+      "hing",
+      "a nguy",
+      "asafoetida",
+      "阿魏"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "mustard_seeds",
+    "name": {
+      "vi": "Hạt mù tạt",
+      "zh": "芥菜籽"
+    },
+    "aliases": [
+      "hat mu tat",
+      "mustard seeds",
+      "rai",
+      "芥末籽",
+      "芥籽"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "curry_leaves",
+    "name": {
+      "vi": "Lá cà ri",
+      "zh": "咖喱叶"
+    },
+    "aliases": [
+      "la ca ri",
+      "curry leaves",
+      "kadi patta",
+      "咖喱树叶"
+    ],
+    "count": {
+      "vi": "nhánh",
+      "zh": "枝"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "angel_hair",
+    "name": {
+      "vi": "Mì Ý sợi mảnh (angel hair)",
+      "zh": "天使细面"
+    },
+    "aliases": [
+      "mi y soi manh",
+      "angel hair",
+      "capellini",
+      "pasta",
+      "mi y",
+      "细意面",
+      "意面"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "oregano",
+    "name": {
+      "vi": "Lá oregano khô",
+      "zh": "干牛至叶"
+    },
+    "aliases": [
+      "oregano",
+      "la oregano",
+      "dried oregano",
+      "牛至",
+      "奥勒冈"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "vegetable_bouillon",
+    "name": {
+      "vi": "Cốt nêm rau củ (bouillon)",
+      "zh": "浓缩蔬菜汤底"
+    },
+    "aliases": [
+      "hat nem rau cu",
+      "cot rau cu",
+      "vegetable bouillon",
+      "vegetable stock",
+      "better than bouillon",
+      "蔬菜高汤",
+      "蔬菜汤块"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "basil",
+    "name": {
+      "vi": "Lá húng quế Ý (basil)",
+      "zh": "甜罗勒叶"
+    },
+    "aliases": [
+      "hung que y",
+      "basil",
+      "sweet basil",
+      "la basil",
+      "罗勒",
+      "甜罗勒"
+    ],
+    "category": "vegetable"
+  },
+  {
+    "id": "jalapeno",
+    "name": {
+      "vi": "Ớt jalapeño",
+      "zh": "墨西哥青辣椒（哈拉佩纽）"
+    },
+    "aliases": [
+      "jalapeno",
+      "ot jalapeno",
+      "ot xanh mexico",
+      "墨西哥辣椒",
+      "哈拉皮纽"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "根"
+    },
+    "category": "vegetable"
+  },
+  {
+    "id": "taco_seasoning",
+    "name": {
+      "vi": "Gia vị taco",
+      "zh": "塔可调味粉"
+    },
+    "aliases": [
+      "taco seasoning",
+      "gia vi taco",
+      "bot taco",
+      "塔可粉",
+      "墨西哥调味粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "cayenne",
+    "name": {
+      "vi": "Ớt bột cayenne",
+      "zh": "卡宴辣椒粉"
+    },
+    "aliases": [
+      "cayenne",
+      "ot cayenne",
+      "ot bot",
+      "cayenne pepper",
+      "红辣椒粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "black_beans",
+    "name": {
+      "vi": "Đậu đen (luộc chín hoặc đóng hộp)",
+      "zh": "黑豆（煮熟或罐装）"
+    },
+    "aliases": [
+      "dau den",
+      "dau den hop",
+      "black beans",
+      "frijoles negros",
+      "黑豆",
+      "黑豆罐头"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "cotija",
+    "name": {
+      "vi": "Phô mai cotija",
+      "zh": "墨西哥科提哈奶酪"
+    },
+    "aliases": [
+      "cotija",
+      "pho mai cotija",
+      "feta",
+      "cheese",
+      "奶酪",
+      "芝士"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "orange_juice",
+    "name": {
+      "vi": "Nước cam",
+      "zh": "橙汁"
+    },
+    "aliases": [
+      "nuoc cam",
+      "cam",
+      "orange juice",
+      "orange",
+      "橙子"
+    ],
+    "category": "fruit"
+  },
+  {
+    "id": "sour_cream",
+    "name": {
+      "vi": "Kem chua (sour cream)",
+      "zh": "酸奶油"
+    },
+    "aliases": [
+      "kem chua",
+      "sour cream",
+      "酸奶油",
+      "酸忌廉"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "gruyere",
+    "name": {
+      "vi": "Phô mai Gruyère",
+      "zh": "格吕耶尔奶酪"
+    },
+    "aliases": [
+      "gruyere",
+      "pho mai gruyere",
+      "swiss cheese",
+      "cheese",
+      "格鲁耶尔",
+      "瑞士奶酪",
+      "芝士"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "ham",
+    "name": {
+      "vi": "Thịt nguội (giăm bông) xông khói",
+      "zh": "烟熏火腿片"
+    },
+    "aliases": [
+      "thit nguoi",
+      "giam bong",
+      "jambon",
+      "ham",
+      "smoked ham",
+      "火腿",
+      "火腿片"
+    ],
+    "count": {
+      "vi": "lát",
+      "zh": "片"
+    },
+    "category": "meat"
+  },
+  {
+    "id": "dijon_mustard",
+    "name": {
+      "vi": "Mù tạt Dijon",
+      "zh": "第戎芥末酱"
+    },
+    "aliases": [
+      "mu tat",
+      "mu tat dijon",
+      "dijon",
+      "mustard",
+      "芥末酱",
+      "法式芥末"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "cream",
+    "name": {
+      "vi": "Kem tươi (whipping cream)",
+      "zh": "淡奶油"
+    },
+    "aliases": [
+      "kem tuoi",
+      "whipping cream",
+      "heavy cream",
+      "cream",
+      "鲜奶油",
+      "稀奶油"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "nutmeg",
+    "name": {
+      "vi": "Hạt nhục đậu khấu",
+      "zh": "肉豆蔻"
+    },
+    "aliases": [
+      "nhuc dau khau",
+      "nutmeg",
+      "肉蔻",
+      "豆蔻"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "self_raising_flour",
+    "name": {
+      "vi": "Bột mì tự nở (self-raising)",
+      "zh": "自发粉"
+    },
+    "aliases": [
+      "bot mi tu no",
+      "bot banh bao",
+      "self raising flour",
+      "self rising flour",
+      "flour",
+      "自发面粉",
+      "面粉"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "cocoa_powder",
+    "name": {
+      "vi": "Bột ca cao",
+      "zh": "可可粉"
+    },
+    "aliases": [
+      "bot ca cao",
+      "ca cao",
+      "cocoa",
+      "cocoa powder",
+      "可可"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "vanilla",
+    "name": {
+      "vi": "Tinh chất vani",
+      "zh": "香草精"
+    },
+    "aliases": [
+      "vani",
+      "tinh chat vani",
+      "vanilla",
+      "vanilla extract",
+      "vanilla essence",
+      "香草",
+      "云呢拿"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "chocolate_chips",
+    "name": {
+      "vi": "Sô cô la chip",
+      "zh": "巧克力豆"
+    },
+    "aliases": [
+      "socola",
+      "so co la",
+      "chocolate chips",
+      "chocolate",
+      "巧克力",
+      "耐烤巧克力豆"
+    ],
+    "allergens": [
+      "milk",
+      "soy"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "rum",
+    "name": {
+      "vi": "Rượu rum",
+      "zh": "朗姆酒"
+    },
+    "aliases": [
+      "ruou rum",
+      "rum",
+      "dark rum",
+      "兰姆酒"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "glutinous_rice_flour",
+    "name": {
+      "vi": "Bột nếp",
+      "zh": "糯米粉"
+    },
+    "aliases": [
+      "bot nep",
+      "glutinous rice flour",
+      "sweet rice flour",
+      "mochiko",
+      "shiratamako",
+      "水磨糯米粉",
+      "白玉粉"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "pandan_extract",
+    "name": {
+      "vi": "Tinh chất lá dứa",
+      "zh": "斑斓香精"
+    },
+    "aliases": [
+      "tinh chat la dua",
+      "huong la dua",
+      "pandan extract",
+      "pandan paste",
+      "香兰精",
+      "斑斓膏"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "palm_sugar",
+    "name": {
+      "vi": "Đường thốt nốt",
+      "zh": "棕榈糖"
+    },
+    "aliases": [
+      "duong thot not",
+      "thot not",
+      "palm sugar",
+      "椰糖"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "baking_soda",
+    "name": {
+      "vi": "Muối nở (baking soda)",
+      "zh": "小苏打"
+    },
+    "aliases": [
+      "muoi no",
+      "baking soda",
+      "bicarbonate of soda",
+      "bicarb",
+      "食用小苏打",
+      "苏打粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "soybeans",
+    "name": {
+      "vi": "Đậu nành hạt",
+      "zh": "黄豆"
+    },
+    "aliases": [
+      "dau nanh",
+      "dau tuong",
+      "soybean",
+      "soybeans",
+      "soy beans",
+      "大豆"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "gelatin",
+    "name": {
+      "vi": "Gelatin (lá hoặc bột)",
+      "zh": "吉利丁"
+    },
+    "aliases": [
+      "gelatin",
+      "gelatine",
+      "la gelatin",
+      "bot gelatin",
+      "吉利丁片",
+      "吉利丁粉",
+      "明胶"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "black_tapioca_pearls",
+    "name": {
+      "vi": "Trân châu đen",
+      "zh": "黑珍珠粉圆"
+    },
+    "aliases": [
+      "tran chau den",
+      "tran chau",
+      "black tapioca pearls",
+      "boba",
+      "珍珠",
+      "黑糖珍珠",
+      "粉圆"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "cream_cheese",
+    "name": {
+      "vi": "Phô mai kem (cream cheese)",
+      "zh": "奶油奶酪"
+    },
+    "aliases": [
+      "pho mai kem",
+      "cream cheese",
+      "kem pho mai",
+      "奶油芝士",
+      "奶酪"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "cake_flour",
+    "name": {
+      "vi": "Bột mì số 8 (bột làm bánh bông lan)",
+      "zh": "低筋面粉"
+    },
+    "aliases": [
+      "bot mi so 8",
+      "bot banh ngot",
+      "cake flour",
+      "low protein flour",
+      "flour",
+      "低粉",
+      "蛋糕粉",
+      "面粉"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "cream_of_tartar",
+    "name": {
+      "vi": "Bột cream of tartar",
+      "zh": "塔塔粉"
+    },
+    "aliases": [
+      "cream of tartar",
+      "bot tartar",
+      "酒石酸氢钾"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "red_bean_paste",
+    "name": {
+      "vi": "Nhân đậu đỏ ngọt (anko)",
+      "zh": "红豆沙"
+    },
+    "aliases": [
+      "nhan dau do",
+      "dau do sen",
+      "anko",
+      "tsubuan",
+      "red bean paste",
+      "sweet bean paste",
+      "豆沙",
+      "红豆馅"
+    ],
+    "category": "tofu_bean"
+  },
+  {
+    "id": "potato_starch",
+    "name": {
+      "vi": "Tinh bột khoai tây",
+      "zh": "土豆淀粉"
+    },
+    "aliases": [
+      "tinh bot khoai tay",
+      "bot khoai tay",
+      "potato starch",
+      "katakuriko",
+      "马铃薯淀粉",
+      "片栗粉",
+      "淀粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "powdered_sugar",
+    "name": {
+      "vi": "Đường bột (đường icing)",
+      "zh": "糖粉"
+    },
+    "aliases": [
+      "duong bot",
+      "duong icing",
+      "duong xay",
+      "powdered sugar",
+      "icing sugar",
+      "confectioners sugar",
+      "防潮糖粉"
+    ],
+    "category": "seasoning"
+  },
+  {
+    "id": "almond_flour",
+    "name": {
+      "vi": "Bột hạnh nhân",
+      "zh": "杏仁粉"
+    },
+    "aliases": [
+      "bot hanh nhan",
+      "hanh nhan",
+      "almond flour",
+      "ground almonds",
+      "almond meal",
+      "扁桃仁粉"
+    ],
+    "allergens": [
+      "tree_nut"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "dark_chocolate",
+    "name": {
+      "vi": "Sô cô la đen (thanh)",
+      "zh": "黑巧克力"
+    },
+    "aliases": [
+      "socola den",
+      "so co la den",
+      "chocolate",
+      "dark chocolate",
+      "semisweet chocolate",
+      "bittersweet chocolate",
+      "巧克力",
+      "黑巧"
+    ],
+    "allergens": [
+      "milk",
+      "soy"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "walnuts",
+    "name": {
+      "vi": "Hạt óc chó",
+      "zh": "核桃仁"
+    },
+    "aliases": [
+      "oc cho",
+      "hat oc cho",
+      "walnut",
+      "walnuts",
+      "pecan",
+      "pecans",
+      "核桃",
+      "碧根果"
+    ],
+    "allergens": [
+      "tree_nut"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "raisins",
+    "name": {
+      "vi": "Nho khô",
+      "zh": "葡萄干"
+    },
+    "aliases": [
+      "nho kho",
+      "raisins",
+      "sultanas",
+      "raisin",
+      "提子干"
+    ],
+    "category": "fruit"
+  },
+  {
+    "id": "yeast",
+    "name": {
+      "vi": "Men nở (men khô)",
+      "zh": "酵母"
+    },
+    "aliases": [
+      "men no",
+      "men banh mi",
+      "men kho",
+      "yeast",
+      "instant yeast",
+      "active dry yeast",
+      "干酵母",
+      "即发干酵母"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "lemon",
+    "name": {
+      "vi": "Chanh vàng",
+      "zh": "柠檬"
+    },
+    "aliases": [
+      "chanh vang",
+      "chanh",
+      "lemon",
+      "黄柠檬"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "orange",
+    "name": {
+      "vi": "Cam",
+      "zh": "橙子"
+    },
+    "aliases": [
+      "cam",
+      "qua cam",
+      "orange",
+      "橙",
+      "甜橙"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "vanilla_pod",
+    "name": {
+      "vi": "Quả vani",
+      "zh": "香草荚"
+    },
+    "aliases": [
+      "qua vani",
+      "vani",
+      "vanilla pod",
+      "vanilla bean",
+      "香草棒",
+      "香草"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "根"
+    },
+    "category": "seasoning"
+  },
+  {
+    "id": "digestive_biscuits",
+    "name": {
+      "vi": "Bánh quy digestive",
+      "zh": "消化饼干"
+    },
+    "aliases": [
+      "banh quy digestive",
+      "banh quy lua mach",
+      "digestive biscuits",
+      "graham crackers",
+      "消化饼",
+      "全麦饼干"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "strawberry",
+    "name": {
+      "vi": "Dâu tây",
+      "zh": "草莓"
+    },
+    "aliases": [
+      "dau tay",
+      "dau",
+      "strawberry",
+      "strawberries",
+      "berries"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "颗"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "kiwi",
+    "name": {
+      "vi": "Kiwi",
+      "zh": "猕猴桃"
+    },
+    "aliases": [
+      "kiwi",
+      "qua kiwi",
+      "kiwifruit",
+      "奇异果"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "ladyfingers",
+    "name": {
+      "vi": "Bánh quy sâm banh (Savoiardi)",
+      "zh": "手指饼干"
+    },
+    "aliases": [
+      "banh sam banh",
+      "banh samba",
+      "savoiardi",
+      "ladyfingers",
+      "lady fingers",
+      "sponge fingers",
+      "萨伏伊手指饼干"
+    ],
+    "count": {
+      "vi": "gói",
+      "zh": "包"
+    },
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "category": "grain"
+  },
+  {
+    "id": "instant_coffee",
+    "name": {
+      "vi": "Cà phê hòa tan",
+      "zh": "速溶咖啡"
+    },
+    "aliases": [
+      "ca phe hoa tan",
+      "ca phe goi",
+      "instant coffee",
+      "coffee",
+      "咖啡"
+    ],
+    "count": {
+      "vi": "gói",
+      "zh": "包"
+    },
+    "category": "other"
+  },
+  {
+    "id": "milk_powder",
+    "name": {
+      "vi": "Sữa bột nguyên kem",
+      "zh": "全脂奶粉"
+    },
+    "aliases": [
+      "sua bot",
+      "bot sua",
+      "milk powder",
+      "powdered milk",
+      "奶粉"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  },
+  {
+    "id": "canned_peach",
+    "name": {
+      "vi": "Đào ngâm đóng hộp",
+      "zh": "黄桃罐头"
+    },
+    "aliases": [
+      "dao ngam",
+      "dao hop",
+      "canned peach",
+      "peaches in syrup",
+      "糖水黄桃",
+      "桃子罐头"
+    ],
+    "category": "fruit"
+  },
+  {
+    "id": "peach_tea",
+    "name": {
+      "vi": "Trà túi lọc vị đào",
+      "zh": "蜜桃味茶包"
+    },
+    "aliases": [
+      "tra dao",
+      "tra tui loc",
+      "peach tea",
+      "tea bag",
+      "桃子茶",
+      "茶包"
+    ],
+    "count": {
+      "vi": "túi",
+      "zh": "包"
+    },
+    "category": "other"
+  },
+  {
+    "id": "passion_fruit",
+    "name": {
+      "vi": "Chanh leo (chanh dây)",
+      "zh": "百香果"
+    },
+    "aliases": [
+      "chanh leo",
+      "chanh day",
+      "passion fruit",
+      "passionfruit",
+      "maracuja",
+      "鸡蛋果"
+    ],
+    "count": {
+      "vi": "quả",
+      "zh": "个"
+    },
+    "category": "fruit"
+  },
+  {
+    "id": "fresh_fruit",
+    "name": {
+      "vi": "Trái cây tươi (dâu, việt quất, xoài, kiwi…)",
+      "zh": "新鲜水果（草莓、蓝莓、芒果、猕猴桃等）"
+    },
+    "aliases": [
+      "trai cay",
+      "hoa qua",
+      "dau tay",
+      "viet quat",
+      "fruit",
+      "berries",
+      "strawberries",
+      "水果",
+      "草莓",
+      "蓝莓"
+    ],
+    "category": "fruit"
+  },
+  {
+    "id": "jam",
+    "name": {
+      "vi": "Mứt trái cây (dạng sệt)",
+      "zh": "果酱"
+    },
+    "aliases": [
+      "mut",
+      "mut dau",
+      "jam",
+      "strawberry jam",
+      "raspberry jam",
+      "草莓酱"
+    ],
+    "category": "other"
+  },
+  {
+    "id": "clotted_cream",
+    "name": {
+      "vi": "Kem đông kiểu Anh (clotted cream)",
+      "zh": "英式凝脂奶油"
+    },
+    "aliases": [
+      "kem dong",
+      "clotted cream",
+      "devon cream",
+      "凝脂奶油",
+      "德文郡奶油"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "category": "egg_dairy"
+  }
+]

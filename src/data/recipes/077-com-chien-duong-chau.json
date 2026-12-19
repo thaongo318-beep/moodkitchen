@@ -1,0 +1,229 @@
+{
+  "id": "com-chien-duong-chau",
+  "name": {
+    "vi": "Cơm chiên Dương Châu",
+    "zh": "越式扬州炒饭"
+  },
+  "intlName": "Yangzhou-style fried rice (Vietnamese home version)",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Cơm nguội trộn trứng rồi chiên với lạp xưởng, đậu que, cà rốt, thêm chút dầu điều cho hạt cơm vàng đẹp.",
+    "zh": "隔夜饭先拌上蛋液，再和腊肠、四季豆、胡萝卜一起炒，最后加一点胭脂树籽油，米粒颗颗金黄。"
+  },
+  "prepMin": 15,
+  "cookMin": 25,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "cooked_rice",
+      "amount": 600,
+      "unit": "g",
+      "note": {
+        "vi": "nguồn ghi 1 tô cơm nguội; lượng gram là ước tính",
+        "zh": "原食谱写一大碗隔夜饭，克数为估算"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "chinese_sausage",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "thái hạt lựu",
+        "zh": "切丁"
+      }
+    },
+    {
+      "id": "green_beans",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "thái hạt lựu",
+        "zh": "切丁"
+      }
+    },
+    {
+      "id": "carrot",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "thái hạt lựu",
+        "zh": "切丁"
+      }
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    },
+    {
+      "id": "garlic",
+      "unit": "to_taste",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "annatto_oil",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true,
+      "note": {
+        "vi": "giúp cơm có màu vàng",
+        "zh": "让米饭颜色更金黄"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy_sauce",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "pha với ớt thái lát để chấm",
+        "zh": "加辣椒圈做蘸料"
+      }
+    },
+    {
+      "id": "chili",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "thái lát",
+        "zh": "切圈"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "pot",
+    "knife",
+    "board",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Luộc cà rốt và đậu que thái hạt lựu khoảng 3 phút, vớt ra để thật ráo.",
+        "zh": "胡萝卜丁和四季豆丁放进开水里煮约3分钟，捞出彻底沥干。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Thái hạt lựu lạp xưởng, thái nhỏ hành lá. Đập trứng vào tô cơm nguội, trộn đều cho từng hạt cơm áo trứng.",
+        "zh": "腊肠切丁，葱切葱花。把鸡蛋打进隔夜饭里拌匀，让每粒米都裹上蛋液。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng dầu, phi thơm tỏi, cho lạp xưởng vào xào dậy mùi rồi thêm cà rốt, đậu que. Đổ cơm vào xào chung.",
+        "zh": "锅里烧热油，下蒜末炒香，放腊肠丁炒出香味，再加胡萝卜和四季豆，然后倒入米饭一起翻炒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đảo liên tục đến khi hạt cơm tơi, nêm hạt nêm và nước mắm, chiên tiếp đến khi hạt cơm săn. Nêm lại, cho dầu điều và hành lá, đảo đều rồi tắt bếp.",
+        "zh": "不停翻炒到米粒散开，加鸡精和鱼露调味，继续炒到米粒干爽有嚼劲。尝一下再调味，加胭脂树籽油和葱花，炒匀后关火。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dọn ra đĩa khi còn nóng, ăn kèm nước tương ớt hoặc dưa leo nếu thích.",
+        "zh": "趁热装盘，可以配辣椒酱油蘸着吃，喜欢的话再配几片黄瓜。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng cơm nguội để qua đêm, hạt cơm khô và rời nên chiên không bị dính.",
+      "zh": "用放过一夜的冷饭，米粒干爽松散，炒的时候不容易粘成一团。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Rau củ luộc xong chưa ráo đã cho vào chảo: cơm bị ướt và nhão.",
+      "zh": "焯过的蔬菜没沥干就下锅，炒饭会变得湿软黏糊。"
+    }
+  ],
+  "storage": {
+    "vi": "Để nguội nhanh rồi cho vào tủ lạnh, dùng trong 1 ngày và hâm thật nóng.",
+    "zh": "尽快放凉后冷藏，1天内吃完，吃前要彻底热透。"
+  },
+  "substitutions": [
+    {
+      "id": "chinese_sausage",
+      "with": {
+        "vi": "Xúc xích hoặc thịt nguội",
+        "zh": "火腿肠或火腿"
+      }
+    },
+    {
+      "id": "green_beans",
+      "with": {
+        "vi": "Đậu Hà Lan",
+        "zh": "青豆"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "no_motivation": 2,
+    "tired": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers",
+    "student"
+  ],
+  "source": {
+    "title": "Cơm chiên dương châu",
+    "publisher": "Cookpad Vietnam (Kim Dung)",
+    "url": "https://cookpad.com/vn/cong-thuc/15187770",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "red",
+    "green"
+  ]
+}

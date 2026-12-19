@@ -1,0 +1,234 @@
+{
+  "id": "chicken-fajitas",
+  "name": {
+    "vi": "Gà fajita cuốn bánh tortilla",
+    "zh": "墨西哥法士达鸡肉卷"
+  },
+  "intlName": "Chicken fajitas",
+  "cuisine": "mx",
+  "dishType": "roll",
+  "description": {
+    "vi": "Đùi gà ướp nước cốt chanh, nước cam, tỏi và cumin, áp chảo xém cạnh, ăn cùng ớt chuông và hành tây xào lửa lớn, cuộn bánh tortilla với bơ và kem chua.",
+    "zh": "鸡腿肉用青柠汁、橙汁、大蒜和孜然腌过，煎到焦香，再配上大火快炒的彩椒和洋葱，卷进薄饼，加牛油果和酸奶油。"
+  },
+  "prepMin": 15,
+  "cookMin": 15,
+  "restMin": 60,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "lime",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "vắt lấy 65 ml nước cốt để ướp, phần còn lại cắt múi ăn kèm",
+        "zh": "挤65毫升汁腌肉，剩下的切角配着吃"
+      }
+    },
+    {
+      "id": "orange_juice",
+      "amount": 65,
+      "unit": "ml"
+    },
+    {
+      "id": "olive_oil",
+      "amount": 4,
+      "unit": "tbsp",
+      "note": {
+        "vi": "2 thìa để ướp, 2 thìa để áp chảo",
+        "zh": "2汤匙腌肉，2汤匙煎炒"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "thêm chút để rắc lên rau",
+        "zh": "另留少许撒在蔬菜上"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chicken_thigh",
+      "amount": 700,
+      "unit": "g",
+      "note": {
+        "vi": "bỏ da",
+        "zh": "去皮"
+      }
+    },
+    {
+      "id": "bell_pepper",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "đỏ, vàng hoặc xanh; bỏ hạt, thái sợi",
+        "zh": "红、黄、绿都行；去籽切条"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "1 củ lớn, bổ đôi, thái lát dày",
+        "zh": "1个大的，对半切开，切粗丝"
+      }
+    },
+    {
+      "id": "tortilla",
+      "amount": 8,
+      "unit": "piece",
+      "note": {
+        "vi": "8–12 bánh nhỏ",
+        "zh": "8到12张小的"
+      }
+    },
+    {
+      "id": "avocado",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "quả lớn, thái lát",
+        "zh": "大的，切片"
+      }
+    },
+    {
+      "id": "sour_cream",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "pan",
+    "bowl",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trộn nước cốt chanh, nước cam, 2 thìa canh dầu ô liu, tỏi, cumin, muối và tiêu trong tô lớn. Cho gà vào trộn đều, ướp từ 1 đến 24 tiếng trong tủ lạnh.",
+        "zh": "大碗里放青柠汁、橙汁、2汤匙橄榄油、蒜末、孜然粉、盐和黑胡椒拌匀。放入鸡肉抓匀，放冰箱腌1到24小时。"
+      },
+      "timerSec": 3600
+    },
+    {
+      "text": {
+        "vi": "Đun 1 thìa canh dầu trong chảo dày ở lửa lớn đến khi bốc khói. Xào rau theo khoảng 3 mẻ: trải một lớp, để yên 45 giây cho xém, đảo, rắc muối tiêu, rồi lặp lại thêm hai lần 45 giây. Gắp ra đĩa.",
+        "zh": "厚底平底锅倒1汤匙油，大火烧到冒烟。蔬菜分约3批炒：平铺一层，静置45秒让它焦一点，翻动后撒盐和胡椒，再重复两次各45秒。盛到盘里。"
+      },
+      "timerSec": 45
+    },
+    {
+      "text": {
+        "vi": "Đun 1 thìa canh dầu trong chảo ở lửa vừa lớn, áp chảo gà 3–4 phút đến khi vàng cạnh, lật mặt và áp thêm 3–4 phút.",
+        "zh": "平底锅倒1汤匙油，中大火烧热，鸡肉煎3到4分钟到表面焦糖色，翻面再煎3到4分钟。"
+      },
+      "timerSec": 210
+    },
+    {
+      "text": {
+        "vi": "Gắp gà ra đĩa, đậy hờ giấy bạc, để nghỉ 3 phút rồi thái miếng.",
+        "zh": "鸡肉盛出，松松地盖一张锡纸，静置3分钟再切条。"
+      },
+      "timerSec": 180
+    },
+    {
+      "text": {
+        "vi": "Hơ ấm bánh tortilla. Xếp ớt chuông, hành tây, gà lên bánh, thêm bơ, kem chua và vắt chanh.",
+        "zh": "薄饼加热。铺上彩椒、洋葱和鸡肉，加牛油果片、酸奶油，挤点青柠汁。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Có hai chảo thì áp gà và xào rau cùng lúc cho nhanh.",
+      "zh": "有两口锅的话，煎鸡肉和炒蔬菜可以同时进行，更省时间。"
+    },
+    {
+      "vi": "Nấu cho một người: ướp sẵn cả mẻ, mỗi tối chỉ áp chảo một phần.",
+      "zh": "一个人吃：整份一起腌好，每晚只煎一份。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ hết rau vào chảo một lần: rau ra nước, không xém được.",
+      "zh": "蔬菜一次全倒进锅：会出水，炒不出焦香。"
+    }
+  ],
+  "storage": {
+    "vi": "Nguồn có gợi ý cấp đông gà ngay khi vừa ướp rồi rã đông qua đêm; gà đã nấu nên giữ tủ lạnh và ăn trong 1–2 ngày.",
+    "zh": "原食谱提到鸡肉腌好可以直接冷冻，吃前一晚解冻；做熟的鸡肉建议冷藏，一两天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "orange_juice",
+      "with": {
+        "vi": "Nước ép dứa, táo hoặc xoài",
+        "zh": "菠萝汁、苹果汁或芒果汁"
+      }
+    },
+    {
+      "id": "chicken_thigh",
+      "with": {
+        "vi": "2 miếng ức gà lớn, lạng đôi theo chiều ngang",
+        "zh": "2块大鸡胸肉，横着片成两半"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 3,
+    "treat": 2,
+    "try_new": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "hot",
+    "cool",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Chicken Fajitas",
+    "publisher": "RecipeTin Eats (Nagi Maehashi)",
+    "url": "https://recipetineats.com/chicken-fajitas",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown",
+    "red",
+    "yellow"
+  ]
+}

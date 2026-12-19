@@ -1,0 +1,211 @@
+{
+  "id": "liang-ban-mu-er",
+  "name": {
+    "vi": "Mộc nhĩ trộn chua cay",
+    "zh": "凉拌木耳"
+  },
+  "intlName": "Wood ear mushroom salad",
+  "cuisine": "cn",
+  "dishType": "salad",
+  "description": {
+    "vi": "Mộc nhĩ giòn sần sật trộn với tỏi phi dầu nóng, giấm đen, xì dầu, ớt và hành tây tím. Món nguội chua cay, dễ ăn khi trời nóng.",
+    "zh": "脆爽的木耳拌上热油泼过的蒜末和辣椒，加香醋、生抽、小米辣和紫洋葱，酸辣开胃，天热的时候特别下饭。"
+  },
+  "prepMin": 3,
+  "cookMin": 5,
+  "restMin": 120,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "wood_ear",
+      "amount": 25,
+      "unit": "g",
+      "note": {
+        "vi": "mộc nhĩ khô",
+        "zh": "干木耳"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "chili_flakes",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "hoặc ớt bột",
+        "zh": "也可以用辣椒面"
+      }
+    },
+    {
+      "id": "sichuan_pepper",
+      "unit": "pinch",
+      "note": {
+        "vi": "xay mịn",
+        "zh": "磨成粉"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "unit": "pinch"
+    },
+    {
+      "id": "chili",
+      "amount": 1,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "ớt đỏ, thái lát mỏng",
+        "zh": "红辣椒，切细圈"
+      }
+    },
+    {
+      "id": "onion",
+      "amount": 0.25,
+      "unit": "piece",
+      "note": {
+        "vi": "hành tây tím, thái mỏng",
+        "zh": "紫洋葱，切细丝"
+      }
+    },
+    {
+      "id": "cilantro",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl",
+    "strainer",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ngâm mộc nhĩ trong bát nước lạnh lớn khoảng 2 tiếng cho nở hết. Ngâm qua đêm cũng được (trời nóng thì để tủ lạnh). Vội thì ngâm nước nóng khoảng 20 phút, nhưng mộc nhĩ sẽ kém giòn.",
+        "zh": "干木耳用一大碗冷水泡2小时左右，泡到完全舒展。也可以提前一晚泡上，天热就放冰箱。赶时间可以用热水泡20分钟，不过口感没那么脆。"
+      },
+      "timerSec": 7200
+    },
+    {
+      "text": {
+        "vi": "Rửa từng miếng dưới vòi nước cho sạch đất trong các nếp gấp, cắt bỏ chân cứng, xé miếng to thành miếng vừa ăn.",
+        "zh": "在流水下一朵朵搓洗，把褶皱里的泥沙洗干净，剪掉硬根，大朵的撕成小块。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi một nồi nước, chần mộc nhĩ 5 phút (loại thật mỏng thì bớt chút thời gian). Xả nước lạnh cho nguội rồi để ráo.",
+        "zh": "烧开一锅水，放入木耳焯5分钟，特别薄的可以少焯一会儿。捞出用流水冲凉，沥干水分。"
+      },
+      "timerSec": 300
+    },
+    {
+      "text": {
+        "vi": "Cho tỏi, ớt khô vụn và bột hoa tiêu vào bát chịu nhiệt. Đun dầu đến khi bốc khói rồi rưới lên. Thêm xì dầu, giấm đen và đường, khuấy đều.",
+        "zh": "蒜末、辣椒碎和花椒粉放进耐热的碗里，油烧到冒烟后趁热泼上去，再加生抽、香醋和糖搅匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn mộc nhĩ với ớt tươi, hành tây tím, ngò (nếu dùng) và nước sốt cho thật đều. Ăn ngay hoặc để tủ lạnh một lúc cho thấm.",
+        "zh": "木耳加小米辣、紫洋葱、香菜（可不放）和调好的料汁一起拌匀。可以马上吃，放冰箱冷藏一会儿更入味。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Để lạnh một lúc mộc nhĩ ngấm sốt, ăn ngon hơn.",
+      "zh": "拌好后冷藏一会儿，木耳更吸味，吃起来更香。"
+    },
+    {
+      "vi": "Nước sốt này cũng hợp để trộn dưa leo, cải thảo hoặc làm nước chấm sủi cảo.",
+      "zh": "这个料汁拿来拌黄瓜、大白菜，或者当饺子蘸料都很好。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Không bao giờ ăn mộc nhĩ sống; luôn chần chín trước khi trộn, và không dùng mộc nhĩ hái ngoài tự nhiên.",
+      "zh": "木耳千万不能生吃，凉拌前一定要焯熟，也不要用野外采的木耳。"
+    }
+  ],
+  "storage": {
+    "vi": "Mộc nhĩ đã chần, chưa trộn sốt, giữ tủ lạnh khoảng 3 ngày; trộn sốt ngay trước khi ăn để giữ độ giòn.",
+    "zh": "焯好的木耳不加调料可以冷藏3天左右，吃之前再拌，口感更脆。"
+  },
+  "substitutions": [
+    {
+      "id": "black_vinegar",
+      "with": {
+        "vi": "Loại giấm khác, vị sẽ hơi khác",
+        "zh": "其他醋也可以，只是味道会有些不同"
+      }
+    },
+    {
+      "id": "chili_flakes",
+      "with": {
+        "vi": "Ớt bột",
+        "zh": "辣椒面"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 3,
+    "irritated": 2,
+    "stressed": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Wood Ear Mushroom, How to Rehydrate and Cook (木耳)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/wood-ear-mushroom-salad/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "black",
+    "red"
+  ]
+}

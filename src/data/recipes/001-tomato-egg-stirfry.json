@@ -1,0 +1,203 @@
+{
+  "id": "tomato-egg-stirfry",
+  "name": {
+    "vi": "Trứng xào cà chua",
+    "zh": "西红柿炒鸡蛋"
+  },
+  "intlName": "Tomato and egg stir-fry",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Món nhà quen thuộc của Trung Quốc: trứng mềm, cà chua chua ngọt có nhiều nước sốt, ăn với cơm trắng.",
+    "zh": "最经典的中式家常菜：鸡蛋嫩滑，西红柿酸甜多汁，配米饭刚刚好。"
+  },
+  "prepMin": 7,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "tomato",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng 4 quả vừa, cắt múi",
+        "zh": "约4个中等大小，切块"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 4,
+      "unit": "piece"
+    },
+    {
+      "id": "salt",
+      "amount": 0.75,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "chia đôi: cho trứng và cho cà chua",
+        "zh": "分两份：一份打蛋，一份炒西红柿"
+      }
+    },
+    {
+      "id": "white_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 60,
+      "unit": "ml",
+      "note": {
+        "vi": "60–120 ml, tùy muốn nhiều sốt",
+        "zh": "60到120毫升，按想要的汤汁多少"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cà chua cắt múi, hành lá thái nhỏ. Đánh trứng với một nửa phần muối, tiêu trắng, dầu mè và rượu Thiệu Hưng (nếu dùng).",
+        "zh": "西红柿切块，小葱切葱花。鸡蛋加一半的盐、白胡椒粉、香油和绍兴料酒（可不放）打散。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng 2 thìa canh dầu ở lửa vừa lớn, đổ trứng vào, đảo nhẹ đến khi trứng vừa đông nhưng còn mềm. Múc ra đĩa.",
+        "zh": "中大火烧热2汤匙油，倒入蛋液，轻轻推炒到刚刚凝固、还嫩的时候盛出。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho phần dầu còn lại vào chảo, xào cà chua và hành lá khoảng 1 phút.",
+        "zh": "锅里倒入剩下的油，下西红柿和葱花翻炒约1分钟。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Thêm đường, phần muối còn lại và nước, rồi cho trứng trở lại chảo. Đậy nắp, nấu 1–2 phút cho cà chua mềm.",
+        "zh": "加入白糖、剩下的盐和清水，再把鸡蛋倒回锅里。盖上锅盖煮1到2分钟，让西红柿变软。"
+      },
+      "timerSec": 90
+    },
+    {
+      "text": {
+        "vi": "Mở nắp, đảo đều và đun thêm chút nữa nếu sốt còn loãng. Ăn với cơm trắng.",
+        "zh": "打开锅盖翻炒均匀，汤汁太稀就再收一收。配白米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Chọn cà chua chín đỏ, hơi mềm thì món có nhiều nước sốt hơn.",
+      "zh": "选熟透、偏软的西红柿，炒出来汤汁更多。"
+    },
+    {
+      "vi": "Đường giúp cân vị chua của cà chua; giảm nếu bạn không thích ngọt.",
+      "zh": "白糖用来平衡西红柿的酸味，不喜欢甜可以少放。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào trứng quá lâu ở bước đầu khiến trứng khô và cứng.",
+      "zh": "第一步鸡蛋炒得太久，会变老变干。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay. Còn thừa thì cho vào hộp kín để tủ lạnh, ăn trong 1 ngày.",
+    "zh": "现做现吃最好。吃不完可密封冷藏，1天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "scallion",
+      "with": {
+        "vi": "Ngò rí, hoặc bỏ qua",
+        "zh": "香菜，或者不放"
+      }
+    },
+    {
+      "id": "white_pepper",
+      "with": {
+        "vi": "Tiêu đen",
+        "zh": "黑胡椒粉"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 2,
+    "tired": 2,
+    "no_motivation": 2,
+    "sad": 2,
+    "lonely": 1
+  },
+  "weather": [
+    "cool",
+    "rainy",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Chinese Tomato Egg Stir-fry (番茄炒鸡蛋)",
+    "publisher": "The Woks of Life (Sarah Leung)",
+    "url": "https://thewoksoflife.com/stir-fried-tomato-and-egg/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "red",
+    "yellow"
+  ]
+}

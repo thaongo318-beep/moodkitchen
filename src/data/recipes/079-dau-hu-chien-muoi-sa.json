@@ -1,0 +1,168 @@
+{
+  "id": "dau-hu-chien-muoi-sa",
+  "name": {
+    "vi": "Đậu hủ chiên muối sả",
+    "zh": "越式香茅盐煎豆腐"
+  },
+  "intlName": "Vietnamese lemongrass salt fried tofu",
+  "cuisine": "vn",
+  "dishType": "rice",
+  "description": {
+    "vi": "Đậu hủ áo hỗn hợp sả, ớt, muối rồi chiên vàng giòn, rưới thêm sả tỏi phi, ăn kèm kinh giới và tía tô.",
+    "zh": "豆腐裹上香茅、辣椒和盐腌一会儿，煎到金黄酥脆，再浇上炒香的蒜末香茅，配越南香草一起吃。"
+  },
+  "prepMin": 10,
+  "cookMin": 15,
+  "restMin": 15,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "firm_tofu",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "4 bìa đậu, cắt miếng",
+        "zh": "4块豆腐，切块"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhuyễn",
+        "zh": "剁成细末"
+      }
+    },
+    {
+      "id": "spur_chili",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切碎"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "garlic",
+      "amount": 20,
+      "unit": "g",
+      "note": {
+        "vi": "khoảng nửa củ, băm nhỏ",
+        "zh": "约半头蒜，切末"
+      }
+    },
+    {
+      "id": "msg",
+      "unit": "pinch",
+      "optional": true
+    },
+    {
+      "id": "oil",
+      "unit": "to_taste",
+      "note": {
+        "vi": "đủ để chiên đậu",
+        "zh": "够煎豆腐的量"
+      }
+    },
+    {
+      "id": "mint_herbs",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "kinh giới, tía tô ăn kèm",
+        "zh": "越南荆芥、紫苏，配着吃"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trộn sả, ớt, muối và bột ngọt (nếu dùng). Áo hỗn hợp lên đậu hủ, để thấm khoảng 15 phút.",
+        "zh": "把香茅末、辣椒碎、盐和味精（可不放）拌匀，裹在豆腐上，腌约15分钟。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Đun dầu thật nóng. Thấm khô đậu cho đỡ bắn dầu rồi chiên, lật đến khi hai mặt vàng giòn.",
+        "zh": "把油烧到够热。豆腐表面擦干以免溅油，下锅煎，翻面煎到两面金黄酥脆。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chắt bớt dầu. Phi thơm tỏi trong chảo, cho phần sả ớt còn lại vào xào đến khi vàng, rưới lên đậu. Ăn kèm kinh giới, tía tô.",
+        "zh": "把锅里多余的油倒出，留少许炒香蒜末，再把剩下的香茅辣椒末炒到金黄，浇在豆腐上，配荆芥和紫苏一起吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Gạt bớt sả trên mặt đậu trước khi chiên để sả không cháy đen, phần sả đó dùng để phi rưới lên sau.",
+      "zh": "下锅前把豆腐表面的香茅末抖掉一些，免得煎焦，抖下来的香茅留着最后炒香浇在上面。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Lật đậu quá sớm: lớp vỏ chưa kịp giòn, đậu dễ vỡ.",
+      "zh": "翻面太早，外皮还没煎硬，豆腐容易碎。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; đồ dư để tủ lạnh 1–2 ngày, áp chảo lại cho giòn.",
+    "zh": "现煎现吃最好吃；吃不完冷藏1到2天，用平底锅回煎一下恢复酥脆。"
+  },
+  "substitutions": [
+    {
+      "id": "spur_chili",
+      "with": {
+        "vi": "Ớt bột",
+        "zh": "辣椒粉"
+      }
+    }
+  ],
+  "moods": {
+    "no_motivation": 2,
+    "homesick": 2,
+    "happy": 1,
+    "tired": 1
+  },
+  "weather": [
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "Đậu Hủ Chiên Muối Sả",
+    "publisher": "Cookpad Vietnam (Rose Truong)",
+    "url": "https://cookpad.com/vn/cong-thuc/15170964",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow"
+  ]
+}

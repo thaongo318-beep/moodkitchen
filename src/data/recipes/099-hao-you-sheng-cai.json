@@ -1,0 +1,203 @@
+{
+  "id": "hao-you-sheng-cai",
+  "name": {
+    "vi": "Xà lách trần rưới sốt dầu hào",
+    "zh": "蚝油生菜"
+  },
+  "intlName": "Cantonese lettuce with oyster sauce",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Xà lách chần qua nước sôi vài giây cho vừa mềm, rưới sốt dầu hào tỏi phi nóng hổi. Mười lăm phút là có đĩa rau xanh giòn ngọt.",
+    "zh": "生菜在开水里烫几秒就捞出，保持脆嫩，再浇上热乎乎的蒜蓉蚝油汁。十五分钟就能端出一盘清爽的绿叶菜。"
+  },
+  "prepMin": 5,
+  "cookMin": 10,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "lettuce",
+      "amount": 340,
+      "unit": "g",
+      "note": {
+        "vi": "3 cây xà lách romaine; hoặc 1 cây xà lách cuộn",
+        "zh": "3棵罗马生菜，也可以用1个球生菜"
+      }
+    },
+    {
+      "id": "oyster_sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "dầu hào chay hoặc dầu hào thường",
+        "zh": "素蚝油或普通蚝油都行"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "dầu đậu phộng hoặc dầu ăn; thêm vài giọt cho nồi nước chần",
+        "zh": "花生油或普通食用油；另备几滴放进焯菜的水里"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 5,
+      "unit": "piece",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "pinch",
+      "note": {
+        "vi": "cho vào nồi nước chần",
+        "zh": "放进焯菜的水里"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "để pha sốt, chưa tính nước chần",
+        "zh": "调汁用，焯菜的水另算"
+      }
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste",
+      "note": {
+        "vi": "pha một bát nước đá",
+        "zh": "准备一大碗冰水"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "bowl",
+    "strainer",
+    "knife"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cắt bỏ phần gốc cứng, bổ đôi xà lách theo chiều dọc, rửa dưới vòi nước lạnh rồi để thật ráo. Chuẩn bị một bát nước đá.",
+        "zh": "切掉生菜老根，顺长切成两半，用冷水冲洗干净，沥干水分。准备一大碗冰水。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi một nồi nước, cho vài giọt dầu và chút muối. Tắt bếp, thả xà lách vào đảo khoảng 10 giây đến khi vừa mềm. Vớt ngay, thả vào nước đá, rồi để ráo, thấm khô và xếp ra đĩa.",
+        "zh": "烧开一锅水，滴几滴油、撒一小撮盐。关火后放入生菜，翻动10秒左右，刚变软就捞出，马上过冰水，再沥干、用厨房纸吸干，摆进盘子里。"
+      },
+      "timerSec": 10
+    },
+    {
+      "text": {
+        "vi": "Trong bát nhỏ, trộn dầu hào, xì dầu, đường với 1 thìa canh nước.",
+        "zh": "小碗里放蚝油、生抽和糖，加1汤匙清水搅匀，调成料汁。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun dầu trong chảo nhỏ ở lửa vừa, cho tỏi vào đảo vài giây đến khi thơm. Đổ bát sốt vào, hạ lửa vừa nhỏ, khuấy khoảng 1 phút đến khi sốt sánh và sủi bọt; khô quá thì thêm chút nước.",
+        "zh": "小锅中火烧热油，下蒜末炒几秒出香味。倒入料汁，转中小火，边煮边搅1分钟左右，煮到汤汁浓稠冒泡；太干就加点水。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Rưới sốt lên xà lách và ăn ngay.",
+        "zh": "把料汁浇在生菜上，马上开吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Chút dầu và muối trong nước chần giúp xà lách giữ màu xanh.",
+      "zh": "焯水时加点油和盐，生菜能保持翠绿。"
+    },
+    {
+      "vi": "Nấu sốt đủ 1 phút cho dầu hào chín, sốt mới hết mùi sống.",
+      "zh": "料汁要煮够1分钟，把蚝油煮透，才不会有生味。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Chần xà lách quá lâu làm rau nhũn và có vị đắng; chỉ cần 20–30 giây là tối đa.",
+      "zh": "生菜烫太久会变软发苦，最多20到30秒就要捞出来。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn ngay; xà lách để lâu sẽ ra nước và mất giòn.",
+    "zh": "最好现做现吃，放久了生菜会出水，不再脆嫩。"
+  },
+  "substitutions": [
+    {
+      "id": "oyster_sauce",
+      "with": {
+        "vi": "Dầu hào chay (món thành món chay)",
+        "zh": "素蚝油，做成纯素版"
+      }
+    },
+    {
+      "id": "lettuce",
+      "with": {
+        "vi": "Xà lách cuộn (iceberg)",
+        "zh": "球生菜"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 2,
+    "no_motivation": 2,
+    "no_appetite": 2,
+    "stressed": 1
+  },
+  "weather": [
+    "hot",
+    "humid",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "student"
+  ],
+  "source": {
+    "title": "Cantonese Lettuce with Oyster Sauce (蚝油生菜)",
+    "publisher": "Omnivore's Cookbook (Maggie Zhu)",
+    "url": "https://omnivorescookbook.com/lettuce-with-oyster-sauce/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "green",
+    "brown"
+  ]
+}

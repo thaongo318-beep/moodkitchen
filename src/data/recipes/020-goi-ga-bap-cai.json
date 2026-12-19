@@ -1,0 +1,241 @@
+{
+  "id": "goi-ga-bap-cai",
+  "name": {
+    "vi": "Gỏi gà bắp cải",
+    "zh": "越南鸡丝卷心菜沙拉"
+  },
+  "intlName": "Vietnamese chicken and cabbage salad",
+  "cuisine": "vn",
+  "dishType": "salad",
+  "description": {
+    "vi": "Gà luộc xé phay trộn bắp cải, cà rốt, táo, rau thơm và đậu phộng, nước trộn chua ngọt.",
+    "zh": "煮鸡肉撕成丝，拌上卷心菜、胡萝卜、苹果、香草和花生，酱汁酸甜开胃。"
+  },
+  "prepMin": 32,
+  "cookMin": 35,
+  "restMin": 60,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_breast",
+      "amount": 250,
+      "unit": "g",
+      "note": {
+        "vi": "loại còn xương, bỏ da",
+        "zh": "带骨去皮"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "lát mỏng",
+        "zh": "薄片"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "2 thìa luộc gà, 2 thìa pha nước trộn",
+        "zh": "2汤匙煮鸡，2汤匙调汁"
+      }
+    },
+    {
+      "id": "cabbage",
+      "unit": "to_taste",
+      "note": {
+        "vi": "khoảng 4 cốc (1 lít) sau khi thái sợi",
+        "zh": "切丝后约4杯（1升）"
+      }
+    },
+    {
+      "id": "carrot",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "bào sợi",
+        "zh": "擦丝"
+      }
+    },
+    {
+      "id": "apple",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "bỏ lõi, thái sợi",
+        "zh": "去核切丝"
+      }
+    },
+    {
+      "id": "cilantro",
+      "amount": 125,
+      "unit": "ml",
+      "note": {
+        "vi": "thái thô",
+        "zh": "粗切"
+      }
+    },
+    {
+      "id": "mint_herbs",
+      "amount": 125,
+      "unit": "ml",
+      "note": {
+        "vi": "lá bạc hà, thái thô",
+        "zh": "薄荷叶，粗切"
+      }
+    },
+    {
+      "id": "peanut",
+      "amount": 125,
+      "unit": "ml",
+      "note": {
+        "vi": "không muối, giã dập",
+        "zh": "无盐，压碎"
+      }
+    },
+    {
+      "id": "rice_vinegar",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "lime",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "nước cốt",
+        "zh": "挤汁"
+      }
+    },
+    {
+      "id": "sriracha",
+      "amount": 1.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "băm",
+        "zh": "切末"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board",
+    "bowl",
+    "grater"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho gà, gừng và 2 thìa canh nước mắm vào nồi nước, đun liu riu khoảng 20 phút. Tắt bếp, để gà ngâm thêm 15 phút.",
+        "zh": "鸡胸肉、姜片和2汤匙鱼露放进锅里加水，小火微滚煮约20分钟。关火后让鸡肉在汤里再泡15分钟。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Vớt gà ra để nguội, xé sợi và bỏ xương.",
+        "zh": "捞出鸡肉放凉，撕成丝，去掉骨头。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trong tô lớn, trộn gà với bắp cải, cà rốt, táo, ngò, bạc hà và một nửa phần đậu phộng.",
+        "zh": "在大碗里把鸡丝和卷心菜、胡萝卜、苹果、香菜、薄荷以及一半花生碎拌在一起。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Pha phần nước mắm còn lại với giấm, đường, nước cốt chanh, tương ớt và tỏi, khuấy tan đường rồi rưới lên gỏi, trộn đều.",
+        "zh": "把剩下的鱼露和米醋、糖、青柠汁、辣椒酱、蒜末调匀，搅到糖化开，淋在沙拉上拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để tủ lạnh ít nhất 1 giờ cho thấm, rắc phần đậu phộng còn lại khi ăn.",
+        "zh": "放冰箱至少1小时让味道融合，吃之前撒上剩下的花生碎。"
+      },
+      "timerSec": 3600
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bắp cải thái càng mỏng gỏi càng giòn và dễ thấm.",
+      "zh": "卷心菜切得越细，沙拉越脆也越入味。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Trộn nước sốt quá sớm rồi để lâu, rau ra nhiều nước.",
+      "zh": "太早拌酱汁又放太久，菜会出很多水。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 1 ngày; ngon nhất trong ngày.",
+    "zh": "密封冷藏1天，当天吃最好。"
+  },
+  "substitutions": [
+    {
+      "id": "peanut",
+      "with": {
+        "vi": "Hành phi, nếu dị ứng đậu phộng",
+        "zh": "油葱酥（花生过敏时）"
+      }
+    },
+    {
+      "id": "apple",
+      "with": {
+        "vi": "Bỏ qua, hoặc thêm hành tây ngâm giấm",
+        "zh": "不放，或加醋泡洋葱"
+      }
+    }
+  ],
+  "moods": {
+    "no_appetite": 3,
+    "happy": 2,
+    "stressed": 1,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "summer",
+    "spring"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Goi Ga (Chicken and Cabbage Salad)",
+    "publisher": "Foodland Ontario, Government of Ontario",
+    "url": "https://www.ontario.ca/foodland/recipes/goi-ga-chicken-and-cabbage-salad",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "white",
+    "green",
+    "orange"
+  ]
+}

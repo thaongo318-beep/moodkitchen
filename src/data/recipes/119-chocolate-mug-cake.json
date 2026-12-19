@@ -1,0 +1,168 @@
+{
+  "id": "chocolate-mug-cake",
+  "name": {
+    "vi": "Bánh sô cô la trong cốc quay lò vi sóng",
+    "zh": "微波炉巧克力马克杯蛋糕"
+  },
+  "intlName": "Microwave chocolate mug cake",
+  "cuisine": "us",
+  "dishType": "dessert",
+  "description": {
+    "vi": "Trộn bột, đường, ca cao, trứng, sữa và dầu ngay trong cốc, quay lò vi sóng chưa đến 2 phút là có một chiếc bánh sô cô la nóng cho riêng mình.",
+    "zh": "面粉、糖、可可粉、鸡蛋、牛奶和油直接在马克杯里拌好，微波炉转不到2分钟，就有一个热乎乎的巧克力蛋糕，正好一个人吃。"
+  },
+  "prepMin": 5,
+  "cookMin": 2,
+  "difficulty": "easy",
+  "servings": 1,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "self_raising_flour",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "đường cát mịn (caster)",
+        "zh": "细砂糖"
+      }
+    },
+    {
+      "id": "cocoa_powder",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "egg",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "cỡ vừa",
+        "zh": "中等大小"
+      }
+    },
+    {
+      "id": "milk",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "oil",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "dầu thực vật hoặc dầu hướng dương",
+        "zh": "植物油或葵花籽油"
+      }
+    },
+    {
+      "id": "vanilla",
+      "unit": "to_taste",
+      "note": {
+        "vi": "vài giọt",
+        "zh": "几滴"
+      }
+    },
+    {
+      "id": "chocolate_chips",
+      "amount": 2,
+      "unit": "tbsp",
+      "optional": true,
+      "note": {
+        "vi": "hoặc các loại hạt, nho khô",
+        "zh": "也可以换成坚果或葡萄干"
+      }
+    }
+  ],
+  "tools": [
+    "microwave"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Chọn chiếc cốc to nhất bạn có. Cho bột mì, đường, ca cao vào trộn đều, đập trứng vào và trộn hết mức có thể; còn vài chỗ bột khô cũng không sao.",
+        "zh": "选家里最大的马克杯。放入面粉、糖和可可粉拌匀，打入鸡蛋尽量拌开，有一点干粉也没关系。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Thêm sữa, dầu và vài giọt vani, khuấy đến khi mịn. Nếu dùng sô cô la chip, hạt hay nho khô thì trộn vào lúc này.",
+        "zh": "加入牛奶、油和几滴香草精，搅拌到顺滑。要加巧克力豆、坚果或葡萄干的话，这时拌进去。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đặt cốc vào giữa lò vi sóng, quay ở mức cao 1 phút 30 giây đến 2 phút, đến khi bánh ngừng nở và sờ thấy chắc mặt.",
+        "zh": "把杯子放在微波炉正中间，高火加热1分30秒到2分钟，直到蛋糕不再膨胀、摸起来表面结实。"
+      },
+      "timerSec": 90
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Thay vani bằng tinh dầu cam hoặc bạc hà để đổi vị; ăn kèm một viên kem vani càng ngon.",
+      "zh": "香草精可以换成橙子或薄荷香精；配一球香草冰淇淋更好吃。"
+    },
+    {
+      "vi": "Cốc và bánh rất nóng khi vừa lấy ra, nên cầm bằng khăn hoặc găng tay.",
+      "zh": "刚拿出来时杯子和蛋糕都很烫，要垫着毛巾或戴手套拿。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dùng cốc nhỏ: bánh nở mạnh và tràn ra ngoài.",
+      "zh": "用小杯子：蛋糕膨胀得厉害，会溢出来。"
+    }
+  ],
+  "storage": {
+    "vi": "Bánh nên ăn ngay khi còn ấm; nguồn không hướng dẫn bảo quản.",
+    "zh": "蛋糕最好趁热吃；原食谱没有说明怎么保存。"
+  },
+  "substitutions": [
+    {
+      "id": "chocolate_chips",
+      "with": {
+        "vi": "Các loại hạt hoặc nho khô",
+        "zh": "坚果或葡萄干"
+      }
+    }
+  ],
+  "moods": {
+    "sad": 3,
+    "treat": 3,
+    "lonely": 2,
+    "stressed": 2,
+    "no_motivation": 2
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Microwave mug cake",
+    "publisher": "BBC Good Food Middle East (member recipe by cabriolet-bird)",
+    "url": "https://www.bbcgoodfoodme.com/recipes/microwave-mug-cake/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "brown"
+  ]
+}

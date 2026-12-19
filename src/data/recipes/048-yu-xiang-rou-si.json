@@ -1,0 +1,269 @@
+{
+  "id": "yu-xiang-rou-si",
+  "name": {
+    "vi": "Thịt heo xào ngư hương",
+    "zh": "鱼香肉丝"
+  },
+  "intlName": "Yu xiang rou si (pork with garlic sauce)",
+  "cuisine": "cn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Thịt heo thái sợi xào cùng mộc nhĩ và rau diếp thân trong sốt chua ngọt cay nhẹ, thơm gừng tỏi. \"Ngư hương\" là tên vị sốt, món không có cá.",
+    "zh": "肉丝配木耳丝、莴笋丝，酸甜微辣，葱姜蒜香味十足。名字叫鱼香，其实一点鱼也没有，是一道特别下饭的川味家常菜。"
+  },
+  "prepMin": 35,
+  "cookMin": 10,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "pork_lean",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "thái sợi",
+        "zh": "切细丝"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 3,
+      "unit": "tbsp",
+      "note": {
+        "vi": "thêm 2 thìa cà phê để ướp thịt",
+        "zh": "另备2茶匙腌肉用"
+      }
+    },
+    {
+      "id": "shaoxing_wine",
+      "amount": 2.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "1 thìa cà phê ướp thịt, 1,5 thìa cà phê cho bát sốt",
+        "zh": "1茶匙腌肉，1.5茶匙调碗汁"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 5,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "2 thìa cà phê ướp thịt, 1 thìa canh cho bát sốt",
+        "zh": "2茶匙腌肉，1汤匙调碗汁"
+      }
+    },
+    {
+      "id": "white_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "cornstarch",
+      "amount": 5.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "1 thìa cà phê ướp thịt, 1,5 thìa canh cho bát sốt",
+        "zh": "1茶匙腌肉，1.5汤匙调碗汁"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 260,
+      "unit": "ml",
+      "note": {
+        "vi": "1,5 thìa canh ướp thịt, 240 ml cho bát sốt",
+        "zh": "1.5汤匙腌肉，240毫升调碗汁"
+      }
+    },
+    {
+      "id": "rice_vinegar",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "doubanjiang",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "ginger",
+      "amount": 2,
+      "unit": "tsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 2,
+      "unit": "tsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "dried_chili",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "khoảng 1/4 cốc",
+        "zh": "约1/4杯"
+      }
+    },
+    {
+      "id": "wood_ear",
+      "amount": 70,
+      "unit": "g",
+      "note": {
+        "vi": "lượng đã ngâm nở, khoảng 1 cốc đầy; thái sợi",
+        "zh": "泡发后的量，约满满1杯，切丝"
+      }
+    },
+    {
+      "id": "celtuce",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "gọt vỏ, thái sợi",
+        "zh": "去皮切丝"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ",
+        "zh": "切葱花"
+      }
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Trộn thịt với phần ướp (2 thìa cà phê dầu, 1 thìa cà phê rượu, 2 thìa cà phê xì dầu, tiêu trắng, 1 thìa cà phê bột bắp, 1,5 thìa canh nước), để 20 phút. Trong lúc chờ, sơ chế các nguyên liệu khác và pha bát sốt từ giấm, đường, xì dầu, rượu, 240 ml nước và bột bắp.",
+        "zh": "肉丝加腌料（2茶匙油、1茶匙料酒、2茶匙生抽、白胡椒粉、1茶匙淀粉和1.5汤匙清水）抓匀，腌20分钟。趁这段时间把其他配料切好，再用醋、糖、生抽、料酒、240毫升清水和淀粉调好碗汁备用。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Đun chảo đến khi bốc khói nhẹ, để lửa lớn, cho 1 thìa canh dầu rồi xào thịt đến khi vừa chuyển màu trắng. Tắt bếp, trút thịt ra đĩa.",
+        "zh": "炒锅烧到微微冒烟，开大火，倒入1汤匙油，下肉丝滑炒到刚刚变白，关火盛出备用。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chảo bẩn thì rửa và lau khô. Để lửa vừa, cho 2 thìa canh dầu và tương đậu cay, xào khoảng 1 phút đến khi dầu ngả đỏ; chỉnh lửa để tương không cháy.",
+        "zh": "锅如果不干净就洗净擦干。中火，倒入2汤匙油和豆瓣酱，炒约1分钟到出红油，注意调节火力，别把酱炒糊。"
+      },
+      "timerSec": 60
+    },
+    {
+      "text": {
+        "vi": "Cho gừng, tỏi và ớt khô vào đảo khoảng 15 giây.",
+        "zh": "放入姜末、蒜末和干辣椒，翻炒约15秒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho mộc nhĩ vào, tăng lửa, xào 30 giây. Chảo khô quá thì thêm vài giọt nước.",
+        "zh": "下木耳丝，转大火翻炒30秒，锅太干可以淋几滴水。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi chảo bắt đầu sủi, khuấy lại bát sốt rồi đổ vào cùng rau diếp thân, hành lá và thịt đã xào. Đảo nhanh cho đều rồi bày ra đĩa.",
+        "zh": "锅里开始冒泡时，把碗汁重新搅匀倒进去，同时放入莴笋丝、葱花和炒好的肉丝，快速翻炒均匀就可以出锅。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Cho chút nước vào phần ướp giúp thịt mềm và mọng hơn.",
+      "zh": "腌肉时加点水，肉丝更嫩更多汁。"
+    },
+    {
+      "vi": "Để thịt vào ngăn đá một lúc cho hơi cứng sẽ dễ thái sợi mỏng.",
+      "zh": "猪肉先冻一会儿，稍微变硬后更容易切成细丝。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào thịt quá lâu ở lần đầu làm thịt khô và dai; chỉ cần vừa đổi màu là vớt ra.",
+      "zh": "第一次炒肉丝时间太长，肉会又干又柴，一变色就要盛出来。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; phần thừa cho vào hộp kín, để tủ lạnh và ăn trong 1–2 ngày.",
+    "zh": "现炒现吃最好，吃不完就密封冷藏，1到2天内吃完。"
+  },
+  "substitutions": [
+    {
+      "id": "celtuce",
+      "with": {
+        "vi": "Măng hoặc cà rốt thái sợi",
+        "zh": "笋丝或胡萝卜丝"
+      }
+    },
+    {
+      "id": "pork_lean",
+      "with": {
+        "vi": "Thịt gà",
+        "zh": "鸡肉"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 2,
+    "happy": 2,
+    "try_new": 2,
+    "treat": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Pork with Garlic Sauce (鱼香肉丝）",
+    "publisher": "The Woks of Life (Judy Leung)",
+    "url": "https://thewoksoflife.com/pork-garlic-sauce/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "red",
+    "black",
+    "green"
+  ]
+}

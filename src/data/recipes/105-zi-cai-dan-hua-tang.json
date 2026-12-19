@@ -1,0 +1,203 @@
+{
+  "id": "zi-cai-dan-hua-tang",
+  "name": {
+    "vi": "Canh rong biển trứng",
+    "zh": "紫菜蛋花汤"
+  },
+  "intlName": "Seaweed egg drop soup",
+  "cuisine": "cn",
+  "dishType": "soup",
+  "description": {
+    "vi": "Canh trong với rong biển khô, trứng đánh thành dải mỏng và chút tép khô phi thơm. Năm phút là xong một nồi canh nóng.",
+    "zh": "清汤里漂着紫菜和薄薄的蛋花，虾皮先用油炒香，汤味特别鲜。五分钟就能煮好一锅热汤。"
+  },
+  "prepMin": 2,
+  "cookMin": 3,
+  "difficulty": "easy",
+  "servings": 4,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "dried_laver",
+      "amount": 7,
+      "unit": "g",
+      "note": {
+        "vi": "xé miếng nhỏ",
+        "zh": "撕成小块"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "đánh tan",
+        "zh": "打散"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "scallion",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái nhỏ, để riêng phần trắng và phần lá",
+        "zh": "切葱花，葱白和葱绿分开"
+      }
+    },
+    {
+      "id": "dried_shrimp",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_vinegar",
+      "amount": 0.5,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "white_pepper",
+      "unit": "pinch",
+      "note": {
+        "vi": "khoảng 1/8 thìa cà phê",
+        "zh": "约1/8茶匙"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 1000,
+      "unit": "ml"
+    }
+  ],
+  "tools": [
+    "pot",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đun dầu trong nồi ở lửa vừa, cho tép khô và phần hành trắng vào phi đến khi thơm và hơi vàng. Canh kỹ kẻo cháy.",
+        "zh": "锅里放油中火烧热，下虾皮和葱白炒到出香味、微微发黄，注意别炒糊。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cẩn thận đổ 1000 ml nước vào, đun sôi.",
+        "zh": "小心倒入1000毫升清水，大火烧开。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi nước sôi, một tay rót trứng thành dòng mảnh, tay kia dùng muỗng khuấy nước theo một chiều để trứng thành dải.",
+        "zh": "水开后，一只手把蛋液细细地倒进锅里，另一只手用勺子顺着一个方向搅动，让蛋液散成蛋花。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khi trứng đã thành dải, thả rong biển vào, đun lửa nhỏ khoảng 30 giây.",
+        "zh": "蛋花成形后放入撕碎的紫菜，小火煮30秒左右。"
+      },
+      "timerSec": 30
+    },
+    {
+      "text": {
+        "vi": "Tắt bếp, nêm xì dầu, giấm đen, dầu mè, muối và tiêu trắng cho vừa ăn. Rắc hành lá rồi múc ra ăn nóng.",
+        "zh": "关火，加生抽、香醋、香油、盐和白胡椒粉调味，撒上葱绿，趁热盛出。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Rong biển khô thường đã sạch; nếu trên gói ghi cần rửa thì rửa nhanh bằng nước lạnh rồi để ráo. Đừng nhầm với tảo bẹ dày.",
+      "zh": "紫菜一般已经洗干净了，包装上要求清洗的话就用冷水快速冲一下沥干。别和厚实的海带搞混。"
+    },
+    {
+      "vi": "Thay nước lọc bằng nước dùng gà hoặc rau không muối thì canh đậm đà hơn.",
+      "zh": "把清水换成无盐的鸡汤或蔬菜高汤，汤味更浓。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Đổ trứng khi nước chưa sôi hoặc đổ ồ ạt, trứng sẽ vón cục thay vì thành dải mỏng.",
+      "zh": "水没开就倒蛋液，或者一下子倒太多，蛋花会结成疙瘩，不够薄。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; để lâu rong biển nhũn và trứng bị dai.",
+    "zh": "现煮现喝最好，放久了紫菜会烂，蛋花也会变老。"
+  },
+  "substitutions": [
+    {
+      "id": "dried_shrimp",
+      "with": {
+        "vi": "Tôm khô loại thường, ngâm mềm rồi băm nhỏ",
+        "zh": "普通虾米泡软后切碎"
+      }
+    },
+    {
+      "id": "water",
+      "with": {
+        "vi": "Nước dùng gà hoặc nước dùng rau không muối",
+        "zh": "无盐鸡汤或蔬菜高汤"
+      }
+    }
+  ],
+  "moods": {
+    "tired": 3,
+    "no_motivation": 3,
+    "lonely": 2,
+    "homesick": 2
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot",
+    "beginner",
+    "solo",
+    "student"
+  ],
+  "source": {
+    "title": "Seaweed Egg Drop Soup (紫菜蛋花汤)",
+    "publisher": "Red House Spice (Wei Guo)",
+    "url": "https://redhousespice.com/seaweed-egg-drop-soup/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "black",
+    "green"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "kimchi-jjigae",
+  "name": {
+    "vi": "Canh kim chi thịt ba chỉ",
+    "zh": "韩式泡菜汤"
+  },
+  "intlName": "Kimchi jjigae",
+  "cuisine": "kr",
+  "dishType": "soup",
+  "description": {
+    "vi": "Canh kim chi chua cay, có thịt ba chỉ và đậu phụ, ăn với cơm nóng cho ngày se lạnh.",
+    "zh": "酸辣开胃的泡菜汤，加入五花肉和豆腐，配一碗热米饭，最适合微凉的天气。"
+  },
+  "prepMin": 12,
+  "cookMin": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "kimchi",
+      "amount": 450,
+      "unit": "g",
+      "note": {
+        "vi": "cắt miếng vừa ăn, lấy thêm 60 ml nước kim chi",
+        "zh": "切成小块，另取60毫升泡菜汁"
+      }
+    },
+    {
+      "id": "pork_belly",
+      "amount": 225,
+      "unit": "g",
+      "note": {
+        "vi": "hoặc thịt nạc vai",
+        "zh": "也可以用猪梅花肉"
+      }
+    },
+    {
+      "id": "firm_tofu",
+      "amount": 200,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "nửa hộp, cắt miếng dày 1,3 cm",
+        "zh": "半盒，切成1.3厘米厚的块"
+      }
+    },
+    {
+      "id": "scallion",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "onion",
+      "amount": 150,
+      "unit": "g",
+      "note": {
+        "vi": "1 củ vừa, thái lát",
+        "zh": "1个中等大小，切丝"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "gochugaru",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "gochujang",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sesame_oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "chicken_stock",
+      "amount": 480,
+      "unit": "ml",
+      "note": {
+        "vi": "trang gốc dùng nước dùng cá cơm; nước dùng gà hoặc bò đều được",
+        "zh": "原菜谱用小鱼干高汤，鸡汤或牛肉汤也可以"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Kim chi cắt miếng vừa ăn. Thịt thái miếng vừa ăn, đậu phụ cắt miếng dày 1,3 cm, hành tây thái lát. Cắt xéo 2 cây hành lá, cây còn lại thái nhỏ để rắc lúc cuối.",
+        "zh": "泡菜切成小块。猪肉切成一口大小，豆腐切成1.3厘米厚的块，洋葱切丝。2根小葱斜切成段，剩下1根切葱花，最后撒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho kim chi và nước kim chi vào nồi nông, thêm thịt, hành tây và hành lá cắt xéo. Cho muối, đường, ớt bột và tương ớt gochujang, rưới dầu mè lên trên rồi đổ nước dùng vào.",
+        "zh": "浅口锅里放入泡菜和泡菜汁，再放猪肉、洋葱和斜切的葱段。加入盐、白糖、韩式辣椒粉和韩式辣酱，淋上香油，倒入高汤。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy nắp, nấu lửa vừa lớn 10 phút.",
+        "zh": "盖上锅盖，中大火煮10分钟。"
+      },
+      "timerSec": 600
+    },
+    {
+      "text": {
+        "vi": "Mở nắp, dùng thìa khuấy cho gia vị tan đều, xếp đậu phụ lên trên. Đậy nắp lại, nấu lửa vừa thêm 10–15 phút.",
+        "zh": "打开锅盖，用勺子把调料搅匀，把豆腐铺在上面。再盖上锅盖，中火煮10到15分钟。"
+      },
+      "timerSec": 720
+    },
+    {
+      "text": {
+        "vi": "Rắc hành lá thái nhỏ, tắt bếp và dọn ra ngay cùng cơm nóng.",
+        "zh": "撒上葱花，关火，趁热配米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Kim chi lên men lâu, chua rõ thì canh ngon nhất. Kim chi còn mới thì lấy phần cần dùng cho vào hũ kín để ở nhiệt độ phòng khoảng 2 ngày cho chua.",
+      "zh": "发酵够久、酸味明显的泡菜做汤最好吃。泡菜还新的话，把要用的量装进密封罐，放在室温下约2天就会变酸。"
+    },
+    {
+      "vi": "Trang gốc tự nấu nước dùng từ cá cơm khô, củ cải, tảo bẹ và rễ hành; dùng nước dùng gà hoặc bò cho nhanh cũng được.",
+      "zh": "原菜谱是用小鱼干、白萝卜、海带和葱根自己熬高汤；图省事用鸡汤或牛肉汤也行。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Nấu không đậy nắp, nước bay hơi nhiều làm canh bị cạn.",
+      "zh": "煮的时候不盖锅盖，水分蒸发太多，汤会变干。"
+    }
+  ],
+  "storage": {
+    "vi": "Để tủ lạnh trong hộp kín 2–3 ngày, đun sôi lại trước khi ăn.",
+    "zh": "密封冷藏可保存2到3天，吃前重新煮开。"
+  },
+  "substitutions": [
+    {
+      "id": "pork_belly",
+      "with": {
+        "vi": "Thịt gà, hoặc thịt bò phần mềm",
+        "zh": "鸡肉，或者比较嫩的牛肉"
+      }
+    },
+    {
+      "id": "chicken_stock",
+      "with": {
+        "vi": "Nước dùng cá cơm khô tự nấu",
+        "zh": "自己熬的小鱼干高汤"
+      }
+    },
+    {
+      "id": "firm_tofu",
+      "with": {
+        "vi": "Đậu phụ hơi mềm",
+        "zh": "嫩一点的豆腐"
+      }
+    }
+  ],
+  "moods": {
+    "sad": 2,
+    "stressed": 2,
+    "irritated": 2,
+    "try_new": 2,
+    "no_appetite": 2,
+    "lonely": 1,
+    "treat": 1
+  },
+  "weather": [
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "one_pot"
+  ],
+  "source": {
+    "title": "Kimchi stew (Kimchi-jjigae)",
+    "publisher": "Maangchi",
+    "url": "https://www.maangchi.com/recipe/kimchi-jjigae",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "red",
+    "white"
+  ]
+}

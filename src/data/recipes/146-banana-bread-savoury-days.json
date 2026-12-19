@@ -1,0 +1,195 @@
+{
+  "id": "banana-bread-savoury-days",
+  "name": {
+    "vi": "Bánh mì chuối (banana bread)",
+    "zh": "香蕉面包"
+  },
+  "intlName": "Banana bread",
+  "cuisine": "us",
+  "dishType": "bread",
+  "group": "baking",
+  "description": {
+    "vi": "Bánh chuối nướng khuôn chữ nhật kiểu quick bread: trộn bằng phới tay, không cần máy đánh trứng, ẩm thơm, có thể thêm sô cô la chip. Mẻ này ra 2 ổ nhỏ.",
+    "zh": "美式快手香蕉面包，用手动打蛋器拌匀就行，不用电动打蛋器，口感湿润香甜，可以加巧克力豆。这一份能烤2条小吐司模。"
+  },
+  "prepMin": 15,
+  "cookMin": 50,
+  "difficulty": "easy",
+  "servings": 8,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "banana",
+      "amount": 300,
+      "unit": "g",
+      "note": {
+        "vi": "chuối chín, dằm nhuyễn",
+        "zh": "熟透的香蕉，压成泥"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 160,
+      "unit": "g",
+      "scale": "taste"
+    },
+    {
+      "id": "oil",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "milk",
+      "amount": 120,
+      "unit": "ml",
+      "note": {
+        "vi": "không đường",
+        "zh": "无糖"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "khoảng 60–65 g cả vỏ",
+        "zh": "带壳约60到65克"
+      }
+    },
+    {
+      "id": "all_purpose_flour",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking_soda",
+      "amount": 5,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "amount": 2,
+      "unit": "g"
+    },
+    {
+      "id": "chocolate_chips",
+      "amount": 100,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "bowl",
+    "strainer",
+    "mold",
+    "oven"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm nóng lò 175°C hai lửa trên dưới trong 10–15 phút (khuôn màu sẫm thì 165°C). Lót giấy nến hai khuôn chữ nhật 16 × 8 × 6 cm, hoặc quét bơ rồi rắc bột và gõ bỏ bột thừa.",
+        "zh": "烤箱上下火175°C预热10到15分钟（深色模具用165°C）。两个16×8×6厘米的长方形模具铺油纸，或刷黄油撒面粉后磕掉多余的粉。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Dằm chuối thật nhuyễn trong một bát lớn, cho đường, dầu, sữa và trứng vào trộn đều.",
+        "zh": "香蕉在大碗里彻底压成泥，加入白糖、油、牛奶和鸡蛋拌匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trộn bột mì, baking soda và muối rồi rây vào bát chuối, đánh đến khi bột mịn.",
+        "zh": "面粉、小苏打和盐混合后筛进香蕉糊里，搅到面糊顺滑。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nếu dùng sô cô la chip, trộn vào khoảng 3/4, giữ lại một ít rắc mặt. Đổ bột vào khuôn khoảng 3/4.",
+        "zh": "如果加巧克力豆，先拌进去大约四分之三，留一点撒在表面。面糊倒进模具，约四分之三满。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng 50–60 phút đến khi mặt vàng, ấn nhẹ thấy đàn hồi và xiên que vào giữa rút ra khô. Nướng khuôn cupcake thì chỉ cần 20–25 phút.",
+        "zh": "烤50到60分钟，表面金黄、轻按会回弹、牙签插进中间拔出来是干的就好了。用纸杯蛋糕模烤只要20到25分钟。"
+      },
+      "timerSec": 3000
+    },
+    {
+      "text": {
+        "vi": "Lấy ra, úp bánh lên rá và để nguội hẳn. Vỏ bánh sẽ khá sẫm màu, đó là bình thường.",
+        "zh": "出炉后倒扣在晾网上，放到完全凉透。外皮颜色会比较深，属于正常。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Ăn một mình: mẻ ra 2 ổ nhỏ, ăn một ổ và gói kín ổ còn lại cấp đông; hoặc nướng thành bánh cupcake để lấy từng cái.",
+      "zh": "一个人吃：这份能做2小条，吃一条，另一条包好冷冻；也可以烤成纸杯蛋糕，吃一个拿一个。"
+    },
+    {
+      "vi": "Có cho sô cô la chip thì có thể bớt đường, nhưng đừng giảm quá nhiều vì bánh sẽ nhanh khô.",
+      "zh": "加了巧克力豆可以少放点糖，但别减太多，否则面包很快会变干。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Ruột bánh ướt dính mà vỏ đã khô: lò quá nóng; nên dùng lò nướng thường hai lửa trên dưới.",
+      "zh": "里面湿黏、外面已经干了，多半是烤箱温度太高；最好用普通上下火烤箱。"
+    }
+  ],
+  "storage": {
+    "vi": "Bọc kín từng phần đã cắt rồi cấp đông, rã đông trong ngăn mát và hâm nhanh bằng lò vi sóng khi ăn.",
+    "zh": "切好的面包分份包紧冷冻，吃前放冷藏解冻，再用微波炉稍微热一下。"
+  },
+  "substitutions": [
+    {
+      "id": "oil",
+      "with": {
+        "vi": "60 ml dầu đậu phộng + 60 ml dầu dừa",
+        "zh": "60毫升花生油加60毫升椰子油"
+      }
+    },
+    {
+      "id": "sugar",
+      "with": {
+        "vi": "Đường nâu",
+        "zh": "红糖"
+      }
+    }
+  ],
+  "moods": {
+    "sad": 2,
+    "lonely": 2,
+    "treat": 2,
+    "happy": 2,
+    "homesick": 1
+  },
+  "weather": [
+    "rainy",
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo",
+    "leftovers"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "source": {
+    "title": "Cách làm bánh chuối “thần thánh”",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/banh-chuoi-than-thanh/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

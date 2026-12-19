@@ -1,0 +1,151 @@
+{
+  "id": "mango-lassi",
+  "name": {
+    "vi": "Sữa chua xoài xay kiểu Ấn (mango lassi)",
+    "zh": "芒果拉西"
+  },
+  "intlName": "Mango lassi",
+  "cuisine": "in",
+  "dishType": "drink",
+  "description": {
+    "vi": "Xoài chín xay cùng sữa chua, chút mật ong và bạch đậu khấu, thêm nước cốt chanh và một nhúm muối, rót ra ly đá.",
+    "zh": "熟芒果和酸奶一起打匀，加少许蜂蜜和小豆蔻，再挤点青柠汁、放一小撮盐，倒进加冰的杯子里。"
+  },
+  "prepMin": 10,
+  "cookMin": 0,
+  "difficulty": "easy",
+  "servings": 6,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "mango",
+      "amount": 3,
+      "unit": "piece",
+      "note": {
+        "vi": "3–4 quả chín, gọt vỏ, bỏ hạt",
+        "zh": "3到4个熟芒果，去皮去核"
+      }
+    },
+    {
+      "id": "yogurt",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "cardamom",
+      "amount": 2,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "honey",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "lime",
+      "amount": 2,
+      "unit": "piece",
+      "scale": "taste",
+      "note": {
+        "vi": "vắt lấy nước",
+        "zh": "挤汁"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "pinch",
+      "scale": "taste"
+    },
+    {
+      "id": "ice",
+      "unit": "to_taste"
+    }
+  ],
+  "tools": [
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cho xoài, sữa chua, bạch đậu khấu và mật ong vào máy xay sinh tố, xay đến khi thật mịn.",
+        "zh": "把芒果、酸奶、小豆蔻粉和蜂蜜放进料理机，打到非常顺滑。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Khuấy nước cốt chanh và một nhúm muối vào, nếm rồi chỉnh cho vừa.",
+        "zh": "拌入青柠汁和一小撮盐，尝一下再调整。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rót ra ly có đá và uống ngay.",
+        "zh": "倒进放了冰块的杯子，马上喝。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Dùng xoài cắt miếng đông lạnh thay cho đá viên, ly lassi vẫn mát mà không bị loãng.",
+      "zh": "可以用冷冻芒果块代替冰块，一样冰爽，还不会被冲淡。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Dùng xoài chưa chín kỹ: lassi bị chua gắt và kém thơm.",
+      "zh": "用没熟透的芒果：拉西会发酸，也不够香。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên uống ngay; nếu còn thừa thì đậy kín, để tủ lạnh và uống hết trong ngày.",
+    "zh": "最好现做现喝；喝不完就盖好冷藏，当天喝完。"
+  },
+  "substitutions": [
+    {
+      "id": "honey",
+      "with": {
+        "vi": "Đường",
+        "zh": "白糖"
+      }
+    },
+    {
+      "id": "cardamom",
+      "with": {
+        "vi": "Bỏ qua nếu không có",
+        "zh": "没有可以不放"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "no_appetite": 2,
+    "treat": 2,
+    "try_new": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer"
+  ],
+  "traits": [
+    "no_cook",
+    "beginner"
+  ],
+  "source": {
+    "title": "Mango lassi",
+    "publisher": "Good Food Middle East (Elena Silcock)",
+    "url": "https://bbcgoodfoodme.com/recipes/mango-lassi",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "orange"
+  ]
+}

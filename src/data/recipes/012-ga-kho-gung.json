@@ -1,0 +1,213 @@
+{
+  "id": "ga-kho-gung",
+  "name": {
+    "vi": "Gà kho gừng",
+    "zh": "越南姜焖鸡"
+  },
+  "intlName": "Vietnamese ginger chicken",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Gà kho với nước màu, nhiều gừng và nước mắm, thơm cay nhẹ, rất đưa cơm.",
+    "zh": "鸡肉用焦糖、大量生姜和鱼露焖煮，姜香微辣，非常下饭。"
+  },
+  "prepMin": 7,
+  "cookMin": 25,
+  "restMin": 30,
+  "difficulty": "medium",
+  "servings": 5,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "chicken_thigh",
+      "amount": 1350,
+      "unit": "g",
+      "note": {
+        "vi": "nguồn dùng gà chặt miếng có xương; đùi rút xương cũng được",
+        "zh": "原食谱用带骨鸡块，去骨鸡腿肉也可以"
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "amount": 4,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "2 thìa để ướp, 2 thìa để thắng nước màu",
+        "zh": "2汤匙腌肉，2汤匙炒糖色"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 3,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "chia đôi: ướp và rắc khi ăn",
+        "zh": "一半腌肉，一半出锅时撒"
+      }
+    },
+    {
+      "id": "ginger",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "khúc dài khoảng 7–8 cm, thái sợi",
+        "zh": "约7到8厘米长的一块，切丝"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "shallot",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "coconut_water",
+      "amount": 240,
+      "unit": "ml",
+      "note": {
+        "vi": "nước ngọt vị dừa hoặc nước lọc đều được",
+        "zh": "椰子味汽水或清水也可以"
+      }
+    },
+    {
+      "id": "cilantro",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": {
+        "vi": "hoặc hành lá",
+        "zh": "或葱花"
+      }
+    },
+    {
+      "id": "chili",
+      "unit": "to_taste",
+      "optional": true
+    }
+  ],
+  "tools": [
+    "pan",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Ướp gà với hạt nêm, 2 thìa đường, nước mắm và một nửa phần tiêu, ít nhất 30 phút (để qua đêm càng ngon).",
+        "zh": "鸡块加入鸡精、2汤匙糖、鱼露和一半黑胡椒粉拌匀，腌至少30分钟，腌一夜更入味。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Cho dầu và 2 thìa đường còn lại vào chảo rộng có nắp, đun lửa vừa lớn đến khi đường chuyển màu hổ phách sẫm. Đừng để cháy, nước màu cháy sẽ đắng.",
+        "zh": "在带盖的宽口锅里放油和剩下的2汤匙糖，中大火加热到糖变成深琥珀色。不要炒糊，糖色糊了会发苦。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho gừng, tỏi, hành tím vào phi nhanh khoảng 30 giây cho thơm, rồi cho gà vào đảo cho thấm màu.",
+        "zh": "下姜丝、蒜末和红葱头末快速炒约30秒出香味，再放入鸡块翻炒，让鸡肉裹上糖色。"
+      },
+      "timerSec": 30
+    },
+    {
+      "text": {
+        "vi": "Đổ nước dừa vào, đậy nắp, kho lửa nhỏ 10 phút. Đảo gà, mở nắp, kho thêm 10 phút đến khi nước sánh lại nhưng vẫn còn một ít. Nếm và nêm lại.",
+        "zh": "倒入椰子水，盖上盖子小火焖10分钟。翻动一下鸡块，打开盖子再煮10分钟，直到汤汁变稠但还留一点。尝味后再调整。"
+      },
+      "timerSec": 1200
+    },
+    {
+      "text": {
+        "vi": "Rắc phần tiêu còn lại, ngò hoặc hành lá, thêm ớt nếu thích. Ăn với cơm trắng và một đĩa rau.",
+        "zh": "撒上剩下的黑胡椒粉和香菜或葱花，喜欢辣可加辣椒。配白米饭和一盘蔬菜。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Gà có xương (đùi, cánh) kho mềm và ngọt hơn ức gà.",
+      "zh": "带骨的鸡腿、鸡翅焖出来比鸡胸肉更嫩更香。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Thắng đường quá lâu đến khi đen và bốc khói, món sẽ bị đắng.",
+      "zh": "糖炒到发黑冒烟，菜会有苦味。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 3 ngày, hâm lại vẫn ngon.",
+    "zh": "装入密封盒冷藏可保存3天，回热后依然好吃。"
+  },
+  "substitutions": [
+    {
+      "id": "chicken_bouillon",
+      "with": {
+        "vi": "Bỏ qua và nêm thêm chút muối",
+        "zh": "不放，改加少许盐"
+      }
+    }
+  ],
+  "moods": {
+    "homesick": 3,
+    "sad": 2,
+    "tired": 1,
+    "treat": 1
+  },
+  "weather": [
+    "cold",
+    "rainy",
+    "cool"
+  ],
+  "seasons": [
+    "autumn",
+    "winter",
+    "spring"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Vietnamese Ginger Chicken (Ga Kho Gung)",
+    "publisher": "Vicky Pham",
+    "url": "https://vickypham.com/blog/vietnamese-ginger-chicken-ga-kho-gung/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "brown"
+  ]
+}

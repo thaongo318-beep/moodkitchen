@@ -1,0 +1,215 @@
+{
+  "id": "chocolate-chip-cookies",
+  "name": {
+    "vi": "Bánh quy sô cô la chip",
+    "zh": "巧克力豆曲奇"
+  },
+  "intlName": "Chocolate chip cookies",
+  "cuisine": "us",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "brown",
+    "yellow"
+  ],
+  "description": {
+    "vi": "Bánh quy bơ đường nâu, mép vàng giòn, lấm tấm sô cô la chip và hạt óc chó. Mẻ này được khoảng 25–30 chiếc đường kính 5 cm.",
+    "zh": "用红糖和黄油做的曲奇，边缘金黄酥脆，点缀着巧克力豆和核桃。一份约25到30块，每块直径约5厘米。"
+  },
+  "prepMin": 20,
+  "cookMin": 20,
+  "restMin": 30,
+  "difficulty": "easy",
+  "servings": 10,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "all_purpose_flour",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "amount": 115,
+      "unit": "g",
+      "note": {
+        "vi": "bơ lạt để mềm ở nhiệt độ phòng",
+        "zh": "无盐黄油，室温软化"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "brown_sugar",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "egg",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "loại to (55–60 g bỏ vỏ), để ở nhiệt độ phòng",
+        "zh": "大个的（去壳55到60克），回到室温"
+      }
+    },
+    {
+      "id": "vanilla",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "id": "baking_soda",
+      "amount": 0.5,
+      "unit": "tsp",
+      "note": {
+        "vi": "khoảng 2–3 g",
+        "zh": "约2到3克"
+      }
+    },
+    {
+      "id": "salt",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "chocolate_chips",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "100–130 g tùy thích",
+        "zh": "100到130克，随个人喜好"
+      }
+    },
+    {
+      "id": "walnuts",
+      "amount": 50,
+      "unit": "g",
+      "optional": true,
+      "note": {
+        "vi": "óc chó hoặc hồ đào (pecan)",
+        "zh": "核桃或碧根果"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mixer",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cân bột mì, baking soda và muối, đánh đều cho hòa lẫn.",
+        "zh": "称好面粉、小苏打和盐，搅拌均匀。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh bơ ở tốc độ thấp 10–15 giây cho mềm, cho cả hai loại đường vào và đánh ở tốc độ gần cao đến khi quyện (máy cầm tay khoảng 3–5 phút), vét thành và đáy bát. Không cần đánh quá bông.",
+        "zh": "黄油先低速打10到15秒变软，加入两种糖，用接近高速打到融合（手持打蛋器约3到5分钟），中途刮一下盆壁和盆底。不用打得太发。"
+      },
+      "timerSec": 240
+    },
+    {
+      "text": {
+        "vi": "Cho trứng vào đánh đều, thêm vani và đánh thêm 20–30 giây.",
+        "zh": "加入鸡蛋打匀，再加香草精打20到30秒。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Rây hỗn hợp bột vào, trộn vừa đều thì dừng, rồi cho sô cô la chip và hạt óc chó vào trộn.",
+        "zh": "筛入粉类，拌到刚好看不见干粉就停，再拌入巧克力豆和核桃。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đậy kín bát, để tủ lạnh 30–60 phút đến khi bột cứng lại.",
+        "zh": "盖好盆，冷藏30到60分钟，让面团变硬。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Làm nóng lò 170°C, lót giấy nến vào khay. Múc bột thành từng viên đều nhau khoảng 10–15 g (cỡ 1 thìa canh), xếp cách nhau 3–5 cm.",
+        "zh": "烤箱预热到170°C，烤盘铺油纸。把面团分成大小一致、每个约10到15克的小球（约1汤匙），间隔3到5厘米摆好。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Nướng ở giá giữa, 170–175°C khoảng 15 phút đến khi bánh vàng, mép hơi nâu. Tắt lò, chỉ để đèn, để bánh trong lò thêm 3–5 phút.",
+        "zh": "放中层，170到175°C烤约15分钟，烤到饼干金黄、边缘微微上色。关掉烤箱只留灯，让饼干在里面再焖3到5分钟。"
+      },
+      "timerSec": 900
+    },
+    {
+      "text": {
+        "vi": "Để bánh nguội hẳn trên giá rồi cho vào hộp kín.",
+        "zh": "饼干放在晾架上彻底晾凉，再装进密封盒。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Bánh vừa ra lò còn mềm, nguội mới giòn. Muốn giòn hơn, hạ lò xuống 100–110°C và sấy bánh thêm khoảng 10 phút.",
+      "zh": "刚出炉的饼干还是软的，凉了才会变脆。想更脆，可以把烤箱降到100到110°C再烘约10分钟。"
+    },
+    {
+      "vi": "Sô cô la chip ngọt nhiều hay ít ảnh hưởng đến vị bánh; nguồn dùng loại hơi đắng với lượng đường này.",
+      "zh": "巧克力豆的甜度会影响成品口味；原作者配这个糖量用的是偏苦的巧克力豆。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Chia viên không đều: viên nhỏ cháy trước khi viên to kịp chín. Bánh nhỏ, mỏng có thể cháy chỉ trong vài phút, nên canh lò cuối giờ.",
+      "zh": "面团大小不一：小的已经烤焦了，大的还没熟。又小又薄的饼干几分钟就可能烤糊，最后几分钟要盯着。"
+    }
+  ],
+  "storage": {
+    "vi": "Để bánh nguội hẳn rồi đựng trong hộp kín; nguồn không ghi thời hạn cụ thể.",
+    "zh": "彻底晾凉后装进密封盒保存；原食谱没有写具体能放多久。"
+  },
+  "substitutions": [
+    {
+      "id": "walnuts",
+      "with": {
+        "vi": "Hạt hồ đào (pecan), hoặc bỏ qua",
+        "zh": "碧根果，或者不放"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "sad": 2,
+    "lonely": 2,
+    "stressed": 1
+  },
+  "weather": [
+    "cool",
+    "cold",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "beginner",
+    "solo"
+  ],
+  "source": {
+    "title": "Cách làm bánh quy Chocolate Chips – Chocolate Chip Cookies",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/banh-quy-chocolate-chips-chocolate-chip-cookies/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}

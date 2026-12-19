@@ -1,0 +1,207 @@
+{
+  "id": "carbonara",
+  "name": {
+    "vi": "Mì Ý carbonara",
+    "zh": "意式培根蛋面"
+  },
+  "intlName": "Spaghetti carbonara",
+  "cuisine": "it",
+  "dishType": "pasta",
+  "description": {
+    "vi": "Sợi mì quyện với trứng, phô mai và phần mỡ của thịt muối áp chảo, sốt béo mịn mà không cần kem tươi.",
+    "zh": "意面拌上鸡蛋、奶酪和煎出的猪肉油脂，酱汁顺滑浓郁，却一点奶油都不用放。"
+  },
+  "prepMin": 5,
+  "cookMin": 15,
+  "difficulty": "medium",
+  "servings": 4,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "guanciale",
+      "amount": 175,
+      "unit": "g",
+      "note": {
+        "vi": "cân sau khi bỏ bì, thái thanh dày 0,5 cm",
+        "zh": "去皮后称重，切成0.5厘米厚的条"
+      }
+    },
+    {
+      "id": "egg",
+      "amount": 4,
+      "unit": "piece",
+      "note": {
+        "vi": "2 quả nguyên và 2 lòng đỏ",
+        "zh": "2个全蛋加2个蛋黄"
+      }
+    },
+    {
+      "id": "parmesan",
+      "amount": 100,
+      "unit": "g",
+      "note": {
+        "vi": "bào mịn",
+        "zh": "擦成细末"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.25,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "spaghetti",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste",
+      "note": {
+        "vi": "cho vào nước luộc mì",
+        "zh": "放进煮面水里"
+      }
+    },
+    {
+      "id": "water",
+      "amount": 125,
+      "unit": "ml",
+      "note": {
+        "vi": "nước luộc mì; múc sẵn 250 ml phòng khi cần",
+        "zh": "煮面水；先舀出250毫升备用"
+      }
+    },
+    {
+      "id": "garlic",
+      "amount": 1,
+      "unit": "piece",
+      "optional": true,
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "parsley",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "thái nhỏ để rắc",
+        "zh": "切碎点缀"
+      }
+    }
+  ],
+  "tools": [
+    "pot",
+    "pan",
+    "bowl",
+    "strainer",
+    "grater",
+    "knife",
+    "board"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Thái thịt thành lát dày khoảng 0,5 cm rồi cắt thành thanh.",
+        "zh": "猪颊肉切成约0.5厘米厚的片，再切成条。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh tan trứng và lòng đỏ trong một bát lớn, khuấy phô mai và tiêu vào. Không cho muối vào sốt.",
+        "zh": "在大碗里打散全蛋和蛋黄，拌入奶酪和黑胡椒。酱汁里不要放盐。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun sôi 4 lít nước với muối, luộc mì theo thời gian ghi trên bao. Trước khi chắt mì, múc ra 250 ml nước luộc.",
+        "zh": "4升水加盐烧开，按包装上的时间煮面。沥面之前先舀出250毫升煮面水。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trong lúc luộc mì, cho thịt vào chảo chống dính ở lửa vừa lớn, không cần dầu, áp chảo 4–5 phút đến khi vàng. Nếu dùng tỏi thì cho vào ở phút cuối.",
+        "zh": "煮面的同时，把肉放进不粘锅，中大火不放油煎4到5分钟至金黄。用蒜的话，最后1分钟再放。"
+      },
+      "timerSec": 270
+    },
+    {
+      "text": {
+        "vi": "Đổ mì nóng vào chảo, đảo cho sợi mì áo đều mỡ thịt.",
+        "zh": "把沥好的热面倒进锅里，翻拌让面条裹满煎出的油脂。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trút mì cùng phần mỡ trong chảo vào bát trứng, thêm 125 ml nước luộc mì, dùng cán muỗng gỗ khuấy thật nhanh khoảng 1 phút đến khi sốt sánh mịn và bám vào sợi mì. Ăn ngay trong bát ấm.",
+        "zh": "把面连同锅里的油一起倒进蛋液碗，加入125毫升煮面水，用木勺柄快速搅拌约1分钟，直到酱汁顺滑浓稠、裹住面条。盛进温热的碗里马上吃。"
+      },
+      "timerSec": 60
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Trộn sốt trong bát chứ không trên bếp: hơi nóng của mì đủ làm trứng sánh lại mà không bị vón.",
+      "zh": "在碗里拌酱而不是在火上拌：靠面条的热度把蛋液烫熟变稠，不会结成蛋花。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Cho muối vào sốt: thịt muối và phô mai đã đủ mặn.",
+      "zh": "往酱汁里加盐：猪颊肉和奶酪本身已经够咸了。"
+    }
+  ],
+  "storage": {
+    "vi": "Ngon nhất khi ăn ngay; phần thừa giữ tủ lạnh được khoảng 3 ngày.",
+    "zh": "现做现吃最好；剩下的冷藏可以放约3天。"
+  },
+  "substitutions": [
+    {
+      "id": "guanciale",
+      "with": {
+        "vi": "Pancetta hoặc thịt ba chỉ xông khói cắt khối",
+        "zh": "意式培根或整块烟熏培根"
+      }
+    },
+    {
+      "id": "parmesan",
+      "with": {
+        "vi": "Phô mai pecorino romano",
+        "zh": "佩科里诺羊奶酪"
+      }
+    }
+  ],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "tired": 1,
+    "lonely": 1
+  },
+  "weather": [
+    "cold",
+    "cool",
+    "rainy"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [],
+  "source": {
+    "title": "Carbonara",
+    "publisher": "RecipeTin Eats (Nagi Maehashi)",
+    "url": "https://www.recipetineats.com/carbonara/",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "colors": [
+    "yellow",
+    "white"
+  ]
+}

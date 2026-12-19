@@ -1,0 +1,219 @@
+{
+  "id": "muc-xao-chua-ngot",
+  "name": {
+    "vi": "Mực xào chua ngọt",
+    "zh": "越式酸甜炒鱿鱼"
+  },
+  "intlName": "Vietnamese sweet and sour squid stir-fry",
+  "cuisine": "vn",
+  "dishType": "stirfry",
+  "description": {
+    "vi": "Mực ướp nước mắm, tiêu, hành tím rồi xào cùng thơm, cà chua và dưa leo, vị chua ngọt nhẹ rất đưa cơm.",
+    "zh": "鱿鱼用鱼露、胡椒和红葱头腌过，再和菠萝、番茄、黄瓜一起炒，酸甜清爽，很下饭。"
+  },
+  "prepMin": 15,
+  "cookMin": 15,
+  "restMin": 30,
+  "difficulty": "easy",
+  "servings": 3,
+  "cost": 2,
+  "ingredients": [
+    {
+      "id": "squid",
+      "amount": 500,
+      "unit": "g",
+      "note": {
+        "vi": "mực ống hoặc mực lá, cắt khoanh",
+        "zh": "鱿鱼或软丝都行，切圈"
+      }
+    },
+    {
+      "id": "tomato",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "cắt múi cau",
+        "zh": "切瓣"
+      }
+    },
+    {
+      "id": "cucumber",
+      "amount": 2,
+      "unit": "piece",
+      "note": {
+        "vi": "thái xéo",
+        "zh": "斜刀切片"
+      }
+    },
+    {
+      "id": "pineapple",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": {
+        "vi": "gọt vỏ, cắt miếng",
+        "zh": "去皮切块"
+      }
+    },
+    {
+      "id": "shallot",
+      "unit": "to_taste",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "garlic",
+      "unit": "to_taste",
+      "note": {
+        "vi": "băm nhỏ",
+        "zh": "切末"
+      }
+    },
+    {
+      "id": "scallion",
+      "unit": "to_taste",
+      "note": {
+        "vi": "cắt khúc",
+        "zh": "切段"
+      }
+    },
+    {
+      "id": "fish_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "nguồn ghi \"1 muỗng\"",
+        "zh": "原食谱写\"1勺\""
+      }
+    },
+    {
+      "id": "chicken_bouillon",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste",
+      "note": {
+        "vi": "để ướp, thêm một ít khi xào",
+        "zh": "腌料用，炒的时候再加一点"
+      }
+    },
+    {
+      "id": "black_pepper",
+      "amount": 0.5,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "salt",
+      "unit": "to_taste"
+    },
+    {
+      "id": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "tools": [
+    "wok",
+    "knife",
+    "board",
+    "bowl"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Làm sạch mực, cắt khoanh vừa ăn. Ướp với nước mắm, hạt nêm, tiêu và hành tím băm khoảng 30 phút.",
+        "zh": "鱿鱼处理干净，切成适口的圈，用鱼露、鸡精、胡椒粉和红葱头末腌约30分钟。"
+      },
+      "timerSec": 1800
+    },
+    {
+      "text": {
+        "vi": "Rửa rau củ. Thơm cắt miếng, cà chua cắt múi cau, dưa leo thái xéo.",
+        "zh": "蔬菜洗净。菠萝切块，番茄切瓣，黄瓜斜刀切片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Phi thơm tỏi, cho mực vào xào vừa chín thì trút ra đĩa.",
+        "zh": "热锅下蒜末炒香，放鱿鱼炒到刚熟，先盛出来。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho thơm, cà chua, dưa leo vào chảo xào chung, nêm muối và hạt nêm, thêm chút nước để rau củ hơi mềm.",
+        "zh": "锅里放菠萝、番茄和黄瓜一起翻炒，加盐和鸡精调味，再加一点水，把蔬菜炒软一些。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Trút mực trở lại chảo, thêm hành lá, đảo đều rồi tắt bếp. Ăn với cơm nóng.",
+        "zh": "鱿鱼回锅，撒入葱段，翻炒均匀就关火，配热米饭吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Xào mực lửa lớn và nhanh, vừa chín là lấy ra để mực giòn.",
+      "zh": "鱿鱼要大火快炒，一熟就盛出，口感才脆嫩。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Xào mực quá lâu: mực co lại và dai như cao su.",
+      "zh": "鱿鱼炒太久会缩得很小，嚼起来像橡皮筋。"
+    }
+  ],
+  "storage": {
+    "vi": "Nên ăn trong ngày; đồ dư để tủ lạnh tối đa 1 ngày, hâm nhanh trên chảo.",
+    "zh": "最好当天吃完；剩下的冷藏最多1天，回锅快速加热即可。"
+  },
+  "substitutions": [
+    {
+      "id": "squid",
+      "with": {
+        "vi": "Tôm bóc vỏ",
+        "zh": "去壳虾仁"
+      }
+    },
+    {
+      "id": "pineapple",
+      "with": {
+        "vi": "Thêm chút đường và giấm",
+        "zh": "加少许糖和醋代替"
+      }
+    }
+  ],
+  "moods": {
+    "happy": 2,
+    "try_new": 2,
+    "no_appetite": 2,
+    "treat": 1
+  },
+  "weather": [
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "leftovers"
+  ],
+  "source": {
+    "title": "Mực xào chua ngọt",
+    "publisher": "Cookpad Vietnam (Thùy Ngân)",
+    "url": "https://cookpad.com/vn/cong-thuc/13486958",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked",
+  "colors": [
+    "white",
+    "red",
+    "yellow"
+  ]
+}

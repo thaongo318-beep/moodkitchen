@@ -1,0 +1,152 @@
+{
+  "id": "tamagoyaki",
+  "name": {
+    "vi": "Trứng cuộn kiểu Nhật",
+    "zh": "日式玉子烧"
+  },
+  "intlName": "Tamagoyaki",
+  "cuisine": "jp",
+  "dishType": "egg",
+  "description": {
+    "vi": "Trứng ngọt nhẹ tráng thành nhiều lớp mỏng rồi cuộn lại, cắt khúc ăn với củ cải bào.",
+    "zh": "微甜的蛋液一层层煎薄再卷起，切段后配萝卜泥吃。"
+  },
+  "prepMin": 7,
+  "cookMin": 20,
+  "difficulty": "medium",
+  "servings": 2,
+  "cost": 1,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "id": "soy_sauce",
+      "amount": 1,
+      "unit": "tsp",
+      "scale": "taste"
+    },
+    {
+      "id": "sugar",
+      "amount": 1,
+      "unit": "tbsp",
+      "scale": "taste"
+    },
+    {
+      "id": "water",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "daikon",
+      "unit": "to_taste",
+      "optional": true,
+      "note": {
+        "vi": "khúc khoảng 5 cm, bào nhuyễn",
+        "zh": "约5厘米一段，磨成泥"
+      }
+    }
+  ],
+  "tools": [
+    "pan",
+    "bowl",
+    "grater"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Đánh trứng với xì dầu, đường và nước, khuấy kỹ đến khi đường tan nhưng không đánh nổi bọt.",
+        "zh": "鸡蛋加生抽、糖和清水，搅到糖完全化开，但不要打出太多泡沫。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đun nóng chảo (lý tưởng là chảo vuông) ở lửa vừa, dùng giấy thấm dầu tráng một lớp mỏng.",
+        "zh": "平底锅（最好是方形玉子烧锅）中火烧热，用厨房纸蘸油薄薄抹一层。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đổ khoảng một phần ba trứng, nghiêng chảo cho trứng phủ đều. Khi mặt trứng vừa se lại, cuộn trứng từ phía xa về phía mình.",
+        "zh": "倒入约三分之一的蛋液，转动锅子铺满。表面刚刚半凝固时，从锅的远端往自己这边卷起来。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đẩy cuộn trứng về phía xa, tráng thêm chút dầu, đổ tiếp một phần trứng, nhấc cuộn trứng lên cho trứng chảy xuống dưới, rồi cuộn tiếp. Lặp lại đến hết trứng.",
+        "zh": "把蛋卷推回远端，再抹一点油，倒入下一份蛋液，把蛋卷稍微抬起让蛋液流到下面，再继续卷。重复到蛋液用完。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Để trứng nghỉ vài phút cho ổn định rồi cắt khúc, ăn kèm củ cải bào nếu thích.",
+        "zh": "让蛋卷静置几分钟定型，再切段，喜欢的话配萝卜泥。"
+      },
+      "timerSec": 180
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Không có chảo vuông thì dùng chảo tròn nhỏ, gấp hai mép vào trước khi cuộn.",
+      "zh": "没有方锅可以用小圆锅，卷之前先把两边折进来。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Lửa quá lớn khiến trứng cháy vì có đường.",
+      "zh": "蛋液里有糖，火太大很容易煎焦。"
+    }
+  ],
+  "storage": {
+    "vi": "Giữ tủ lạnh trong hộp kín 1–2 ngày, hợp để mang theo hộp cơm.",
+    "zh": "密封冷藏可放1到2天，很适合带饭。"
+  },
+  "substitutions": [
+    {
+      "id": "sugar",
+      "with": {
+        "vi": "Bớt đường nếu thích trứng mặn",
+        "zh": "喜欢咸口可以少放糖"
+      }
+    }
+  ],
+  "moods": {
+    "try_new": 3,
+    "happy": 1,
+    "lonely": 1,
+    "treat": 1
+  },
+  "weather": [
+    "cool",
+    "hot",
+    "humid"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo",
+    "leftovers"
+  ],
+  "source": {
+    "title": "Tamagoyaki (Japanese Rolled Omelette)",
+    "publisher": "Kikkoman (recipe by Yuko Ihara)",
+    "url": "https://www.kikkoman.com/en/cookbook/washoku/tamagoyaki.html",
+    "checkedOn": "2026-12-15"
+  },
+  "verification": "checked",
+  "tested": true,
+  "colors": [
+    "yellow"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "macarons",
+  "name": {
+    "vi": "Bánh macaron",
+    "zh": "马卡龙"
+  },
+  "intlName": "French macarons",
+  "cuisine": "fr",
+  "dishType": "dessert",
+  "group": "baking",
+  "colors": [
+    "pink",
+    "white",
+    "brown"
+  ],
+  "description": {
+    "vi": "Vỏ bánh hạnh nhân mặt láng, có \"chân\" xốp, kẹp nhân ganache sô cô la. Mẻ nhỏ từ 1 lòng trắng trứng, được khoảng 20 vỏ (10 chiếc bánh).",
+    "zh": "杏仁蛋白饼壳表面光滑、底部有一圈\"裙边\"，夹上巧克力甘纳许。只用1个蛋白的小份量，约20片饼壳（10个马卡龙）。"
+  },
+  "prepMin": 15,
+  "cookMin": 20,
+  "restMin": 1500,
+  "difficulty": "hard",
+  "servings": 5,
+  "cost": 3,
+  "ingredients": [
+    {
+      "id": "egg",
+      "amount": 1,
+      "unit": "piece",
+      "note": {
+        "vi": "chỉ dùng lòng trắng (33–34 g), để vài ngày và ở nhiệt độ phòng",
+        "zh": "只用蛋白（33到34克），最好是放了几天的蛋，回到室温"
+      }
+    },
+    {
+      "id": "powdered_sugar",
+      "amount": 65,
+      "unit": "g",
+      "note": {
+        "vi": "nên mua loại làm sẵn",
+        "zh": "最好用买来的成品糖粉"
+      }
+    },
+    {
+      "id": "sugar",
+      "amount": 13,
+      "unit": "g",
+      "note": {
+        "vi": "đường xay mịn, dùng khi đánh lòng trắng",
+        "zh": "磨细的砂糖，打蛋白时用"
+      }
+    },
+    {
+      "id": "almond_flour",
+      "amount": 38,
+      "unit": "g",
+      "note": {
+        "vi": "mịn, khô và tơi",
+        "zh": "要细、干燥、松散"
+      }
+    },
+    {
+      "id": "cream_of_tartar",
+      "unit": "pinch",
+      "note": {
+        "vi": "1/8 thìa cà phê",
+        "zh": "1/8茶匙"
+      }
+    },
+    {
+      "id": "salt",
+      "unit": "pinch",
+      "note": {
+        "vi": "một nhúm rất nhỏ",
+        "zh": "极少的一小撮"
+      }
+    },
+    {
+      "id": "dark_chocolate",
+      "unit": "to_taste",
+      "note": {
+        "vi": "làm nhân ganache: khoảng 2 phần sô cô la với 1 phần kem; nguồn cũng gợi ý kem bơ hay curd chanh",
+        "zh": "做甘纳许夹馅：巧克力和奶油约2比1；原食谱也推荐黄油霜或柠檬酱"
+      }
+    },
+    {
+      "id": "cream",
+      "unit": "to_taste",
+      "note": {
+        "vi": "cho nhân ganache",
+        "zh": "做甘纳许用"
+      }
+    }
+  ],
+  "tools": [
+    "oven",
+    "mixer",
+    "bowl",
+    "strainer"
+  ],
+  "steps": [
+    {
+      "text": {
+        "vi": "Cân thật chính xác mọi nguyên liệu. Rây bột hạnh nhân với đường bột, xay thêm 20–30 giây cho mịn rồi rây lại.",
+        "zh": "所有材料都要精确称量。杏仁粉和糖粉一起过筛，再用料理机打20到30秒让它更细，然后再筛一次。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Đánh lòng trắng với nhúm muối ở tốc độ thấp. Khi nổi bọt to thì cho cream of tartar, tăng tốc đến khi bọt mịn như bọt cạo râu, rồi cho từ từ 13 g đường. Đánh tốc độ cao đến khi bóng, hạ về tốc độ vừa và dừng khi lòng trắng ở mức chóp mềm gần cứng: đầu chóp hơi cong nhưng không rủ xuống. Muốn tạo màu thì cho màu sau giai đoạn chóp mềm.",
+        "zh": "蛋白加一小撮盐低速打。出现大气泡时加塔塔粉，加速打到泡沫细腻得像剃须泡，再慢慢加入13克砂糖。高速打到有光泽后调到中速，打到接近硬性发泡就停：提起打蛋头，尖端微微弯曲但不下垂。想调色的话，在湿性发泡之后加色素。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Chia hỗn hợp bột khô làm 4 phần, lần lượt cho vào và dùng phới dẹt vét từ đáy lên, mỗi phần khoảng 8–10 lần, tổng cộng khoảng 35–40 lần. Thử bằng cách nhỏ một ít lên giấy: chóp bột phải tự phẳng trong khoảng 10–15 giây. Nếu sau 25–30 giây vẫn còn chóp thì trộn thêm 2–3 lần.",
+        "zh": "干粉分4次加入，用刮刀从底部往上翻拌，每次约8到10下，总共约35到40下。取一点滴在纸上测试：尖角应在约10到15秒内自己摊平。如果过了25到30秒还有尖角，再拌2到3下。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho bột vào túi bắt kem, giữ túi vuông góc với mặt khay và bắt các vòng tròn đều nhau trên giấy nến hoặc tấm silicon. Đập khay mạnh xuống bàn cho bọt khí to thoát ra, dùng tăm chọc bọt nhỏ trên mặt.",
+        "zh": "面糊装进裱花袋，裱花袋垂直于烤盘，在油纸或硅胶垫上挤出大小一致的圆。把烤盘在桌上用力震几下，震出大气泡，表面小气泡用牙签戳破。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Hong bánh ở nơi mát, khô, thoáng gió khoảng 30 phút đến 2 tiếng tùy thời tiết, đến khi mặt bánh khô, mờ và tạo được một lớp màng mỏng. Tránh làm vào ngày nóng ẩm.",
+        "zh": "把饼坯放在凉爽、干燥、通风的地方晾30分钟到2小时（看天气），直到表面变哑光、结出一层薄膜。尽量避开又热又潮的天气。"
+      },
+      "timerSec": 3600
+    },
+    {
+      "text": {
+        "vi": "Làm nóng lò ít nhất 10 phút. Đặt khay ở nấc thấp nhất, nướng 145°C khoảng 7 phút; khi bánh bắt đầu có chân thì hạ xuống 130°C, nướng thêm khoảng 15 phút. Không mở cửa lò trong 13–15 phút đầu. Bánh chín khi dùng nĩa nhấc lên dễ dàng, không dính.",
+        "zh": "烤箱至少预热10分钟。烤盘放最下层，145°C烤约7分钟；饼壳开始长出裙边后降到130°C，再烤约15分钟。前13到15分钟不要开烤箱门。用叉子一挑就能轻松离纸、不粘，就是烤好了。"
+      },
+      "timerSec": 420
+    },
+    {
+      "text": {
+        "vi": "Để vỏ bánh nguội hẳn rồi gỡ nhẹ khỏi giấy. Nấu chảy sô cô la với kem làm ganache, để đặc lại, bắt nhân lên một vỏ và úp vỏ kia lên.",
+        "zh": "饼壳彻底晾凉后再轻轻从纸上取下。巧克力和奶油加热融化成甘纳许，放到稍稠，挤在一片饼壳上，再盖上另一片。"
+      }
+    },
+    {
+      "text": {
+        "vi": "Cho bánh vào hộp kín, để tủ lạnh ít nhất 24 tiếng (tốt nhất 36–48 tiếng) cho ruột ẩm mềm, vỏ dịu lại rồi mới ăn.",
+        "zh": "马卡龙装进密封盒，冷藏至少24小时（最好36到48小时），让内部更湿润、外壳变软，再拿出来吃。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "vi": "Hai yếu tố quyết định bánh có chân là độ khô của mặt bánh và việc loại bỏ bọt khí. Không giảm đường, không thay bột hạnh nhân bằng bột mì.",
+      "zh": "能不能长出裙边，关键在于表面是否晾干、气泡是否震干净。不要减糖，也不要用面粉代替杏仁粉。"
+    },
+    {
+      "vi": "Công thức này vốn đã là mẻ nhỏ (1 lòng trắng); muốn làm nhiều hơn thì nhân mọi nguyên liệu theo cùng một tỉ lệ. Lò mỗi nhà một khác, nên nướng thử để tìm nhiệt độ hợp với lò mình.",
+      "zh": "这个配方本身就是小份量（1个蛋白）；想多做就把所有材料按同一比例放大。每台烤箱脾气不同，最好先试烤找到合适的温度。"
+    }
+  ],
+  "mistakes": [
+    {
+      "vi": "Trộn bột chưa đủ thì mặt bánh có chóp, gồ ghề; trộn quá tay thì bột loãng, bánh chảy bẹt và không có chân.",
+      "zh": "翻拌不够，表面会留尖角、凹凸不平；拌过头面糊太稀，饼壳会摊开，也长不出裙边。"
+    },
+    {
+      "vi": "Hong chưa đủ khô, lò quá nóng hoặc mở cửa lò sớm đều dễ làm bánh nứt mặt hoặc rỗng ruột.",
+      "zh": "没晾干、烤箱太热或太早开烤箱门，都容易让饼壳裂开或空心。"
+    }
+  ],
+  "storage": {
+    "vi": "Bánh đã kẹp nhân để hộp kín trong tủ lạnh được 3–5 ngày.",
+    "zh": "夹好馅的马卡龙密封冷藏可放3到5天。"
+  },
+  "substitutions": [],
+  "moods": {
+    "treat": 3,
+    "happy": 2,
+    "try_new": 3
+  },
+  "weather": [
+    "cool",
+    "cold"
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "traits": [
+    "solo"
+  ],
+  "source": {
+    "title": "Macarons – Phần 3: Cách làm",
+    "publisher": "Savoury Days",
+    "url": "https://www.savourydays.com/macaron-phan-3-cach-lam/",
+    "checkedOn": "2026-12-16"
+  },
+  "verification": "checked"
+}
